@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bora Jogo - Controle Financeiro</title>
+<!-- Google Fonts: Lexend & Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#eec200",
+                    "on-secondary": "#3c0091",
+                    "outline": "#8e9379",
+                    "on-primary": "#283500",
+                    "inverse-surface": "#dae2fd",
+                    "surface": "#0b1326",
+                    "background": "#0b1326",
+                    "primary-fixed": "#c3f400",
+                    "on-secondary-fixed": "#23005c",
+                    "on-primary-fixed-variant": "#3c4d00",
+                    "surface-container": "#171f33",
+                    "tertiary-fixed": "#ffe083",
+                    "surface-container-highest": "#2d3449",
+                    "inverse-primary": "#506600",
+                    "secondary-fixed-dim": "#d0bcff",
+                    "on-secondary-container": "#c4abff",
+                    "secondary-fixed": "#e9ddff",
+                    "primary-fixed-dim": "#abd600",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-error-container": "#ffdad6",
+                    "on-surface-variant": "#c4c9ac",
+                    "inverse-on-surface": "#283044",
+                    "secondary-container": "#571bc1",
+                    "secondary": "#d0bcff",
+                    "on-secondary-fixed-variant": "#5516be",
+                    "surface-container-low": "#131b2e",
+                    "surface-dim": "#0b1326",
+                    "on-tertiary-container": "#7a6200",
+                    "tertiary-container": "#ffe083",
+                    "on-primary-fixed": "#161e00",
+                    "error-container": "#93000a",
+                    "surface-container-lowest": "#060e20",
+                    "outline-variant": "#444933",
+                    "surface-bright": "#31394d",
+                    "on-tertiary-fixed": "#231b00",
+                    "on-surface": "#dae2fd",
+                    "on-tertiary": "#3c2f00",
+                    "primary": "#ffffff",
+                    "surface-container-high": "#222a3d",
+                    "on-background": "#dae2fd",
+                    "surface-variant": "#2d3449",
+                    "surface-tint": "#abd600",
+                    "on-error": "#690005",
+                    "on-primary-container": "#556d00",
+                    "tertiary": "#ffffff",
+                    "primary-container": "#c3f400",
+                    "error": "#ffb4ab"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "gutter": "16px",
+                    "md": "16px",
+                    "base": "4px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "sm": "8px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Lexend"],
+                    "body-large": ["Inter"],
+                    "title-lg": ["Lexend"],
+                    "headline-md": ["Lexend"],
+                    "body-medium": ["Inter"],
+                    "label-bold": ["Lexend"]
+            },
+            "fontSize": {
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-large": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-medium": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-bold": ["12px", {"lineHeight": "16px", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen font-body-medium selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- JSON Component: TopAppBar -->
+<header class="bg-slate-950 flex justify-between items-center w-full px-4 h-16 docked full-width top-0 border-b border-slate-800 shadow-none fixed z-50">
+<!-- Leading: Avatar -->
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden border border-slate-800 shrink-0">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A close-up, high-quality portrait of a young amateur soccer player. They have a confident expression, wearing a dark athletic training top. The lighting is dramatic, typical of a modern sports editorial, with deep shadows and sharp highlights. The background is a blurred, dark stadium environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKPRLW7nFIEg4CujaPuDIUzNIL6YOjIHi9d7Q-meY60vtzaoKNwFxBM7oXxSSz2HRouFo2GmR4Wr0uTjO8GXVoOac50wM0yKdmm6iWRtylc-aptcZbQPsZNLf7LW9LcfyuF13UKKT5uKdH6makuvOaDSweBzvyslmwcsn5J4mUfOgYd_ivqfaiLX4HU5nQFJtCgCu1cWp5rbMxmQaBdOlHdNYyZXqMQHMcpJeSklEouZJ-kcMffnvwLtIqlLT016TDsVf_OKADjOp9"/>
+</div>
+<!-- Headline: Bora Jogo -->
+<div class="text-[#CCFF00] font-['Lexend'] font-bold tracking-tight text-xl font-black italic">
+            Bora Jogo
+        </div>
+<!-- Trailing: Icon -->
+<button class="text-slate-400 hover:opacity-80 transition-opacity active:scale-95 duration-100 flex items-center justify-center">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-[88px] pb-[104px] px-md max-w-[1200px] mx-auto flex flex-col gap-lg">
+<!-- Page Header & Global Filter -->
+<div class="flex items-center justify-between">
+<h1 class="font-headline-md text-headline-md text-on-surface">Controle Financeiro</h1>
+<button class="flex items-center gap-xs px-3 py-1.5 bg-surface-container rounded-full border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="font-body-medium text-body-medium">Outubro</span>
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+</div>
+<!-- Financial Summary Bento Grid -->
+<div class="grid grid-cols-2 gap-sm">
+<!-- Primary Card: Saldo Atual -->
+<div class="col-span-2 bg-surface-container-high rounded-xl p-md border border-outline-variant relative overflow-hidden flex flex-col justify-end min-h-[120px]">
+<!-- Inner Glow Effect for Prestige -->
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-primary-fixed opacity-15 rounded-full blur-2xl pointer-events-none"></div>
+<div class="font-body-medium text-body-medium text-on-surface-variant mb-xs relative z-10">Saldo Atual</div>
+<div class="font-display-lg text-display-lg text-primary-fixed tracking-tight relative z-10">R$ 1.250,00</div>
+</div>
+<!-- Secondary Card: Recebido -->
+<div class="bg-surface-container rounded-xl p-md border border-outline-variant flex flex-col justify-between min-h-[100px]">
+<div class="flex items-center gap-xs mb-sm text-primary-fixed-dim">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">arrow_circle_up</span>
+<span class="font-label-bold text-label-bold">Entradas</span>
+</div>
+<div>
+<div class="font-body-medium text-body-medium text-on-surface-variant text-xs mb-1">Recebido no Mês</div>
+<div class="font-title-lg text-title-lg text-on-surface">R$ 800,00</div>
+</div>
+</div>
+<!-- Tertiary Card: Pendências -->
+<div class="bg-surface-container rounded-xl p-md border border-outline-variant flex flex-col justify-between min-h-[100px]">
+<div class="flex items-center gap-xs mb-sm text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+<span class="font-label-bold text-label-bold">Avisos</span>
+</div>
+<div>
+<div class="font-body-medium text-body-medium text-on-surface-variant text-xs mb-1">Pendências</div>
+<div class="font-title-lg text-title-lg text-tertiary-fixed-dim">R$ 150,00</div>
+</div>
+</div>
+</div>
+<!-- Recent Transactions Feed -->
+<section class="flex flex-col gap-sm">
+<h2 class="font-title-lg text-title-lg text-on-surface mb-xs">Recentes</h2>
+<div class="flex flex-col gap-2">
+<!-- Transaction: Income -->
+<div class="bg-surface-container-low rounded-lg p-sm flex items-center justify-between border-l-2 border-primary-fixed relative overflow-hidden">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-primary-fixed/10 flex items-center justify-center text-primary-fixed shrink-0">
+<span class="material-symbols-outlined">attach_money</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-bold text-label-bold text-on-surface">Mensalidade - João S.</span>
+<span class="font-body-medium text-[12px] text-on-surface-variant">Pix • Hoje, 14:30</span>
+</div>
+</div>
+<div class="font-title-lg text-[16px] font-semibold text-primary-fixed shrink-0">+ R$ 50,00</div>
+</div>
+<!-- Transaction: Expense -->
+<div class="bg-surface-container-low rounded-lg p-sm flex items-center justify-between border-l-2 border-error relative overflow-hidden">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-error/10 flex items-center justify-center text-error shrink-0">
+<span class="material-symbols-outlined">sports_soccer</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-bold text-label-bold text-on-surface">Aluguel Quadra 1</span>
+<span class="font-body-medium text-[12px] text-on-surface-variant">Transferência • Ontem</span>
+</div>
+</div>
+<div class="font-title-lg text-[16px] font-semibold text-error shrink-0">- R$ 200,00</div>
+</div>
+<!-- Transaction: Income -->
+<div class="bg-surface-container-low rounded-lg p-sm flex items-center justify-between border-l-2 border-primary-fixed relative overflow-hidden">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-primary-fixed/10 flex items-center justify-center text-primary-fixed shrink-0">
+<span class="material-symbols-outlined">local_drink</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-bold text-label-bold text-on-surface">Caixinha Churrasco</span>
+<span class="font-body-medium text-[12px] text-on-surface-variant">Dinheiro • 12/10</span>
+</div>
+</div>
+<div class="font-title-lg text-[16px] font-semibold text-primary-fixed shrink-0">+ R$ 120,00</div>
+</div>
+</div>
+<button class="mt-2 text-center font-label-bold text-label-bold text-on-surface-variant hover:text-primary-fixed transition-colors">
+                Ver todo o histórico
+            </button>
+</section>
+<!-- Mensalistas (Subscribers) List -->
+<section class="flex flex-col gap-sm">
+<div class="flex items-center justify-between mb-xs">
+<h2 class="font-title-lg text-title-lg text-on-surface">Mensalistas</h2>
+<div class="font-body-medium text-[12px] text-on-surface-variant">24 ativos</div>
+</div>
+<div class="grid grid-cols-1 gap-2">
+<!-- User Item: Paid -->
+<div class="bg-surface-container rounded-lg p-sm flex items-center justify-between border border-transparent hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant shrink-0">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="A focused headshot of a mature amateur football player looking directly at the camera. He has a slight beard and is wearing a neon green training bib over a dark shirt. The lighting is cinematic, utilizing split lighting to emphasize facial features against a very dark, moody background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc4kC7Onz9Zs7WWxrTSfcSW1lqs-JHzTWBIwiNDBoXH9s2nHarNqZtyUzEmgWYGom8YvBN0SGZxxLfr6lCJAgaIzGRxf2nYYmK-cxAlRlnta9319VkblG5uAyVXEAJxXQeHq8-XEVOh4i9k-YIGSudPbINDAoSLqJIqAJRoSQ38Ysrpk643c830aZBwobtmMzBnifqlGo0n6yQ9qMXfhFOWLdS9oY5vmcyE5t53GxZE2iclLDTrBRCNpzDvCLn031bjFddDZ3kObwx"/>
+</div>
+<span class="font-label-bold text-label-bold text-on-surface">Carlos Eduardo</span>
+</div>
+<div class="px-2 py-1 rounded-[4px] bg-primary-fixed/10 border border-primary-fixed/20 text-primary-fixed font-label-bold text-[10px] tracking-widest uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">check_circle</span>
+                        Pago
+                    </div>
+</div>
+<!-- User Item: Pending -->
+<div class="bg-surface-container rounded-lg p-sm flex items-center justify-between border border-transparent hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant shrink-0">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="A candid portrait of an athletic woman in her 20s, smiling slightly. She is wearing a dark navy performance shirt. The setting is an indoor sports facility under bright artificial lights, creating a high-contrast, modern sports aesthetic. The background is a blurred mesh net." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd__ZHo6nTLRRN4p6xQkZTylHt4ogVZfn-giyk_vTHI65ZeU8_qW77l_IPtIMWCdhvS6t8j-5MUtuhQJbeWVyTEn7eC5dv7xhML5NGOKgH25ChwRBHme8cYYDRuP7gJpVa84oP7fqayKxXLx7swmN80k7Hu0f3KtfRbZDnUDvyjveInYlJMCoQi-mK80EQyTkumPwbrdcEDIOt5CHlN5e-QeHtK_25hlZg6Rd3YFJDBPZq1ef3D69EQ5bPyCN4QCCzjA_Kir0pqPEe"/>
+</div>
+<span class="font-label-bold text-label-bold text-on-surface">Mariana Costa</span>
+</div>
+<div class="px-2 py-1 rounded-[4px] bg-tertiary-fixed-dim/10 border border-tertiary-fixed-dim/20 text-tertiary-fixed-dim font-label-bold text-[10px] tracking-widest uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span>
+                        Pendente
+                    </div>
+</div>
+<!-- User Item: Paid -->
+<div class="bg-surface-container rounded-lg p-sm flex items-center justify-between border border-transparent hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant shrink-0 flex items-center justify-center bg-surface-bright text-on-surface font-label-bold">
+<!-- Initial fallback -->
+                             AF
+                        </div>
+<span class="font-label-bold text-label-bold text-on-surface">André Felipe</span>
+</div>
+<div class="px-2 py-1 rounded-[4px] bg-primary-fixed/10 border border-primary-fixed/20 text-primary-fixed font-label-bold text-[10px] tracking-widest uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">check_circle</span>
+                        Pago
+                    </div>
+</div>
+</div>
+</section>
+</main>
+<!-- Contextual FAB (Adding Transaction fits the management screen context perfectly) -->
+<button class="fixed bottom-24 right-4 w-14 h-14 bg-primary-fixed text-on-primary-fixed rounded-xl flex items-center justify-center shadow-[0_8px_16px_rgba(195,244,0,0.2)] hover:scale-95 transition-transform duration-150 z-40">
+<span class="material-symbols-outlined" style="font-size: 28px;">add</span>
+</button>
+<!-- JSON Component: BottomNavBar -->
+<nav class="bg-slate-900/95 backdrop-blur-md fixed bottom-0 w-full rounded-t-lg border-t border-slate-800 shadow-[0_-4px_20px_rgba(0,0,0,0.4)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-2">
+<!-- Tab 0: Início -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors w-16" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]">sports_soccer</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider text-center w-full truncate">Início</span>
+</a>
+<!-- Tab 1: Ranking -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors w-16" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]">leaderboard</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider text-center w-full truncate">Ranking</span>
+</a>
+<!-- Tab 2: Financeiro (ACTIVE STATE) -->
+<a class="flex flex-col items-center justify-center text-[#CCFF00] font-bold Active: scale-90 duration-150 ease-in-out w-16 transform scale-105" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider text-[#CCFF00] text-center w-full truncate">Financeiro</span>
+</a>
+<!-- Tab 3: Grupos -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors w-16" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]">groups</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider text-center w-full truncate">Grupos</span>
+</a>
+<!-- Tab 4: Perfil -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors w-16" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]">person</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider text-center w-full truncate">Perfil</span>
+</a>
+</nav>
+</body></html>

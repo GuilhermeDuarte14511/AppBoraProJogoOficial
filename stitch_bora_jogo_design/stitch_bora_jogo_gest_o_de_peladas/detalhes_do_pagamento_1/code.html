@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detalhes do Pagamento</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#060e20",
+                        "on-tertiary-container": "#7a6200",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "secondary-container": "#571bc1",
+                        "primary-fixed": "#c3f400",
+                        "background": "#0b1326",
+                        "surface-dim": "#0b1326",
+                        "surface-tint": "#abd600",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "inverse-on-surface": "#283044",
+                        "tertiary": "#ffffff",
+                        "on-primary-fixed": "#161e00",
+                        "inverse-surface": "#dae2fd",
+                        "on-primary-container": "#556d00",
+                        "tertiary-container": "#ffe083",
+                        "surface-container-highest": "#2d3449",
+                        "on-tertiary-fixed": "#231b00",
+                        "primary": "#ffffff",
+                        "surface-container-high": "#222a3d",
+                        "error-container": "#93000a",
+                        "surface-container-low": "#131b2e",
+                        "on-secondary-fixed": "#23005c",
+                        "inverse-primary": "#506600",
+                        "on-secondary-container": "#c4abff",
+                        "error": "#ffb4ab",
+                        "on-secondary": "#3c0091",
+                        "surface": "#0b1326",
+                        "outline-variant": "#444933",
+                        "on-tertiary": "#3c2f00",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "secondary": "#d0bcff",
+                        "on-error": "#690005",
+                        "tertiary-fixed": "#ffe083",
+                        "on-surface": "#dae2fd",
+                        "surface-variant": "#2d3449",
+                        "primary-fixed-dim": "#abd600",
+                        "primary-container": "#c3f400",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-primary": "#283500",
+                        "tertiary-fixed-dim": "#eec200",
+                        "surface-container": "#171f33",
+                        "on-error-container": "#ffdad6",
+                        "surface-bright": "#31394d",
+                        "secondary-fixed": "#e9ddff",
+                        "on-background": "#dae2fd",
+                        "outline": "#8e9379",
+                        "on-surface-variant": "#c4c9ac"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Lexend"],
+                        "headline-md": ["Lexend"],
+                        "body-large": ["Inter"],
+                        "display-lg": ["Lexend"],
+                        "title-lg": ["Lexend"],
+                        "body-medium": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-large": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-medium": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar for dark theme */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b1326; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2d3449; 
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col md:items-center">
+<!-- App Container (Mobile Constraint for Web) -->
+<div class="w-full max-w-[480px] min-h-screen bg-background flex flex-col relative shadow-[0_0_40px_rgba(0,0,0,0.5)]">
+<!-- Top App Bar (Contextual/Detail View) -->
+<header class="flex justify-between items-center w-full px-md h-16 bg-surface-dim sticky top-0 z-10">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low text-on-surface hover:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight">Recibo de Pagamento</h1>
+<div class="w-10 h-10"></div> <!-- Spacer for centering -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-md py-lg flex flex-col gap-lg overflow-y-auto">
+<!-- Main Value Card (Glassmorphism / Premium Sporty) -->
+<div class="relative w-full rounded-[1.25rem] bg-surface-container-low p-lg flex flex-col items-center justify-center border border-surface-container-highest shadow-[inset_0_1px_1px_rgba(255,255,255,0.05)] overflow-hidden">
+<!-- Inner Glow Accent -->
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary-container/20 rounded-full blur-[40px]"></div>
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-wider mb-sm">Valor da Partida</span>
+<h2 class="font-display-lg text-display-lg text-primary-fixed tracking-tight">R$ 25,00</h2>
+<!-- Status Chip -->
+<div class="mt-md flex items-center gap-xs bg-tertiary-container/10 text-tertiary-fixed border border-tertiary-container/20 px-4 py-2 rounded-full shadow-[0_0_15px_rgba(255,224,131,0.1)]">
+<span class="material-symbols-outlined fill-icon text-[18px]">pending</span>
+<span class="font-label-bold text-label-bold uppercase tracking-wider">Pendente</span>
+</div>
+</div>
+<!-- Transaction Details -->
+<section class="flex flex-col gap-xs">
+<h3 class="font-title-lg text-title-lg text-on-surface px-xs mb-sm">Detalhes</h3>
+<div class="bg-surface-container rounded-xl flex flex-col overflow-hidden border border-surface-container-highest">
+<!-- Detail Row -->
+<div class="flex items-center justify-between p-md border-b border-surface-container-highest/50">
+<div class="flex items-center gap-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span class="font-body-medium text-body-medium">Jogador</span>
+</div>
+<span class="font-body-large text-body-large text-on-surface font-semibold">Lucas Silva</span>
+</div>
+<!-- Detail Row -->
+<div class="flex items-center justify-between p-md border-b border-surface-container-highest/50">
+<div class="flex items-center gap-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+<span class="font-body-medium text-body-medium">Data</span>
+</div>
+<span class="font-body-large text-body-large text-on-surface">14 Out 2023, 19:30</span>
+</div>
+<!-- Detail Row -->
+<div class="flex items-center justify-between p-md">
+<div class="flex items-center gap-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+<span class="font-body-medium text-body-medium">Método</span>
+</div>
+<div class="flex items-center gap-xs bg-surface-container-high px-sm py-xs rounded-lg">
+<span class="font-label-bold text-label-bold text-on-surface">Pix Manual</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Proof Section (Comprovante) -->
+<section class="flex flex-col gap-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface px-xs">Comprovante</h3>
+<!-- Empty State / Upload Area -->
+<div class="w-full border-2 border-dashed border-outline-variant rounded-xl p-xl flex flex-col items-center justify-center text-center gap-md bg-surface-container-lowest/50 transition-colors hover:bg-surface-container-lowest cursor-pointer group">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[32px] text-on-surface-variant group-hover:text-primary-container transition-colors">receipt_long</span>
+</div>
+<div class="flex flex-col gap-xs">
+<p class="font-body-large text-body-large text-on-surface">Nenhum comprovante anexado</p>
+<p class="font-body-medium text-body-medium text-on-surface-variant">Solicite ao jogador ou anexe manualmente.</p>
+</div>
+<button class="mt-sm bg-surface-container-high text-on-surface border border-outline-variant font-label-bold text-label-bold uppercase px-md py-sm rounded-lg flex items-center gap-sm hover:bg-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">add_photo_alternate</span>
+                        Anexar Imagem
+                    </button>
+</div>
+</section>
+</main>
+<!-- Admin Actions (Fixed Bottom) -->
+<footer class="p-md bg-surface border-t border-surface-container-highest flex flex-col gap-sm pb-8">
+<button class="w-full h-[56px] bg-primary-container text-on-primary-container rounded-xl font-label-bold text-label-bold uppercase tracking-wider flex items-center justify-center gap-sm shadow-[0_0_20px_rgba(195,244,0,0.15)] hover:bg-primary-fixed-dim active:scale-95 transition-all">
+<span class="material-symbols-outlined fill-icon">check_circle</span>
+                Validar Pagamento
+            </button>
+<button class="w-full h-[56px] bg-transparent border border-outline text-on-surface rounded-xl font-label-bold text-label-bold uppercase tracking-wider flex items-center justify-center gap-sm hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined">notifications_active</span>
+                Notificar Jogador
+            </button>
+</footer>
+</div>
+</body></html>

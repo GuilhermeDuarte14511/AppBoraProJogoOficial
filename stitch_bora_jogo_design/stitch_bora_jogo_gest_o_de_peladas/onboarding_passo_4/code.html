@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bora Jogo - Onboarding Step 4</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Lexend:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#506600",
+                        "surface-bright": "#31394d",
+                        "secondary-fixed": "#e9ddff",
+                        "surface-variant": "#2d3449",
+                        "on-secondary-container": "#c4abff",
+                        "on-background": "#dae2fd",
+                        "on-primary": "#283500",
+                        "on-secondary-fixed": "#23005c",
+                        "surface-container-lowest": "#060e20",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-container": "#556d00",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "tertiary-fixed-dim": "#eec200",
+                        "on-tertiary": "#3c2f00",
+                        "tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#231b00",
+                        "surface-container": "#171f33",
+                        "primary": "#ffffff",
+                        "on-primary-fixed": "#161e00",
+                        "surface-container-low": "#131b2e",
+                        "secondary-container": "#571bc1",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "primary-fixed": "#c3f400",
+                        "outline": "#8e9379",
+                        "on-secondary": "#3c0091",
+                        "inverse-surface": "#dae2fd",
+                        "background": "#0b1326",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "surface-container-high": "#222a3d",
+                        "error-container": "#93000a",
+                        "surface-dim": "#0b1326",
+                        "on-surface-variant": "#c4c9ac",
+                        "surface": "#0b1326",
+                        "inverse-on-surface": "#283044",
+                        "error": "#ffb4ab",
+                        "primary-fixed-dim": "#abd600",
+                        "on-surface": "#dae2fd",
+                        "on-tertiary-container": "#7a6200",
+                        "tertiary-fixed": "#ffe083",
+                        "secondary": "#d0bcff",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "on-error": "#690005",
+                        "outline-variant": "#444933",
+                        "primary-container": "#c3f400",
+                        "surface-tint": "#abd600",
+                        "tertiary-container": "#ffe083",
+                        "surface-container-highest": "#2d3449"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "4px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "gutter": "16px",
+                        "margin-mobile": "16px",
+                        "xs": "4px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "body-large": ["Inter"],
+                        "title-lg": ["Lexend"],
+                        "headline-md": ["Lexend"],
+                        "body-medium": ["Inter"],
+                        "display-lg": ["Lexend"],
+                        "label-bold": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "body-large": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-medium": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-bold": ["12px", { "lineHeight": "16px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .player-card-glow {
+            box-shadow: 0 0 40px rgba(238, 194, 0, 0.4), inset 0 0 20px rgba(238, 194, 0, 0.2);
+        }
+        .player-card-gradient {
+            background: linear-gradient(135deg, #2d2400 0%, #0b1326 50%, #1a1600 100%);
+            border: 1px solid rgba(238, 194, 0, 0.5);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-large min-h-screen flex flex-col items-center justify-center p-margin-mobile overflow-hidden relative">
+<!-- Abstract Background Elements -->
+<div class="absolute inset-0 overflow-hidden pointer-events-none z-0">
+<div class="absolute top-[-10%] right-[-10%] w-[50%] h-[50%] bg-tertiary-fixed-dim/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-[60%] h-[60%] bg-primary-fixed/5 rounded-full blur-[100px]"></div>
+</div>
+<!-- Main Content Container -->
+<main class="w-full max-w-[400px] flex flex-col items-center z-10 relative h-[884px] pb-[100px] pt-[40px]">
+<!-- Illustration Area (Player Card) -->
+<div class="flex-1 flex flex-col items-center justify-center w-full min-h-[350px]">
+<div class="w-full max-w-[280px] aspect-[1/1.4] rounded-xl player-card-gradient player-card-glow relative overflow-hidden flex flex-col transform hover:scale-[1.02] transition-transform duration-300">
+<!-- Card Header (OVR & Position) -->
+<div class="absolute top-md left-md flex flex-col items-center z-20">
+<span class="font-display-lg text-display-lg text-tertiary-fixed-dim leading-none">85</span>
+<span class="font-label-bold text-label-bold text-tertiary mt-1 uppercase tracking-wider">ATA</span>
+<div class="w-6 h-4 mt-2">
+<img alt="Brazil Flag" class="w-full h-full object-cover rounded-sm border border-white/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCax7aAQYs0jxOYWqUHPBEVbUTq0blUKrFflz6HFTlT716CzxaaUPvrrfQs7zalX0butQlRV3vIFVvHti-oRb08ds_ZR8Bl1xQeT6NmLUWOWP3LYdTzSPT_Ukpcu3Yef_PibB4BKJqg2HM5GoDCyHW_2ZIEu65qnbd_FXY2DriC6EDggRPogFiSLiUOY_9lmw_L5AAki_yAq7dJnbJWN38GPJXoiBnN1Pxikhv5ymPp2iJBILyAE29h0Pd-xNwZDoL_7M8CKEhvtWI"/>
+</div>
+</div>
+<!-- Player Image Placeholder -->
+<div class="flex-1 w-full relative z-10 flex items-end justify-center pb-8 pt-16">
+<div class="w-full h-full absolute bottom-0 left-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<img alt="Player Portrait" class="w-[85%] h-auto object-cover object-bottom relative z-0 mask-image: linear-gradient(to bottom, black 50%, transparent 100%); mix-blend-luminosity opacity-90" data-alt="A dynamic portrait of a confident amateur soccer player looking directly at the camera, lit with dramatic, moody studio lighting. The player wears a generic dark athletic jersey. The background is a highly contrasted, dark, cinematic studio setting with a subtle golden neon accent light outlining their silhouette. The overall visual style is intense, premium, and resembles a high-end fantasy sports trading card aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe6vHfvy13zuJUBBVs2pTvVhYmLoGvfikab88R-yXkCH6UA2Wu4dGaQQOMjrZNKHAVOzEvmWichlsAQvuo1Lw54XEX4OX4GG3FAzNvcHMcwqo2GUvbEc001i3aOi1hchJQUA-T8tyFwXvOZYa6XDHRKCP8NwSeeWeOs1XTlt8lZpdtSd-qQg2K7HaF8JiWYtgI_wGvFEHZdbHcSh3TknEHDkQxnhn6LbgbtUJXvPWKMcIB9TL6KJ68lwjT8XG15Oer3t_V9FjMcV9q"/>
+</div>
+<!-- Card Footer (Name & Stats) -->
+<div class="absolute bottom-0 w-full p-4 bg-gradient-to-t from-black via-black/90 to-transparent z-20 pb-6">
+<div class="text-center mb-3">
+<h3 class="font-headline-md text-headline-md text-tertiary uppercase tracking-widest border-b border-tertiary-fixed-dim/30 pb-1 mx-4">LENDÁRIO</h3>
+</div>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2 px-4 text-center">
+<div class="flex items-center justify-between">
+<span class="font-body-medium text-body-medium text-on-surface-variant uppercase">PAC</span>
+<span class="font-label-bold text-label-bold text-tertiary-fixed-dim">88</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-medium text-body-medium text-on-surface-variant uppercase">DRI</span>
+<span class="font-label-bold text-label-bold text-tertiary-fixed-dim">86</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-medium text-body-medium text-on-surface-variant uppercase">SHO</span>
+<span class="font-label-bold text-label-bold text-tertiary-fixed-dim">89</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-medium text-body-medium text-on-surface-variant uppercase">DEF</span>
+<span class="font-label-bold text-label-bold text-tertiary-fixed-dim">45</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-medium text-body-medium text-on-surface-variant uppercase">PAS</span>
+<span class="font-label-bold text-label-bold text-tertiary-fixed-dim">82</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-medium text-body-medium text-on-surface-variant uppercase">PHY</span>
+<span class="font-label-bold text-label-bold text-tertiary-fixed-dim">78</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Text Content Area -->
+<div class="w-full text-center mt-xl mb-xl">
+<h1 class="font-headline-md text-headline-md text-primary mb-sm">Evolua sua cartinha</h1>
+<p class="font-body-large text-body-large text-on-surface-variant px-4">Registre gols, assistências, presenças e vitórias para melhorar seu overall.</p>
+</div>
+<!-- Pagination Dots -->
+<div class="flex items-center justify-center gap-2 mb-xl">
+<div class="w-2 h-2 rounded-full bg-surface-variant"></div>
+<div class="w-2 h-2 rounded-full bg-surface-variant"></div>
+<div class="w-2 h-2 rounded-full bg-surface-variant"></div>
+<div class="w-8 h-2 rounded-full bg-primary-container shadow-[0_0_8px_rgba(195,244,0,0.5)]"></div>
+</div>
+<!-- Action Button -->
+<div class="w-full mt-auto">
+<button class="w-full h-[56px] bg-primary-container text-on-primary-fixed font-title-lg text-title-lg rounded-xl flex items-center justify-center gap-2 active:scale-95 transition-transform duration-150 shadow-[0_0_20px_rgba(195,244,0,0.2)]">
+                Começar agora
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</button>
+</div>
+</main>
+</body></html>

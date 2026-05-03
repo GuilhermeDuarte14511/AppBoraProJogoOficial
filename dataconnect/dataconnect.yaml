@@ -1,0 +1,12 @@
+specVersion: "v1"
+serviceId: "bora-jogo"
+location: "southamerica-east1"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "bora_jogo_dev"
+      cloudSql:
+        instanceId: "bora-jogo-dev"
+connectorDirs:
+  - "./bora"

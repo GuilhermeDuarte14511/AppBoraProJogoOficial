@@ -1,0 +1,245 @@
+mutation RegistrarPagamentoManual(
+  $id: String!,
+  $grupoId: String!,
+  $usuarioId: String!,
+  $partidaId: String,
+  $competencia: String!,
+  $valorCentavos: Int!,
+  $metodoPagamento: String!,
+  $caixaMovimentacaoId: String!,
+  $pagoEm: Timestamp,
+  $observacao: String
+) @auth(level: USER) @transaction {
+  pagamento_insert(data: {
+    id: $id
+    grupoId: $grupoId
+    usuarioId: $usuarioId
+    partidaId: $partidaId
+    competencia: $competencia
+    valorCentavos: $valorCentavos
+    metodoPagamento: $metodoPagamento
+    status: "pago"
+    pagoEm: $pagoEm
+    registradoPorId_expr: "auth.uid"
+    observacao: $observacao
+  })
+  caixaMovimentacao_insert(data: {
+    id: $caixaMovimentacaoId
+    grupoId: $grupoId
+    pagamentoId: $id
+    tipo: "entrada"
+    descricao: "Pagamento manual registrado"
+    valorCentavos: $valorCentavos
+    dataMovimento_expr: "request.time"
+    criadoPorId_expr: "auth.uid"
+  })
+}
+
+mutation SalvarPerfilUsuarioBasico(
+  $nome: String!,
+  $apelido: String!,
+  $email: String!,
+  $telefone: String,
+  $cidade: String!,
+  $posicaoPrincipal: String!,
+  $peDominante: String!,
+  $nivelTecnicoInicial: Int!,
+  $overall: Int!,
+  $nivelCarta: String!
+) @auth(level: USER) {
+  usuario_upsert(data: {
+    id_expr: "auth.uid"
+    authId_expr: "auth.uid"
+    nome: $nome
+    apelido: $apelido
+    email: $email
+    telefone: $telefone
+    cidade: $cidade
+    posicaoPrincipal: $posicaoPrincipal
+    posicoesSecundarias: []
+    peDominante: $peDominante
+    nivelTecnicoInicial: $nivelTecnicoInicial
+    overall: $overall
+    nivelCarta: $nivelCarta
+    ativo: true
+    updatedAt_expr: "request.time"
+  })
+}
+
+mutation ConfirmarPresencaJogo($id: String!, $partidaId: String!) @auth(level: USER) {
+  partidaJogador_upsert(data: {
+    id: $id
+    partidaId: $partidaId
+    usuarioId_expr: "auth.uid"
+    statusPresenca: "confirmado"
+    origem: "membro"
+    confirmadoEm_expr: "request.time"
+  })
+}
+
+mutation CancelarPresencaJogo($id: String!, $partidaId: String!) @auth(level: USER) {
+  partidaJogador_upsert(data: {
+    id: $id
+    partidaId: $partidaId
+    usuarioId_expr: "auth.uid"
+    statusPresenca: "ausente"
+    origem: "membro"
+  })
+}
+
+mutation SalvarProgressoPrimeiroAcesso(
+  $status: String!,
+  $onboardingVisto: Boolean!,
+  $completedAt: Timestamp
+) @auth(level: USER) {
+  firstAccessProgress_upsert(data: {
+    id_expr: "auth.uid"
+    usuarioId_expr: "auth.uid"
+    status: $status
+    onboardingVisto: $onboardingVisto
+    completedAt: $completedAt
+    updatedAt_expr: "request.time"
+  })
+}
+
+mutation SalvarPerfilEsportivoPrimeiroAcesso(
+  $nome: String!,
+  $apelido: String!,
+  $email: String!,
+  $telefone: String,
+  $fotoUrl: String,
+  $cidade: String!,
+  $posicaoPrincipal: String!,
+  $peDominante: String!,
+  $numeroCamisa: Int,
+  $nivelTecnicoInicial: Int!,
+  $tipoJogador: String!,
+  $estilosDeJogo: [String!],
+  $overall: Int!,
+  $nivelCarta: String!
+) @auth(level: USER) {
+  usuario_upsert(data: {
+    id_expr: "auth.uid"
+    authId_expr: "auth.uid"
+    nome: $nome
+    apelido: $apelido
+    email: $email
+    telefone: $telefone
+    fotoUrl: $fotoUrl
+    cidade: $cidade
+    posicaoPrincipal: $posicaoPrincipal
+    posicoesSecundarias: []
+    peDominante: $peDominante
+    numeroCamisa: $numeroCamisa
+    nivelTecnicoInicial: $nivelTecnicoInicial
+    tipoJogador: $tipoJogador
+    estilosDeJogo: $estilosDeJogo
+    overall: $overall
+    nivelCarta: $nivelCarta
+    ativo: true
+    updatedAt_expr: "request.time"
+  })
+}
+
+mutation SalvarPerfilTecnicoPrimeiroAcesso(
+  $nivelTecnicoInicial: Int!,
+  $tipoJogador: String!,
+  $estilosDeJogo: [String!]
+) @auth(level: USER) {
+  usuario_update(key: { id_expr: "auth.uid" }, data: {
+    nivelTecnicoInicial: $nivelTecnicoInicial
+    tipoJogador: $tipoJogador
+    estilosDeJogo: $estilosDeJogo
+    updatedAt_expr: "request.time"
+  })
+}
+
+mutation SalvarSkillsPrimeiroAcesso(
+  $id: String!,
+  $ritmo: Int!,
+  $finalizacao: Int!,
+  $passe: Int!,
+  $drible: Int!,
+  $defesa: Int!,
+  $fisico: Int!,
+  $reflexo: Int!,
+  $posicionamento: Int!,
+  $saidaBola: Int!,
+  $agilidade: Int!,
+  $overall: Int!,
+  $nivelCarta: String!
+) @auth(level: USER) {
+  jogadorSkill_upsert(data: {
+    id: $id
+    usuarioId_expr: "auth.uid"
+    ritmo: $ritmo
+    finalizacao: $finalizacao
+    passe: $passe
+    drible: $drible
+    defesa: $defesa
+    fisico: $fisico
+    reflexo: $reflexo
+    posicionamento: $posicionamento
+    saidaBola: $saidaBola
+    agilidade: $agilidade
+    overall: $overall
+    nivelCarta: $nivelCarta
+    updatedAt_expr: "request.time"
+  })
+}
+
+mutation SalvarCartinhaPrimeiroAcesso(
+  $id: String!,
+  $nome: String!,
+  $apelido: String,
+  $fotoUrl: String,
+  $posicao: String!,
+  $peDominante: String!,
+  $numeroCamisa: Int,
+  $overall: Int!,
+  $nivelCarta: String!,
+  $ritmo: Int!,
+  $finalizacao: Int!,
+  $passe: Int!,
+  $drible: Int!,
+  $defesa: Int!,
+  $fisico: Int!,
+  $reflexo: Int!,
+  $posicionamento: Int!,
+  $saidaBola: Int!,
+  $agilidade: Int!,
+  $jogos: Int!,
+  $gols: Int!,
+  $assistencias: Int!,
+  $vitorias: Int!,
+  $notaMedia: Float!
+) @auth(level: USER) {
+  cartinhaJogador_upsert(data: {
+    id: $id
+    usuarioId_expr: "auth.uid"
+    nome: $nome
+    apelido: $apelido
+    fotoUrl: $fotoUrl
+    posicao: $posicao
+    peDominante: $peDominante
+    numeroCamisa: $numeroCamisa
+    overall: $overall
+    nivelCarta: $nivelCarta
+    ritmo: $ritmo
+    finalizacao: $finalizacao
+    passe: $passe
+    drible: $drible
+    defesa: $defesa
+    fisico: $fisico
+    reflexo: $reflexo
+    posicionamento: $posicionamento
+    saidaBola: $saidaBola
+    agilidade: $agilidade
+    jogos: $jogos
+    gols: $gols
+    assistencias: $assistencias
+    vitorias: $vitorias
+    notaMedia: $notaMedia
+    updatedAt_expr: "request.time"
+  })
+}

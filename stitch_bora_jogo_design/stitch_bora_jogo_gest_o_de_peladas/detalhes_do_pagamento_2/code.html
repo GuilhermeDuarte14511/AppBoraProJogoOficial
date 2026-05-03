@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detalhes do Pagamento - Bora Jogo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#222a3d",
+                        "surface-container-highest": "#2d3449",
+                        "tertiary-fixed-dim": "#eec200",
+                        "primary-container": "#c3f400",
+                        "on-secondary-fixed": "#23005c",
+                        "on-secondary-container": "#c4abff",
+                        "surface-container": "#171f33",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "on-primary-fixed": "#161e00",
+                        "surface-bright": "#31394d",
+                        "surface-container-low": "#131b2e",
+                        "background": "#0b1326",
+                        "tertiary-fixed": "#ffe083",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "inverse-surface": "#dae2fd",
+                        "surface-tint": "#abd600",
+                        "tertiary-container": "#ffe083",
+                        "on-secondary": "#3c0091",
+                        "primary-fixed-dim": "#abd600",
+                        "on-background": "#dae2fd",
+                        "on-error": "#690005",
+                        "secondary-fixed": "#e9ddff",
+                        "on-primary-container": "#556d00",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "outline-variant": "#444933",
+                        "surface": "#0b1326",
+                        "error": "#ffb4ab",
+                        "on-tertiary": "#3c2f00",
+                        "on-primary": "#283500",
+                        "surface-container-lowest": "#060e20",
+                        "primary": "#ffffff",
+                        "outline": "#8e9379",
+                        "tertiary": "#ffffff",
+                        "on-error-container": "#ffdad6",
+                        "error-container": "#93000a",
+                        "secondary": "#d0bcff",
+                        "on-surface": "#dae2fd",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "inverse-on-surface": "#283044",
+                        "surface-variant": "#2d3449",
+                        "on-tertiary-container": "#7a6200",
+                        "on-tertiary-fixed": "#231b00",
+                        "primary-fixed": "#c3f400",
+                        "on-surface-variant": "#c4c9ac",
+                        "surface-dim": "#0b1326",
+                        "secondary-container": "#571bc1",
+                        "inverse-primary": "#506600"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Lexend"],
+                        "body-medium": ["Inter"],
+                        "display-lg": ["Lexend"],
+                        "title-lg": ["Lexend"],
+                        "label-bold": ["Lexend"],
+                        "body-large": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-medium": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-bold": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "body-large": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen pb-24 font-body-medium">
+<!-- TopAppBar -->
+<header class="bg-slate-900/90 backdrop-blur-md docked full-width top-0 sticky z-50 border-b border-slate-800 shadow-lg shadow-black/20 flex justify-between items-center px-4 h-16 w-full">
+<button class="text-[#CCFF00] hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-150 flex items-center justify-center w-10 h-10 rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_back</span>
+</button>
+<h1 class="text-xl font-black italic text-[#CCFF00] tracking-tighter">Bora Jogo</h1>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-slate-800">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="A close-up portrait of a user avatar for a premium sports app, featuring an intense, focused expression. The image should be styled like a professional sports broadcast headshot, with dramatic, moody lighting and a deep navy and neon aesthetic to match the Bora Jogo brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUX94mWlBp6TMFkflRLau8YYWouO7hyEy3u4cUM0mS1uE9ELeHow2ffkL-vHvVMbWdre6sZSUfT6n3qBP-VmpG5DJAf_ZapxEldqNF8Ffx1oMJ5fifd75K9L1YKHytaVTwQhomw7CxZFxumS2h_W3bjmEdsMHVYyAvFoqPjlD03wKnWSbGthlrB_A_ITOEBvJJ7QPqEXMmXWfCJwCZ61Mzwa9hKi584NSK6IqhSQ-zMQbGdi5P0N-R1TyvGw_Z2ghnEmFl40mW8fsY"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-[1200px] mx-auto px-margin-mobile pt-lg flex flex-col gap-lg">
+<!-- Header Section -->
+<section class="flex flex-col gap-sm">
+<h2 class="font-headline-md text-headline-md text-primary">Recibo de Pagamento</h2>
+<p class="font-body-medium text-body-medium text-on-surface-variant">Detalhes da transação para o Jogo de Quinta.</p>
+</section>
+<!-- Status & Value Card (Bento/Fintech Style) -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Value Card -->
+<div class="bg-surface-container-high rounded-xl p-lg border border-surface-container-highest relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/5 to-transparent pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-sm">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-wider">Valor do Rateio</span>
+<div class="flex items-baseline gap-xs">
+<span class="font-title-lg text-title-lg text-primary-fixed">R$</span>
+<span class="font-display-lg text-display-lg text-primary-fixed">25,00</span>
+</div>
+</div>
+</div>
+<!-- Status Card -->
+<div class="bg-surface-container-high rounded-xl p-lg border border-surface-container-highest relative overflow-hidden">
+<div class="relative z-10 flex flex-col h-full justify-between gap-md">
+<div class="flex items-center justify-between">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-wider">Status</span>
+<div class="flex items-center gap-xs bg-surface-container/50 px-sm py-1 rounded-full border border-surface-container-highest">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[16px]" style="font-variation-settings: 'FILL' 1;">pending</span>
+<span class="font-label-bold text-label-bold text-tertiary-fixed-dim">Pendente</span>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<p class="font-body-medium text-body-medium text-on-surface">Aguardando validação do administrador.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Details Grid -->
+<section class="bg-surface-container rounded-xl border border-surface-container-highest p-md flex flex-col gap-md">
+<h3 class="font-title-lg text-title-lg text-primary border-b border-surface-container-highest pb-sm">Detalhes da Transação</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-y-md gap-x-lg">
+<div class="flex flex-col gap-xs">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Data</span>
+<span class="font-body-large text-body-large text-on-surface">12 de Out, 2023 - 14:30</span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Método</span>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary-fixed" style="font-variation-settings: 'FILL' 1;">photos</span>
+<span class="font-body-large text-body-large text-on-surface">Pix</span>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Pagador</span>
+<div class="flex items-center gap-sm">
+<div class="w-6 h-6 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="Player Avatar" class="w-full h-full object-cover" data-alt="A small, circular avatar portrait of an amateur soccer player. The lighting is cinematic and moody, fitting the premium sports theme of the UI, with deep shadows and subtle neon rim lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASd6I87k574poDrJHNhj9S-ARL0OVG7L59ye0PD898lxwsMTK9brxFKTsO4lpZY14FtBQbVRHsCrPYbAenVxQOZt6C-DF7wVB8qOwFutl0Oe9GlIg6ajJrUbURAWdQHKFAIUHXxS3xwkMWiSzOuHuCBSRRMo5oS-AnpxeNXQ8FyEqLSFhOmOjJrYvIjFApalNh2nHA6YXBm9CNzZklhEUm-7Sw86zh1LtvPHOmKyXQmlhqlW-u6RE3JQvTpI6uDh1Kku0mX5vF9qQ5"/>
+</div>
+<span class="font-body-large text-body-large text-on-surface">Carlos Silva</span>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">ID da Transação</span>
+<span class="font-body-medium text-body-medium text-on-surface-variant font-mono">#TX-98237-BJ</span>
+</div>
+</div>
+</section>
+<!-- Attachment/Receipt Area -->
+<section class="bg-surface-container rounded-xl border border-surface-container-highest p-md flex flex-col gap-md">
+<h3 class="font-title-lg text-title-lg text-primary flex items-center gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant">attach_file</span>
+                Comprovante
+            </h3>
+<div class="bg-surface-container-highest/50 border border-surface-container-highest rounded-lg p-xl flex flex-col items-center justify-center gap-sm text-center min-h-[200px]">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant mb-2">upload_file</span>
+<p class="font-body-medium text-body-medium text-on-surface">Nenhum comprovante anexado.</p>
+<button class="mt-sm px-md py-sm bg-surface-bright text-on-surface rounded-full font-label-bold text-label-bold hover:bg-surface-container-high transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">add_photo_alternate</span>
+                    Anexar Imagem
+                </button>
+</div>
+</section>
+<!-- Action Buttons (Admin/Player Context) -->
+<section class="flex flex-col gap-sm pt-md">
+<button class="w-full h-14 bg-primary-container text-on-primary-container font-label-bold text-label-bold uppercase rounded-lg shadow-lg shadow-primary-container/20 hover:opacity-90 active:scale-95 transition-all duration-200 flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                Validar Pagamento
+            </button>
+<button class="w-full h-14 bg-transparent border border-outline text-primary font-label-bold text-label-bold uppercase rounded-lg hover:bg-surface-container-highest active:scale-95 transition-all duration-200 flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">chat</span>
+                Notificar Jogador
+            </button>
+</section>
+</main>
+</body></html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Evolução de Skills</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#161e00",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#060e20",
+                        "surface-tint": "#abd600",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed-dim": "#abd600",
+                        "surface-bright": "#31394d",
+                        "on-secondary-fixed": "#23005c",
+                        "inverse-on-surface": "#283044",
+                        "tertiary-fixed-dim": "#eec200",
+                        "surface-container-high": "#222a3d",
+                        "outline-variant": "#444933",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "inverse-primary": "#506600",
+                        "surface-dim": "#0b1326",
+                        "on-surface": "#dae2fd",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "secondary-container": "#571bc1",
+                        "on-error": "#690005",
+                        "inverse-surface": "#dae2fd",
+                        "background": "#0b1326",
+                        "tertiary-fixed": "#ffe083",
+                        "tertiary": "#ffffff",
+                        "surface-variant": "#2d3449",
+                        "primary": "#ffffff",
+                        "on-tertiary-fixed": "#231b00",
+                        "surface-container-highest": "#2d3449",
+                        "secondary": "#d0bcff",
+                        "surface": "#0b1326",
+                        "primary-container": "#c3f400",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "tertiary-container": "#ffe083",
+                        "error": "#ffb4ab",
+                        "on-secondary-container": "#c4abff",
+                        "on-primary": "#283500",
+                        "on-background": "#dae2fd",
+                        "surface-container": "#171f33",
+                        "secondary-fixed": "#e9ddff",
+                        "on-tertiary-container": "#7a6200",
+                        "on-tertiary": "#3c2f00",
+                        "on-secondary": "#3c0091",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "on-surface-variant": "#c4c9ac",
+                        "on-primary-container": "#556d00",
+                        "surface-container-low": "#131b2e",
+                        "primary-fixed": "#c3f400",
+                        "outline": "#8e9379"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "base": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Lexend", "sans-serif"],
+                        "display-lg": ["Lexend", "sans-serif"],
+                        "body-medium": ["Inter", "sans-serif"],
+                        "body-large": ["Inter", "sans-serif"],
+                        "headline-md": ["Lexend", "sans-serif"],
+                        "title-lg": ["Lexend", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-medium": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-large": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom animation utility just for visual kinetic energy, keeping it CSS only */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+        
+        .card-shimmer {
+            background: linear-gradient(
+                120deg,
+                rgba(255, 255, 255, 0) 0%,
+                rgba(255, 255, 255, 0.05) 50%,
+                rgba(255, 255, 255, 0) 100%
+            );
+            background-size: 200% auto;
+            animation: shimmer 3s infinite linear;
+        }
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-medium min-h-screen flex flex-col antialiased overflow-x-hidden relative">
+<!-- Ambient Background Glows -->
+<div class="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-primary-fixed/5 rounded-full blur-3xl pointer-events-none z-0"></div>
+<div class="fixed bottom-0 right-0 w-[600px] h-[600px] bg-secondary-container/10 rounded-full blur-3xl pointer-events-none z-0"></div>
+<!-- JSON TopAppBar (Modified contextually as a closeable overlay header for a focused screen) -->
+<header class="bg-[#0F172A] dark:bg-[#0F172A] flex justify-between items-center w-full px-4 h-16 border-b border-[#334155] docked full-width top-0 z-50">
+<div class="flex items-center gap-sm cursor-pointer hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[#CCFF00] text-xl">close</span>
+<span class="font-['Lexend'] font-bold text-lg tracking-tight text-[#CCFF00]">Fechar</span>
+</div>
+<div class="font-['Lexend'] font-black text-[#CCFF00] uppercase italic text-lg absolute left-1/2 -translate-x-1/2">
+            Bora Jogo
+        </div>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-[#334155] hidden">
+<!-- Suppressed trailing avatar for focus mode, maintaining structure -->
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col items-center justify-start px-margin-mobile py-xl z-10 w-full max-w-[1200px] mx-auto relative gap-lg">
+<!-- Celebration Header -->
+<div class="text-center flex flex-col items-center gap-xs">
+<div class="inline-flex items-center gap-xs px-3 py-1 rounded-full bg-tertiary-fixed/10 border border-tertiary-fixed/20 text-tertiary-fixed font-label-bold text-label-bold uppercase tracking-wider mb-sm">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+<span>Nível Atingido</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary-fixed uppercase italic tracking-tighter drop-shadow-[0_0_15px_rgba(195,244,0,0.3)]">
+                Evolução!
+            </h1>
+<p class="font-body-large text-body-large text-on-surface-variant max-w-sm mx-auto">
+                Seu desempenho em campo gerou resultados. Sua cartinha de jogador subiu de nível.
+            </p>
+</div>
+<!-- OVR Comparison Focus -->
+<div class="flex items-center justify-center gap-md my-sm">
+<div class="flex flex-col items-center">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-wider">Antigo</span>
+<span class="font-display-lg text-[32px] font-bold text-on-surface-variant opacity-70">81</span>
+</div>
+<div class="flex flex-col items-center justify-center px-sm">
+<span class="material-symbols-outlined text-primary-fixed text-[32px] animate-pulse">keyboard_double_arrow_right</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-label-bold text-label-bold text-primary-fixed uppercase tracking-wider drop-shadow-[0_0_8px_rgba(195,244,0,0.5)]">Novo</span>
+<span class="font-display-lg text-display-lg text-primary-fixed drop-shadow-[0_0_12px_rgba(195,244,0,0.4)]">82</span>
+</div>
+</div>
+<!-- The "Legendary" Player Card Visual -->
+<div class="relative w-full max-w-[280px] aspect-[2/3] mx-auto animate-float group perspective-1000">
+<!-- Glow Behind -->
+<div class="absolute inset-0 bg-primary-fixed/30 rounded-xl blur-2xl group-hover:bg-primary-fixed/40 transition-all duration-500"></div>
+<!-- Card Physical Body -->
+<div class="relative w-full h-full bg-surface-container rounded-xl border border-primary-fixed shadow-2xl overflow-hidden flex flex-col justify-end p-md bg-gradient-to-t from-surface-container-lowest via-surface-container to-surface-container-high transform preserve-3d group-hover:rotate-y-12 transition-transform duration-500 ease-out">
+<!-- Shimmer Overlay -->
+<div class="absolute inset-0 card-shimmer z-20 pointer-events-none mix-blend-overlay"></div>
+<!-- Player Image Placeholder -->
+<div class="absolute inset-0 z-0">
+<img alt="Player Portrait" class="w-full h-full object-cover object-top opacity-80 mix-blend-luminosity filter contrast-125" data-alt="A dynamic, high-contrast medium shot of an amateur soccer player looking intensely towards the camera. The player is wearing a sleek, dark athletic jersey. The background is a stark, minimal studio setup with deep shadow, illuminated by rim lighting that creates a glowing neon green outline around the player's silhouette. The aesthetic is modern, competitive, and reminiscent of premium video game sports broadcasting, fitting a high-octane dark mode UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiEkrfVfFC566n_joLzQoRuEzW9ZBzn4H-Mp3p-3j9WGKXPgjhyjILjhFrfTr6ysOFRW4VrgNVkAVKR6QLjFuSO0XPN9fB_HDV_jeH7NKzenvZJUKWWq9nNi3Kd9UKNdpA0W_KspDWcffX9CRQ6bF5d0xijQp5eLcEcmz2YjhAW94SQEZn1X2-x2fpvC-MECWtYEPgTqDQMrU2izI7wnJGf1iTQE2wcvhgP9f-AsUrSAO8WKT6fgVOvkzfWhjDeGg1-sOGJ-oipwwT"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/80 to-transparent"></div>
+</div>
+<!-- Card Content (Top Right OVR) -->
+<div class="absolute top-md right-md z-10 flex flex-col items-center bg-background/80 backdrop-blur-md rounded-lg p-xs border border-primary-fixed/50">
+<span class="font-display-lg text-[28px] font-bold text-primary-fixed leading-none">82</span>
+<span class="font-label-bold text-[10px] text-on-surface uppercase tracking-widest mt-xs">OVR</span>
+</div>
+<!-- Position Badge -->
+<div class="absolute top-md left-md z-10 flex flex-col items-center bg-surface-variant/80 backdrop-blur-md rounded-lg px-2 py-1 border border-surface-bright">
+<span class="font-label-bold text-label-bold text-on-surface uppercase">MEI</span>
+</div>
+<!-- Bottom Details -->
+<div class="relative z-10 w-full flex flex-col items-center text-center space-y-xs pb-sm">
+<h2 class="font-headline-md text-title-lg text-on-surface font-bold uppercase tracking-tight w-full truncate border-b border-surface-bright/50 pb-sm mb-xs">
+                        Lucas Silva
+                    </h2>
+<!-- Mini Stats Row -->
+<div class="flex w-full justify-between px-xs font-label-bold text-[11px] text-on-surface-variant uppercase">
+<div class="flex flex-col items-center"><span>PAC</span><span class="text-on-surface font-bold text-sm">78</span></div>
+<div class="flex flex-col items-center"><span>SHO</span><span class="text-primary-fixed font-bold text-sm">84</span></div>
+<div class="flex flex-col items-center"><span>PAS</span><span class="text-primary-fixed font-bold text-sm">86</span></div>
+<div class="flex flex-col items-center"><span>DRI</span><span class="text-on-surface font-bold text-sm">81</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Evolution Details (Bento/List) -->
+<div class="w-full max-w-md mx-auto space-y-md mt-sm">
+<h3 class="font-headline-md text-title-lg text-on-surface border-b border-surface-bright pb-xs">
+                Motivos da Evolução
+            </h3>
+<!-- Item 1 -->
+<div class="bg-surface-container rounded-xl p-md border border-surface-container-highest flex flex-row items-center gap-md relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary-fixed"></div>
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center shrink-0 border border-surface-bright">
+<span class="material-symbols-outlined text-on-surface text-[24px]">sports_soccer</span>
+</div>
+<div class="flex-1 flex flex-col">
+<div class="flex justify-between items-end">
+<span class="font-label-bold text-body-large font-bold text-on-surface">Finalização</span>
+<div class="flex items-center gap-xs bg-primary-fixed/10 text-primary-fixed px-2 py-0.5 rounded text-sm font-bold">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+                            +2
+                        </div>
+</div>
+<span class="font-body-medium text-body-medium text-on-surface-variant mt-xs line-clamp-1">
+                        3 gols marcados na última partida.
+                    </span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container rounded-xl p-md border border-surface-container-highest flex flex-row items-center gap-md relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary-fixed"></div>
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center shrink-0 border border-surface-bright">
+<span class="material-symbols-outlined text-on-surface text-[24px]">share</span>
+</div>
+<div class="flex-1 flex flex-col">
+<div class="flex justify-between items-end">
+<span class="font-label-bold text-body-large font-bold text-on-surface">Passe</span>
+<div class="flex items-center gap-xs bg-primary-fixed/10 text-primary-fixed px-2 py-0.5 rounded text-sm font-bold">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+                            +1
+                        </div>
+</div>
+<span class="font-body-medium text-body-medium text-on-surface-variant mt-xs line-clamp-1">
+                        5 assistências chave e 92% de acerto.
+                    </span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-container rounded-xl p-md border border-surface-container-highest flex flex-row items-center gap-md relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-tertiary-fixed"></div>
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center shrink-0 border border-surface-bright">
+<span class="material-symbols-outlined text-tertiary-fixed text-[24px]">military_tech</span>
+</div>
+<div class="flex-1 flex flex-col">
+<div class="flex justify-between items-end">
+<span class="font-label-bold text-body-large font-bold text-tertiary-fixed drop-shadow-[0_0_5px_rgba(255,224,131,0.3)]">Destaque</span>
+<div class="flex items-center gap-xs bg-tertiary-fixed/10 text-tertiary-fixed px-2 py-0.5 rounded text-sm font-bold">
+                            MVP
+                        </div>
+</div>
+<span class="font-body-medium text-body-medium text-on-surface-variant mt-xs line-clamp-1">
+                        Eleito o melhor em campo pelo grupo.
+                    </span>
+</div>
+</div>
+</div>
+<!-- Spacer for mobile scroll if needed -->
+<div class="h-24 md:h-8"></div>
+</main>
+<!-- Floating Action Area (Replacing BottomNav for transactional focus) -->
+<div class="fixed bottom-0 left-0 w-full z-40 bg-gradient-to-t from-background via-background/90 to-transparent p-margin-mobile pt-xl pb-8">
+<div class="max-w-md mx-auto w-full">
+<button class="w-full h-[56px] bg-primary-fixed text-on-primary-fixed font-label-bold text-[14px] uppercase tracking-wider rounded-full flex items-center justify-center gap-sm active:scale-95 transition-transform duration-200 shadow-[0_0_20px_rgba(195,244,0,0.3)] hover:shadow-[0_0_30px_rgba(195,244,0,0.5)]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+                Ver Ranking Atualizado
+            </button>
+</div>
+</div>
+</body></html>

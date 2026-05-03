@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Meus Grupos - Bora Jogo</title>
+<!-- Google Fonts: Lexend & Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#abd600",
+                    "on-surface": "#dae2fd",
+                    "on-tertiary-fixed": "#231b00",
+                    "error": "#ffb4ab",
+                    "secondary-fixed": "#e9ddff",
+                    "tertiary-container": "#ffe083",
+                    "error-container": "#93000a",
+                    "on-primary-fixed": "#161e00",
+                    "background": "#0b1326",
+                    "surface-container-lowest": "#060e20",
+                    "tertiary": "#ffffff",
+                    "surface-variant": "#2d3449",
+                    "tertiary-fixed-dim": "#eec200",
+                    "surface-dim": "#0b1326",
+                    "on-secondary-container": "#c4abff",
+                    "secondary-fixed-dim": "#d0bcff",
+                    "inverse-on-surface": "#283044",
+                    "secondary-container": "#571bc1",
+                    "primary-container": "#c3f400",
+                    "inverse-surface": "#dae2fd",
+                    "surface-bright": "#31394d",
+                    "on-surface-variant": "#c4c9ac",
+                    "surface-container-low": "#131b2e",
+                    "surface-container-highest": "#2d3449",
+                    "tertiary-fixed": "#ffe083",
+                    "surface-container-high": "#222a3d",
+                    "primary-fixed": "#c3f400",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-primary-fixed-variant": "#3c4d00",
+                    "on-error": "#690005",
+                    "on-secondary": "#3c0091",
+                    "surface-container": "#171f33",
+                    "primary": "#ffffff",
+                    "surface-tint": "#abd600",
+                    "outline": "#8e9379",
+                    "on-tertiary": "#3c2f00",
+                    "on-error-container": "#ffdad6",
+                    "on-background": "#dae2fd",
+                    "on-secondary-fixed": "#23005c",
+                    "on-tertiary-container": "#7a6200",
+                    "secondary": "#d0bcff",
+                    "on-primary-container": "#556d00",
+                    "inverse-primary": "#506600",
+                    "surface": "#0b1326",
+                    "on-primary": "#283500",
+                    "on-secondary-fixed-variant": "#5516be",
+                    "outline-variant": "#444933"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "margin-mobile": "16px",
+                    "gutter": "16px",
+                    "xl": "32px",
+                    "base": "4px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "title-lg": [
+                            "Lexend"
+                    ],
+                    "headline-md": [
+                            "Lexend"
+                    ],
+                    "display-lg": [
+                            "Lexend"
+                    ],
+                    "label-bold": [
+                            "Lexend"
+                    ],
+                    "body-large": [
+                            "Inter"
+                    ],
+                    "body-medium": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "title-lg": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-lg": [
+                            "40px",
+                            {
+                                    "lineHeight": "48px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-bold": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-large": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-medium": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-large min-h-screen pb-32 antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar (Shared Component) -->
+<header class="bg-slate-900/90 backdrop-blur-md text-[#CCFF00] font-['Lexend'] font-bold text-lg tracking-tight docked full-width top-0 sticky z-50 border-b border-slate-800 shadow-lg shadow-black/20 flex justify-between items-center px-4 h-16 w-full">
+<!-- Leading Avatar -->
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-150 cursor-pointer">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="A close-up portrait of an athletic young adult with short hair, sweating slightly after a workout, set against a dark, moody gym background. The lighting is dramatic, with cool neon blue and sharp white highlights emphasizing the subject's determined expression. The overall style is high-contrast and premium, fitting a modern sports app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiVd6xkIqIRiGfvXLLYuwC4vZJnCeNh7zwjjd1Oz8D-PwsU2669E-OTOPebgOJbcyh7VaMAuNX1UFrVkpanQlT_hIGsA-VPIX9w0XV9u7JsPSQ_4aOy3OkINSckUo7LD-b12-rWpy-pF17tI-lV-WdiOLCSn1VrmsrBFYtAkqaIbx311Ajtnv8-M_-fANpq8wrmeuLJICLGUu5bhezVzbsEPTA38geEy7ImF5LvPNFx_0cpWxnauiqhnOJvPP0xKp-2Y1qC6-Y9xaN"/>
+</div>
+<!-- Headline -->
+<div class="text-xl font-black italic text-[#CCFF00] tracking-tighter">
+            Bora Jogo
+        </div>
+<!-- Trailing Icon -->
+<button class="hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-150 p-2 -mr-2">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-screen-md mx-auto px-margin-mobile pt-lg space-y-lg">
+<!-- Top Action: Join with Code -->
+<section class="bg-surface-container border border-surface-container-highest rounded-xl p-4 flex items-center justify-between shadow-sm shadow-black/20 active:scale-[0.98] transition-transform cursor-pointer group">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary-container group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">key</span>
+</div>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">Entrar com Código</h2>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">Tem um convite? Junte-se à galera.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary-container transition-colors">chevron_right</span>
+</section>
+<!-- Page Context Header -->
+<header class="flex items-end justify-between px-1">
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight">Meus Grupos</h1>
+<span class="font-body-medium text-body-medium text-outline">3 grupos</span>
+</header>
+<!-- Groups List (Bento-style items) -->
+<div class="space-y-md">
+<!-- Group Card: Organizador -->
+<article class="bg-surface-container-low border border-surface-container-highest rounded-xl p-md flex flex-col sm:flex-row sm:items-center gap-md relative overflow-hidden group hover:border-outline-variant transition-colors">
+<!-- Inner subtle glow top-left -->
+<div class="absolute -top-10 -left-10 w-32 h-32 bg-tertiary-container/10 blur-2xl rounded-full pointer-events-none"></div>
+<div class="flex items-center gap-md flex-1">
+<div class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden shrink-0 border-2 border-surface-container-highest bg-surface-dim">
+<img alt="Pelada de Quinta" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A dynamic, low-angle shot of an amateur soccer ball sitting perfectly on well-maintained green artificial turf under powerful stadium floodlights. The background is a dark, moody navy blue sky, emphasizing the bright, high-contrast lighting on the ball. The aesthetic is highly polished and kinetic, evoking the feeling of a premium nighttime match." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJzHj4_kFqcFcYOH1gsroVjPx1yqIyjcOU0kOZ-SQbrz00s5tUXroZRnTgQdyD91G4tsFxBJA5SjtW4QmVmELHUfSZTXjIBckVVnh2Jt2w-a45sGQmt4nMQaM_qrvinpZPxfizD1csIOOmg_XIWnyukDik5N4SBwuJPC3GtIOSG2gGZFqoipaB-35soHtBHw9pwaXolgYIfC_1Tgb_-vKzL3h3KaN_eKiET0T4GOqGFkm0z9x150OAqzPLW-gSulmoCzbtophlesH3"/>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary-fixed-dim transition-colors">Pelada de Quinta</h3>
+<div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-xs font-body-medium text-body-medium text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span>Quinta, 20:30</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span>18 membros</span>
+</div>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex items-center sm:items-end justify-between sm:flex-col sm:justify-center mt-2 sm:mt-0 pt-3 sm:pt-0 border-t border-surface-container sm:border-0">
+<div class="px-3 py-1 rounded-full bg-tertiary-container/20 border border-tertiary-container/30 text-tertiary-container font-label-bold text-label-bold uppercase tracking-wider backdrop-blur-sm">
+                        Organizador
+                    </div>
+</div>
+</article>
+<!-- Group Card: Mensalista 1 -->
+<article class="bg-surface-container-low border border-surface-container-highest rounded-xl p-md flex flex-col sm:flex-row sm:items-center gap-md relative overflow-hidden group hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-md flex-1">
+<div class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden shrink-0 border-2 border-surface-container-highest bg-surface-dim">
+<img alt="Futebol dos Amigos" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A close-up shot of a group of amateur soccer players' legs and brightly colored neon cleats standing in a huddle on a dark indoor pitch. The lighting is dramatic, focused intensely on the cleats and lower legs against a deep shadow background. The mood is highly competitive and energetic, utilizing a modern, high-contrast visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoTYGDeyZTSrpaLOLvNmVYpy-Vtw3poJoRvnQlfarVS2F2cSnMB_MdSvwJXbSNEE0wnFcSr4gqKfzCPUD9POoxSc3cazH__Zou7HiAfoZeX_hlzPjFu2IJob-n1WZDcyukqf0ssgI0wV7bUU1RqlirCD3cLXCDg8g4m6XeHkQIlfT26q5jC40A6YTE9XTM2kfD4YFQhZbp7YuvqEDiIFGV2FoiBegMsax7modB4TnIaoc7TRdYZODdksTOauiFz5oziQmLgJ8KQcyz"/>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary-fixed-dim transition-colors">Futebol dos Amigos</h3>
+<div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-xs font-body-medium text-body-medium text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span>Sábado, 09:00</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span>22 membros</span>
+</div>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex items-center sm:items-end justify-between sm:flex-col sm:justify-center mt-2 sm:mt-0 pt-3 sm:pt-0 border-t border-surface-container sm:border-0">
+<div class="px-3 py-1 rounded-full bg-secondary-container/20 border border-secondary-container/30 text-on-secondary-container font-label-bold text-label-bold uppercase tracking-wider backdrop-blur-sm">
+                        Mensalista
+                    </div>
+</div>
+</article>
+<!-- Group Card: Mensalista 2 -->
+<article class="bg-surface-container-low border border-surface-container-highest rounded-xl p-md flex flex-col sm:flex-row sm:items-center gap-md relative overflow-hidden group hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-md flex-1">
+<div class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden shrink-0 border-2 border-surface-container-highest bg-surface-dim">
+<img alt="Liga de Domingo" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A striking image of a weathered golden trophy cup sitting on a dark, textured slate surface. The lighting is cinematic and moody, with a strong rim light defining the edges of the metallic cup against a pure black background. The overall tone is prestigious and rewarding, fitting a modern, premium dark-mode interface for sports achievements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz8v1i9c-nfYEwavu76Qgx84afbf6isjvzwDwExejlf81CqjkbbAmfn372YQhJz5-1JjKewqOOWT3yXa7wNer1Myaa-qifkVugR8JGS18BFjous1M4uX8clv9zl41xSYkBTRwxENnMvf0ENe1Oea6OPIOEtJpGSsDKPkH5x9dVW8MlKAquVEiH-hDyJM3HaGaJCbLhEhmuVCWdwHn0XWVhI-DakERK6sbGqbT5pWi8ecm914QdnjVSvfhi3bsg9A2u_XSeCbxE-HFV"/>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary-fixed-dim transition-colors">Liga de Domingo</h3>
+<div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-xs font-body-medium text-body-medium text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span>Domingo, 16:00</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span>45 membros</span>
+</div>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex items-center sm:items-end justify-between sm:flex-col sm:justify-center mt-2 sm:mt-0 pt-3 sm:pt-0 border-t border-surface-container sm:border-0">
+<div class="px-3 py-1 rounded-full bg-secondary-container/20 border border-secondary-container/30 text-on-secondary-container font-label-bold text-label-bold uppercase tracking-wider backdrop-blur-sm">
+                        Mensalista
+                    </div>
+</div>
+</article>
+</div>
+</main>
+<!-- Floating Action Button (FAB) -->
+<button class="fixed bottom-28 right-6 w-14 h-14 bg-primary-container text-on-primary-container rounded-2xl flex items-center justify-center shadow-[0_8px_24px_rgba(195,244,0,0.3)] hover:shadow-[0_12px_32px_rgba(195,244,0,0.4)] hover:-translate-y-1 active:scale-95 active:translate-y-0 transition-all duration-200 z-40 group">
+<span class="material-symbols-outlined text-3xl group-hover:rotate-90 transition-transform duration-300" style="font-variation-settings: 'FILL' 1, 'wght' 600;">add</span>
+</button>
+<!-- BottomNavBar (Shared Component) -->
+<!-- Applying structural logic and ensuring "Groups" is the active highlighted state -->
+<nav class="bg-slate-900/95 backdrop-blur-xl font-['Lexend'] text-[10px] font-semibold uppercase tracking-widest fixed bottom-0 left-0 w-full rounded-t-2xl border-t border-slate-800 shadow-[0_-4px_20px_rgba(0,0,0,0.5)] z-50 flex justify-around items-center h-20 pb-safe px-2 md:hidden">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 gap-1" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span>Home</span>
+</a>
+<!-- Games -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 gap-1" href="#">
+<span class="material-symbols-outlined text-2xl">sports_soccer</span>
+<span>Games</span>
+</a>
+<!-- Groups (ACTIVE) -->
+<a class="flex flex-col items-center justify-center text-[#CCFF00] drop-shadow-[0_0_8px_rgba(204,255,0,0.5)] transition-colors active:scale-90 transition-transform duration-200 w-16 gap-1" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">groups</span>
+<span>Groups</span>
+</a>
+<!-- Ranking -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 gap-1" href="#">
+<span class="material-symbols-outlined text-2xl">leaderboard</span>
+<span>Ranking</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 gap-1" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>

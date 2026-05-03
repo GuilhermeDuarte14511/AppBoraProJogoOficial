@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bora Jogo - Histórico</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Lexend:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed": "#23005c",
+                      "on-background": "#dae2fd",
+                      "tertiary-fixed": "#ffe083",
+                      "on-primary-fixed-variant": "#3c4d00",
+                      "surface-dim": "#0b1326",
+                      "surface": "#0b1326",
+                      "on-error": "#690005",
+                      "surface-variant": "#2d3449",
+                      "secondary-fixed": "#e9ddff",
+                      "on-secondary-fixed-variant": "#5516be",
+                      "surface-container-low": "#131b2e",
+                      "on-tertiary-fixed": "#231b00",
+                      "on-tertiary": "#3c2f00",
+                      "on-primary": "#283500",
+                      "on-secondary-container": "#c4abff",
+                      "surface-container-lowest": "#060e20",
+                      "secondary": "#d0bcff",
+                      "inverse-surface": "#dae2fd",
+                      "error-container": "#93000a",
+                      "surface-container": "#171f33",
+                      "secondary-fixed-dim": "#d0bcff",
+                      "primary-fixed-dim": "#abd600",
+                      "tertiary": "#ffffff",
+                      "primary-container": "#c3f400",
+                      "tertiary-fixed-dim": "#eec200",
+                      "surface-container-high": "#222a3d",
+                      "secondary-container": "#571bc1",
+                      "primary-fixed": "#c3f400",
+                      "on-primary-fixed": "#161e00",
+                      "inverse-primary": "#506600",
+                      "on-tertiary-fixed-variant": "#574500",
+                      "on-primary-container": "#556d00",
+                      "outline-variant": "#444933",
+                      "on-secondary": "#3c0091",
+                      "on-error-container": "#ffdad6",
+                      "surface-container-highest": "#2d3449",
+                      "on-surface": "#dae2fd",
+                      "primary": "#ffffff",
+                      "on-surface-variant": "#c4c9ac",
+                      "outline": "#8e9379",
+                      "on-tertiary-container": "#7a6200",
+                      "background": "#0b1326",
+                      "surface-tint": "#abd600",
+                      "surface-bright": "#31394d",
+                      "error": "#ffb4ab",
+                      "tertiary-container": "#ffe083",
+                      "inverse-on-surface": "#283044"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "xl": "32px",
+                      "base": "4px",
+                      "margin-mobile": "16px",
+                      "sm": "8px",
+                      "gutter": "16px",
+                      "md": "16px",
+                      "lg": "24px"
+              },
+              "fontFamily": {
+                      "body-large": ["Inter"],
+                      "headline-md": ["Lexend"],
+                      "label-bold": ["Lexend"],
+                      "title-lg": ["Lexend"],
+                      "display-lg": ["Lexend"],
+                      "body-medium": ["Inter"]
+              },
+              "fontSize": {
+                      "body-large": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "label-bold": ["12px", {"lineHeight": "16px", "fontWeight": "700"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-medium": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-large text-body-large min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed docked full-width top-0 z-[60] bg-slate-900 border-b border-slate-800 flex justify-between items-center w-full px-4 h-16 flat no shadows">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-slate-700 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="A striking, professional-grade profile photograph of an amateur soccer player. The portrait features moody, high-contrast lighting with a subtle neon green rim light on the edge of the face, capturing a serious, competitive expression. The background is a deep, dark navy blue, enhancing the modern kinetic, sports broadcast aesthetic of the overall design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg6Jg4ulhoZ7YMHXhbkgYXbf1z61OZlCYta1O2FzzH8lwIkERx66_vTB7zaysO8uPAOOB2HmopKCHUyWq6h0q_qTUgQm8kMa1ApwYlEogGQf9T1ntgXiAzy2dZx-w45zK2Lo-fXZ7aoQqFfyMBh5uG_9AchDzdp9NbaKvyY1iVyNwhHEvgONKC9D-qOfJseKIbigyYyiF0ARBLRAcHNjCCAl1OckOAyQjwvjCsCD4JIXJNAPNceqRKV596Fos7-ZNScrG1pP_YDjDd"/>
+</div>
+</div>
+<div class="text-xl font-black italic text-lime-400 font-lexend tracking-tight">
+            Bora Jogo
+        </div>
+<button class="text-lime-400 hover:opacity-80 active:scale-95 transition-transform flex items-center justify-center w-10 h-10">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-[88px] pb-[104px] px-margin-mobile md:px-lg max-w-[1200px] mx-auto flex flex-col gap-lg">
+<!-- Header Section -->
+<section class="flex flex-col gap-sm">
+<h1 class="font-display-lg text-display-lg text-tertiary">Histórico de Partidas</h1>
+<p class="font-body-medium text-body-medium text-on-surface-variant">Acompanhe seu desempenho nas últimas partidas. Apenas jogos finalizados e confirmados.</p>
+</section>
+<!-- Form Summary Card (Bento Style) -->
+<section class="grid grid-cols-3 gap-sm p-4 rounded-xl bg-surface-container-low border border-outline-variant shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
+<div class="flex flex-col items-center justify-center p-sm bg-surface-container rounded-lg">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest mb-1">Jogos</span>
+<span class="font-headline-md text-headline-md text-tertiary">12</span>
+</div>
+<div class="flex flex-col items-center justify-center p-sm bg-surface-container rounded-lg">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest mb-1">Gols</span>
+<span class="font-headline-md text-headline-md text-primary-fixed">8</span>
+</div>
+<div class="flex flex-col items-center justify-center p-sm bg-surface-container rounded-lg">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest mb-1">Média</span>
+<span class="font-headline-md text-headline-md text-tertiary-fixed drop-shadow-[0_0_8px_rgba(255,224,131,0.4)]">7.8</span>
+</div>
+</section>
+<!-- Match History Feed -->
+<section class="flex flex-col gap-md">
+<!-- Card 1: Win (Primary Indicator) -->
+<article class="relative flex flex-col p-md rounded-lg bg-gradient-to-br from-surface-variant to-surface-container-high border border-outline-variant overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-[4px] bg-primary-fixed shadow-[0_0_12px_rgba(195,244,0,0.5)]"></div>
+<!-- Match Meta -->
+<div class="flex justify-between items-center mb-sm pl-sm">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Liga de Domingo • 12 Out</span>
+<div class="px-2 py-0.5 rounded text-[10px] font-bold bg-primary-container/10 text-primary-fixed border border-primary-fixed/30">VITÓRIA</div>
+</div>
+<!-- Scoreboard -->
+<div class="flex items-center justify-between pl-sm mb-md">
+<div class="flex items-center gap-sm flex-1">
+<span class="font-title-lg text-title-lg text-tertiary truncate">Seu Time FC</span>
+</div>
+<div class="flex items-center gap-xs px-md">
+<span class="font-display-lg text-display-lg text-tertiary">3</span>
+<span class="font-title-lg text-title-lg text-on-surface-variant">-</span>
+<span class="font-display-lg text-display-lg text-on-surface-variant">1</span>
+</div>
+<div class="flex items-center justify-end gap-sm flex-1 text-right">
+<span class="font-body-large text-body-large text-on-surface-variant truncate">Rival City</span>
+</div>
+</div>
+<!-- Player Stats Pill -->
+<div class="ml-sm mt-auto bg-surface-container-lowest/50 rounded-lg p-sm flex items-center justify-between border border-white/5 backdrop-blur-sm">
+<div class="flex gap-lg">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">sports_soccer</span>
+<span class="font-label-bold text-label-bold text-tertiary">1</span>
+</div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">handshake</span>
+<span class="font-label-bold text-label-bold text-tertiary">2</span>
+</div>
+</div>
+<div class="flex items-center gap-xs pl-md border-l border-white/10">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Nota</span>
+<span class="font-title-lg text-title-lg text-tertiary-fixed drop-shadow-[0_0_8px_rgba(255,224,131,0.6)]">8.5</span>
+</div>
+</div>
+</article>
+<!-- Card 2: Draw (Tertiary Indicator) -->
+<article class="relative flex flex-col p-md rounded-lg bg-gradient-to-br from-surface-variant to-surface-container-high border border-outline-variant overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-[4px] bg-tertiary-fixed-dim"></div>
+<!-- Match Meta -->
+<div class="flex justify-between items-center mb-sm pl-sm">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Amistoso • 05 Out</span>
+<div class="px-2 py-0.5 rounded text-[10px] font-bold bg-tertiary-container/10 text-tertiary-fixed border border-tertiary-fixed/30">EMPATE</div>
+</div>
+<!-- Scoreboard -->
+<div class="flex items-center justify-between pl-sm mb-md">
+<div class="flex items-center gap-sm flex-1">
+<span class="font-title-lg text-title-lg text-tertiary truncate">Seu Time FC</span>
+</div>
+<div class="flex items-center gap-xs px-md">
+<span class="font-display-lg text-display-lg text-tertiary">2</span>
+<span class="font-title-lg text-title-lg text-on-surface-variant">-</span>
+<span class="font-display-lg text-display-lg text-tertiary">2</span>
+</div>
+<div class="flex items-center justify-end gap-sm flex-1 text-right">
+<span class="font-body-large text-body-large text-on-surface-variant truncate">Boleiros United</span>
+</div>
+</div>
+<!-- Player Stats Pill -->
+<div class="ml-sm mt-auto bg-surface-container-lowest/50 rounded-lg p-sm flex items-center justify-between border border-white/5 backdrop-blur-sm">
+<div class="flex gap-lg">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">sports_soccer</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant">0</span>
+</div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">handshake</span>
+<span class="font-label-bold text-label-bold text-tertiary">1</span>
+</div>
+</div>
+<div class="flex items-center gap-xs pl-md border-l border-white/10">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Nota</span>
+<span class="font-title-lg text-title-lg text-primary-fixed">7.2</span>
+</div>
+</div>
+</article>
+<!-- Card 3: Loss (Error Indicator) -->
+<article class="relative flex flex-col p-md rounded-lg bg-gradient-to-br from-surface-variant to-surface-container-high border border-outline-variant overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-[4px] bg-error"></div>
+<!-- Match Meta -->
+<div class="flex justify-between items-center mb-sm pl-sm">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Copa Municipal • 28 Set</span>
+<div class="px-2 py-0.5 rounded text-[10px] font-bold bg-error-container/20 text-error border border-error/30">DERROTA</div>
+</div>
+<!-- Scoreboard -->
+<div class="flex items-center justify-between pl-sm mb-md">
+<div class="flex items-center gap-sm flex-1">
+<span class="font-title-lg text-title-lg text-on-surface-variant truncate">Seu Time FC</span>
+</div>
+<div class="flex items-center gap-xs px-md">
+<span class="font-display-lg text-display-lg text-on-surface-variant">0</span>
+<span class="font-title-lg text-title-lg text-on-surface-variant">-</span>
+<span class="font-display-lg text-display-lg text-tertiary">1</span>
+</div>
+<div class="flex items-center justify-end gap-sm flex-1 text-right">
+<span class="font-body-large text-body-large text-tertiary truncate">Elite Squad</span>
+</div>
+</div>
+<!-- Player Stats Pill -->
+<div class="ml-sm mt-auto bg-surface-container-lowest/50 rounded-lg p-sm flex items-center justify-between border border-white/5 backdrop-blur-sm">
+<div class="flex gap-lg">
+<div class="flex items-center gap-xs opacity-50">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">sports_soccer</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant">0</span>
+</div>
+<div class="flex items-center gap-xs opacity-50">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">handshake</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant">0</span>
+</div>
+</div>
+<div class="flex items-center gap-xs pl-md border-l border-white/10">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Nota</span>
+<span class="font-title-lg text-title-lg text-on-surface-variant">6.0</span>
+</div>
+</div>
+</article>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed docked full-width bottom-0 rounded-t-2xl z-50 bg-slate-900/95 backdrop-blur-md border-t border-slate-800 shadow-[0_-4px_16px_rgba(0,0,0,0.4)] md:hidden">
+<div class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-4 pb-2">
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-lime-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1">sports_soccer</span>
+<span class="text-[10px] font-lexend font-bold uppercase">Match</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-lime-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1">leaderboard</span>
+<span class="text-[10px] font-lexend font-bold uppercase">Stats</span>
+</a>
+<!-- Active Tab -->
+<a class="flex flex-col items-center justify-center text-lime-400 bg-slate-800/50 rounded-xl px-3 py-1 hover:text-lime-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="text-[10px] font-lexend font-bold uppercase">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-lime-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="text-[10px] font-lexend font-bold uppercase">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

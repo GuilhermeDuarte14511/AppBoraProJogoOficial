@@ -1,0 +1,2138 @@
+extend type Mutation {
+  """
+  ✨ Insert a single `CaixaMovimentacao` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  caixaMovimentacao_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: CaixaMovimentacao_Data!
+  ): CaixaMovimentacao_KeyOutput! @fdc_generated(from: "CaixaMovimentacao", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `CartinhaJogador` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  cartinhaJogador_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: CartinhaJogador_Data!
+  ): CartinhaJogador_KeyOutput! @fdc_generated(from: "CartinhaJogador", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Convite` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  convite_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Convite_Data!
+  ): Convite_KeyOutput! @fdc_generated(from: "Convite", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `EstatisticaGoleiroPartida` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  estatisticaGoleiroPartida_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: EstatisticaGoleiroPartida_Data!
+  ): EstatisticaGoleiroPartida_KeyOutput! @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `EstatisticaPartida` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  estatisticaPartida_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: EstatisticaPartida_Data!
+  ): EstatisticaPartida_KeyOutput! @fdc_generated(from: "EstatisticaPartida", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `FirstAccessProgress` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  firstAccessProgress_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: FirstAccessProgress_Data!
+  ): FirstAccessProgress_KeyOutput! @fdc_generated(from: "FirstAccessProgress", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Grupo` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  grupo_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Grupo_Data!
+  ): Grupo_KeyOutput! @fdc_generated(from: "Grupo", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `GrupoMembro` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  grupoMembro_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: GrupoMembro_Data!
+  ): GrupoMembro_KeyOutput! @fdc_generated(from: "GrupoMembro", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `HistoricoOverall` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  historicoOverall_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: HistoricoOverall_Data!
+  ): HistoricoOverall_KeyOutput! @fdc_generated(from: "HistoricoOverall", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `JogadorSkills` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  jogadorSkill_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: JogadorSkills_Data!
+  ): JogadorSkills_KeyOutput! @fdc_generated(from: "JogadorSkills", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Notificacao` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  notificacao_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Notificacao_Data!
+  ): Notificacao_KeyOutput! @fdc_generated(from: "Notificacao", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Pagamento` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  pagamento_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Pagamento_Data!
+  ): Pagamento_KeyOutput! @fdc_generated(from: "Pagamento", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Partida` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  partida_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Partida_Data!
+  ): Partida_KeyOutput! @fdc_generated(from: "Partida", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `PartidaJogador` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  partidaJogador_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: PartidaJogador_Data!
+  ): PartidaJogador_KeyOutput! @fdc_generated(from: "PartidaJogador", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `SolicitacaoEntrada` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  solicitacaoEntrada_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: SolicitacaoEntrada_Data!
+  ): SolicitacaoEntrada_KeyOutput! @fdc_generated(from: "SolicitacaoEntrada", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `TimeJogador` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  timeJogador_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: TimeJogador_Data!
+  ): TimeJogador_KeyOutput! @fdc_generated(from: "TimeJogador", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `TimePartida` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  timePartida_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: TimePartida_Data!
+  ): TimePartida_KeyOutput! @fdc_generated(from: "TimePartida", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Usuario` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  usuario_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Usuario_Data!
+  ): Usuario_KeyOutput! @fdc_generated(from: "Usuario", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert `CaixaMovimentacao` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  caixaMovimentacao_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [CaixaMovimentacao_Data!]!
+  ): [CaixaMovimentacao_KeyOutput!]! @fdc_generated(from: "CaixaMovimentacao", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `CartinhaJogador` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  cartinhaJogador_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [CartinhaJogador_Data!]!
+  ): [CartinhaJogador_KeyOutput!]! @fdc_generated(from: "CartinhaJogador", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Convite` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  convite_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Convite_Data!]!
+  ): [Convite_KeyOutput!]! @fdc_generated(from: "Convite", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `EstatisticaGoleiroPartida` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  estatisticaGoleiroPartida_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [EstatisticaGoleiroPartida_Data!]!
+  ): [EstatisticaGoleiroPartida_KeyOutput!]! @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `EstatisticaPartida` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  estatisticaPartida_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [EstatisticaPartida_Data!]!
+  ): [EstatisticaPartida_KeyOutput!]! @fdc_generated(from: "EstatisticaPartida", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `FirstAccessProgress` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  firstAccessProgress_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [FirstAccessProgress_Data!]!
+  ): [FirstAccessProgress_KeyOutput!]! @fdc_generated(from: "FirstAccessProgress", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Grupo` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  grupo_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Grupo_Data!]!
+  ): [Grupo_KeyOutput!]! @fdc_generated(from: "Grupo", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `GrupoMembro` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  grupoMembro_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [GrupoMembro_Data!]!
+  ): [GrupoMembro_KeyOutput!]! @fdc_generated(from: "GrupoMembro", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `HistoricoOverall` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  historicoOverall_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [HistoricoOverall_Data!]!
+  ): [HistoricoOverall_KeyOutput!]! @fdc_generated(from: "HistoricoOverall", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `JogadorSkills` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  jogadorSkill_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [JogadorSkills_Data!]!
+  ): [JogadorSkills_KeyOutput!]! @fdc_generated(from: "JogadorSkills", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Notificacao` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  notificacao_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Notificacao_Data!]!
+  ): [Notificacao_KeyOutput!]! @fdc_generated(from: "Notificacao", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Pagamento` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  pagamento_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Pagamento_Data!]!
+  ): [Pagamento_KeyOutput!]! @fdc_generated(from: "Pagamento", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Partida` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  partida_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Partida_Data!]!
+  ): [Partida_KeyOutput!]! @fdc_generated(from: "Partida", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `PartidaJogador` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  partidaJogador_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [PartidaJogador_Data!]!
+  ): [PartidaJogador_KeyOutput!]! @fdc_generated(from: "PartidaJogador", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `SolicitacaoEntrada` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  solicitacaoEntrada_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [SolicitacaoEntrada_Data!]!
+  ): [SolicitacaoEntrada_KeyOutput!]! @fdc_generated(from: "SolicitacaoEntrada", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `TimeJogador` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  timeJogador_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [TimeJogador_Data!]!
+  ): [TimeJogador_KeyOutput!]! @fdc_generated(from: "TimeJogador", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `TimePartida` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  timePartida_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [TimePartida_Data!]!
+  ): [TimePartida_KeyOutput!]! @fdc_generated(from: "TimePartida", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Usuario` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  usuario_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Usuario_Data!]!
+  ): [Usuario_KeyOutput!]! @fdc_generated(from: "Usuario", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert or update a single `CaixaMovimentacao` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `CaixaMovimentacao`.
+  """
+  caixaMovimentacao_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: CaixaMovimentacao_Data!
+  ): CaixaMovimentacao_KeyOutput! @fdc_generated(from: "CaixaMovimentacao", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `CartinhaJogador` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `CartinhaJogador`.
+  """
+  cartinhaJogador_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: CartinhaJogador_Data!
+  ): CartinhaJogador_KeyOutput! @fdc_generated(from: "CartinhaJogador", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Convite` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Convite`.
+  """
+  convite_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Convite_Data!
+  ): Convite_KeyOutput! @fdc_generated(from: "Convite", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `EstatisticaGoleiroPartida` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `EstatisticaGoleiroPartida`.
+  """
+  estatisticaGoleiroPartida_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: EstatisticaGoleiroPartida_Data!
+  ): EstatisticaGoleiroPartida_KeyOutput! @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `EstatisticaPartida` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `EstatisticaPartida`.
+  """
+  estatisticaPartida_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: EstatisticaPartida_Data!
+  ): EstatisticaPartida_KeyOutput! @fdc_generated(from: "EstatisticaPartida", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `FirstAccessProgress` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `FirstAccessProgress`.
+  """
+  firstAccessProgress_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: FirstAccessProgress_Data!
+  ): FirstAccessProgress_KeyOutput! @fdc_generated(from: "FirstAccessProgress", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Grupo` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Grupo`.
+  """
+  grupo_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Grupo_Data!
+  ): Grupo_KeyOutput! @fdc_generated(from: "Grupo", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `GrupoMembro` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `GrupoMembro`.
+  """
+  grupoMembro_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: GrupoMembro_Data!
+  ): GrupoMembro_KeyOutput! @fdc_generated(from: "GrupoMembro", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `HistoricoOverall` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `HistoricoOverall`.
+  """
+  historicoOverall_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: HistoricoOverall_Data!
+  ): HistoricoOverall_KeyOutput! @fdc_generated(from: "HistoricoOverall", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `JogadorSkills` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `JogadorSkills`.
+  """
+  jogadorSkill_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: JogadorSkills_Data!
+  ): JogadorSkills_KeyOutput! @fdc_generated(from: "JogadorSkills", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Notificacao` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Notificacao`.
+  """
+  notificacao_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Notificacao_Data!
+  ): Notificacao_KeyOutput! @fdc_generated(from: "Notificacao", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Pagamento` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Pagamento`.
+  """
+  pagamento_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Pagamento_Data!
+  ): Pagamento_KeyOutput! @fdc_generated(from: "Pagamento", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Partida` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Partida`.
+  """
+  partida_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Partida_Data!
+  ): Partida_KeyOutput! @fdc_generated(from: "Partida", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `PartidaJogador` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `PartidaJogador`.
+  """
+  partidaJogador_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: PartidaJogador_Data!
+  ): PartidaJogador_KeyOutput! @fdc_generated(from: "PartidaJogador", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `SolicitacaoEntrada` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `SolicitacaoEntrada`.
+  """
+  solicitacaoEntrada_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: SolicitacaoEntrada_Data!
+  ): SolicitacaoEntrada_KeyOutput! @fdc_generated(from: "SolicitacaoEntrada", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `TimeJogador` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `TimeJogador`.
+  """
+  timeJogador_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: TimeJogador_Data!
+  ): TimeJogador_KeyOutput! @fdc_generated(from: "TimeJogador", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `TimePartida` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `TimePartida`.
+  """
+  timePartida_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: TimePartida_Data!
+  ): TimePartida_KeyOutput! @fdc_generated(from: "TimePartida", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Usuario` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Usuario`.
+  """
+  usuario_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Usuario_Data!
+  ): Usuario_KeyOutput! @fdc_generated(from: "Usuario", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update `CaixaMovimentacao` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `CaixaMovimentacao`.
+  """
+  caixaMovimentacao_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [CaixaMovimentacao_Data!]!
+  ): [CaixaMovimentacao_KeyOutput!]! @fdc_generated(from: "CaixaMovimentacao", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `CartinhaJogador` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `CartinhaJogador`.
+  """
+  cartinhaJogador_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [CartinhaJogador_Data!]!
+  ): [CartinhaJogador_KeyOutput!]! @fdc_generated(from: "CartinhaJogador", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Convite` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Convite`.
+  """
+  convite_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Convite_Data!]!
+  ): [Convite_KeyOutput!]! @fdc_generated(from: "Convite", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `EstatisticaGoleiroPartida` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `EstatisticaGoleiroPartida`.
+  """
+  estatisticaGoleiroPartida_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [EstatisticaGoleiroPartida_Data!]!
+  ): [EstatisticaGoleiroPartida_KeyOutput!]! @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `EstatisticaPartida` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `EstatisticaPartida`.
+  """
+  estatisticaPartida_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [EstatisticaPartida_Data!]!
+  ): [EstatisticaPartida_KeyOutput!]! @fdc_generated(from: "EstatisticaPartida", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `FirstAccessProgress` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `FirstAccessProgress`.
+  """
+  firstAccessProgress_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [FirstAccessProgress_Data!]!
+  ): [FirstAccessProgress_KeyOutput!]! @fdc_generated(from: "FirstAccessProgress", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Grupo` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Grupo`.
+  """
+  grupo_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Grupo_Data!]!
+  ): [Grupo_KeyOutput!]! @fdc_generated(from: "Grupo", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `GrupoMembro` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `GrupoMembro`.
+  """
+  grupoMembro_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [GrupoMembro_Data!]!
+  ): [GrupoMembro_KeyOutput!]! @fdc_generated(from: "GrupoMembro", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `HistoricoOverall` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `HistoricoOverall`.
+  """
+  historicoOverall_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [HistoricoOverall_Data!]!
+  ): [HistoricoOverall_KeyOutput!]! @fdc_generated(from: "HistoricoOverall", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `JogadorSkills` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `JogadorSkills`.
+  """
+  jogadorSkill_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [JogadorSkills_Data!]!
+  ): [JogadorSkills_KeyOutput!]! @fdc_generated(from: "JogadorSkills", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Notificacao` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Notificacao`.
+  """
+  notificacao_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Notificacao_Data!]!
+  ): [Notificacao_KeyOutput!]! @fdc_generated(from: "Notificacao", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Pagamento` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Pagamento`.
+  """
+  pagamento_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Pagamento_Data!]!
+  ): [Pagamento_KeyOutput!]! @fdc_generated(from: "Pagamento", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Partida` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Partida`.
+  """
+  partida_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Partida_Data!]!
+  ): [Partida_KeyOutput!]! @fdc_generated(from: "Partida", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `PartidaJogador` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `PartidaJogador`.
+  """
+  partidaJogador_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [PartidaJogador_Data!]!
+  ): [PartidaJogador_KeyOutput!]! @fdc_generated(from: "PartidaJogador", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `SolicitacaoEntrada` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `SolicitacaoEntrada`.
+  """
+  solicitacaoEntrada_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [SolicitacaoEntrada_Data!]!
+  ): [SolicitacaoEntrada_KeyOutput!]! @fdc_generated(from: "SolicitacaoEntrada", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `TimeJogador` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `TimeJogador`.
+  """
+  timeJogador_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [TimeJogador_Data!]!
+  ): [TimeJogador_KeyOutput!]! @fdc_generated(from: "TimeJogador", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `TimePartida` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `TimePartida`.
+  """
+  timePartida_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [TimePartida_Data!]!
+  ): [TimePartida_KeyOutput!]! @fdc_generated(from: "TimePartida", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Usuario` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Usuario`.
+  """
+  usuario_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Usuario_Data!]!
+  ): [Usuario_KeyOutput!]! @fdc_generated(from: "Usuario", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Update a single `CaixaMovimentacao` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `CaixaMovimentacao` or `null` if not found.
+  """
+  caixaMovimentacao_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: CaixaMovimentacao_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: CaixaMovimentacao_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: CaixaMovimentacao_Data!
+  ): CaixaMovimentacao_KeyOutput @fdc_generated(from: "CaixaMovimentacao", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `CartinhaJogador` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `CartinhaJogador` or `null` if not found.
+  """
+  cartinhaJogador_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: CartinhaJogador_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: CartinhaJogador_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: CartinhaJogador_Data!
+  ): CartinhaJogador_KeyOutput @fdc_generated(from: "CartinhaJogador", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Convite` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Convite` or `null` if not found.
+  """
+  convite_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Convite_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Convite_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Convite_Data!
+  ): Convite_KeyOutput @fdc_generated(from: "Convite", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `EstatisticaGoleiroPartida` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `EstatisticaGoleiroPartida` or `null` if not found.
+  """
+  estatisticaGoleiroPartida_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: EstatisticaGoleiroPartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: EstatisticaGoleiroPartida_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: EstatisticaGoleiroPartida_Data!
+  ): EstatisticaGoleiroPartida_KeyOutput @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `EstatisticaPartida` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `EstatisticaPartida` or `null` if not found.
+  """
+  estatisticaPartida_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: EstatisticaPartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: EstatisticaPartida_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: EstatisticaPartida_Data!
+  ): EstatisticaPartida_KeyOutput @fdc_generated(from: "EstatisticaPartida", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `FirstAccessProgress` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `FirstAccessProgress` or `null` if not found.
+  """
+  firstAccessProgress_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: FirstAccessProgress_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: FirstAccessProgress_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: FirstAccessProgress_Data!
+  ): FirstAccessProgress_KeyOutput @fdc_generated(from: "FirstAccessProgress", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Grupo` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Grupo` or `null` if not found.
+  """
+  grupo_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Grupo_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Grupo_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Grupo_Data!
+  ): Grupo_KeyOutput @fdc_generated(from: "Grupo", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `GrupoMembro` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `GrupoMembro` or `null` if not found.
+  """
+  grupoMembro_update(
+    """
+    The key used to identify the object.
+    """
+    key: GrupoMembro_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: GrupoMembro_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: GrupoMembro_Data!
+  ): GrupoMembro_KeyOutput @fdc_generated(from: "GrupoMembro", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `HistoricoOverall` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `HistoricoOverall` or `null` if not found.
+  """
+  historicoOverall_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: HistoricoOverall_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: HistoricoOverall_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: HistoricoOverall_Data!
+  ): HistoricoOverall_KeyOutput @fdc_generated(from: "HistoricoOverall", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `JogadorSkills` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `JogadorSkills` or `null` if not found.
+  """
+  jogadorSkill_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: JogadorSkills_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: JogadorSkills_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: JogadorSkills_Data!
+  ): JogadorSkills_KeyOutput @fdc_generated(from: "JogadorSkills", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Notificacao` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Notificacao` or `null` if not found.
+  """
+  notificacao_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Notificacao_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Notificacao_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Notificacao_Data!
+  ): Notificacao_KeyOutput @fdc_generated(from: "Notificacao", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Pagamento` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Pagamento` or `null` if not found.
+  """
+  pagamento_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Pagamento_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Pagamento_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Pagamento_Data!
+  ): Pagamento_KeyOutput @fdc_generated(from: "Pagamento", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Partida` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Partida` or `null` if not found.
+  """
+  partida_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Partida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Partida_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Partida_Data!
+  ): Partida_KeyOutput @fdc_generated(from: "Partida", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `PartidaJogador` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `PartidaJogador` or `null` if not found.
+  """
+  partidaJogador_update(
+    """
+    The key used to identify the object.
+    """
+    key: PartidaJogador_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PartidaJogador_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: PartidaJogador_Data!
+  ): PartidaJogador_KeyOutput @fdc_generated(from: "PartidaJogador", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `SolicitacaoEntrada` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `SolicitacaoEntrada` or `null` if not found.
+  """
+  solicitacaoEntrada_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: SolicitacaoEntrada_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: SolicitacaoEntrada_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: SolicitacaoEntrada_Data!
+  ): SolicitacaoEntrada_KeyOutput @fdc_generated(from: "SolicitacaoEntrada", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `TimeJogador` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `TimeJogador` or `null` if not found.
+  """
+  timeJogador_update(
+    """
+    The key used to identify the object.
+    """
+    key: TimeJogador_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: TimeJogador_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: TimeJogador_Data!
+  ): TimeJogador_KeyOutput @fdc_generated(from: "TimeJogador", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `TimePartida` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `TimePartida` or `null` if not found.
+  """
+  timePartida_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: TimePartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: TimePartida_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: TimePartida_Data!
+  ): TimePartida_KeyOutput @fdc_generated(from: "TimePartida", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Usuario` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Usuario` or `null` if not found.
+  """
+  usuario_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Usuario_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Usuario_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Usuario_Data!
+  ): Usuario_KeyOutput @fdc_generated(from: "Usuario", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update `CaixaMovimentacao` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  caixaMovimentacao_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: CaixaMovimentacao_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: CaixaMovimentacao_Data!
+  ): Int! @fdc_generated(from: "CaixaMovimentacao", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `CartinhaJogador` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  cartinhaJogador_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: CartinhaJogador_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: CartinhaJogador_Data!
+  ): Int! @fdc_generated(from: "CartinhaJogador", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Convite` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  convite_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Convite_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Convite_Data!
+  ): Int! @fdc_generated(from: "Convite", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `EstatisticaGoleiroPartida` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  estatisticaGoleiroPartida_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: EstatisticaGoleiroPartida_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: EstatisticaGoleiroPartida_Data!
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `EstatisticaPartida` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  estatisticaPartida_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: EstatisticaPartida_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: EstatisticaPartida_Data!
+  ): Int! @fdc_generated(from: "EstatisticaPartida", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `FirstAccessProgress` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  firstAccessProgress_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: FirstAccessProgress_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: FirstAccessProgress_Data!
+  ): Int! @fdc_generated(from: "FirstAccessProgress", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Grupo` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  grupo_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Grupo_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Grupo_Data!
+  ): Int! @fdc_generated(from: "Grupo", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `GrupoMembro` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  grupoMembro_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: GrupoMembro_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: GrupoMembro_Data!
+  ): Int! @fdc_generated(from: "GrupoMembro", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `HistoricoOverall` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  historicoOverall_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: HistoricoOverall_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: HistoricoOverall_Data!
+  ): Int! @fdc_generated(from: "HistoricoOverall", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `JogadorSkills` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  jogadorSkill_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: JogadorSkills_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: JogadorSkills_Data!
+  ): Int! @fdc_generated(from: "JogadorSkills", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Notificacao` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  notificacao_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Notificacao_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Notificacao_Data!
+  ): Int! @fdc_generated(from: "Notificacao", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Pagamento` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  pagamento_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Pagamento_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Pagamento_Data!
+  ): Int! @fdc_generated(from: "Pagamento", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Partida` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  partida_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Partida_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Partida_Data!
+  ): Int! @fdc_generated(from: "Partida", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `PartidaJogador` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  partidaJogador_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: PartidaJogador_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: PartidaJogador_Data!
+  ): Int! @fdc_generated(from: "PartidaJogador", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `SolicitacaoEntrada` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  solicitacaoEntrada_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: SolicitacaoEntrada_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: SolicitacaoEntrada_Data!
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `TimeJogador` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  timeJogador_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: TimeJogador_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: TimeJogador_Data!
+  ): Int! @fdc_generated(from: "TimeJogador", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `TimePartida` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  timePartida_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: TimePartida_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: TimePartida_Data!
+  ): Int! @fdc_generated(from: "TimePartida", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Usuario` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  usuario_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Usuario_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Usuario_Data!
+  ): Int! @fdc_generated(from: "Usuario", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Delete a single `CaixaMovimentacao` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  caixaMovimentacao_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: CaixaMovimentacao_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: CaixaMovimentacao_FirstRow
+  ): CaixaMovimentacao_KeyOutput @fdc_generated(from: "CaixaMovimentacao", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `CartinhaJogador` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  cartinhaJogador_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: CartinhaJogador_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: CartinhaJogador_FirstRow
+  ): CartinhaJogador_KeyOutput @fdc_generated(from: "CartinhaJogador", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Convite` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  convite_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Convite_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Convite_FirstRow
+  ): Convite_KeyOutput @fdc_generated(from: "Convite", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `EstatisticaGoleiroPartida` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  estatisticaGoleiroPartida_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: EstatisticaGoleiroPartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: EstatisticaGoleiroPartida_FirstRow
+  ): EstatisticaGoleiroPartida_KeyOutput @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `EstatisticaPartida` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  estatisticaPartida_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: EstatisticaPartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: EstatisticaPartida_FirstRow
+  ): EstatisticaPartida_KeyOutput @fdc_generated(from: "EstatisticaPartida", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `FirstAccessProgress` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  firstAccessProgress_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: FirstAccessProgress_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: FirstAccessProgress_FirstRow
+  ): FirstAccessProgress_KeyOutput @fdc_generated(from: "FirstAccessProgress", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Grupo` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  grupo_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Grupo_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Grupo_FirstRow
+  ): Grupo_KeyOutput @fdc_generated(from: "Grupo", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `GrupoMembro` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  grupoMembro_delete(
+    """
+    The key used to identify the object.
+    """
+    key: GrupoMembro_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: GrupoMembro_FirstRow
+  ): GrupoMembro_KeyOutput @fdc_generated(from: "GrupoMembro", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `HistoricoOverall` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  historicoOverall_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: HistoricoOverall_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: HistoricoOverall_FirstRow
+  ): HistoricoOverall_KeyOutput @fdc_generated(from: "HistoricoOverall", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `JogadorSkills` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  jogadorSkill_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: JogadorSkills_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: JogadorSkills_FirstRow
+  ): JogadorSkills_KeyOutput @fdc_generated(from: "JogadorSkills", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Notificacao` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  notificacao_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Notificacao_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Notificacao_FirstRow
+  ): Notificacao_KeyOutput @fdc_generated(from: "Notificacao", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Pagamento` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  pagamento_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Pagamento_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Pagamento_FirstRow
+  ): Pagamento_KeyOutput @fdc_generated(from: "Pagamento", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Partida` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  partida_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Partida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Partida_FirstRow
+  ): Partida_KeyOutput @fdc_generated(from: "Partida", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `PartidaJogador` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  partidaJogador_delete(
+    """
+    The key used to identify the object.
+    """
+    key: PartidaJogador_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PartidaJogador_FirstRow
+  ): PartidaJogador_KeyOutput @fdc_generated(from: "PartidaJogador", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `SolicitacaoEntrada` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  solicitacaoEntrada_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: SolicitacaoEntrada_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: SolicitacaoEntrada_FirstRow
+  ): SolicitacaoEntrada_KeyOutput @fdc_generated(from: "SolicitacaoEntrada", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `TimeJogador` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  timeJogador_delete(
+    """
+    The key used to identify the object.
+    """
+    key: TimeJogador_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: TimeJogador_FirstRow
+  ): TimeJogador_KeyOutput @fdc_generated(from: "TimeJogador", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `TimePartida` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  timePartida_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: TimePartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: TimePartida_FirstRow
+  ): TimePartida_KeyOutput @fdc_generated(from: "TimePartida", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Usuario` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  usuario_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Usuario_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Usuario_FirstRow
+  ): Usuario_KeyOutput @fdc_generated(from: "Usuario", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete `CaixaMovimentacao` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  caixaMovimentacao_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: CaixaMovimentacao_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "CaixaMovimentacao", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `CartinhaJogador` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  cartinhaJogador_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: CartinhaJogador_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Convite` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  convite_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Convite_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Convite", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `EstatisticaGoleiroPartida` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  estatisticaGoleiroPartida_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: EstatisticaGoleiroPartida_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `EstatisticaPartida` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  estatisticaPartida_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: EstatisticaPartida_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `FirstAccessProgress` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  firstAccessProgress_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: FirstAccessProgress_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "FirstAccessProgress", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Grupo` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  grupo_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Grupo_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `GrupoMembro` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  grupoMembro_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: GrupoMembro_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "GrupoMembro", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `HistoricoOverall` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  historicoOverall_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: HistoricoOverall_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `JogadorSkills` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  jogadorSkill_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: JogadorSkills_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Notificacao` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  notificacao_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Notificacao_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Notificacao", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Pagamento` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  pagamento_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Pagamento_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Partida` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  partida_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Partida_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Partida", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `PartidaJogador` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  partidaJogador_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: PartidaJogador_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaJogador", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `SolicitacaoEntrada` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  solicitacaoEntrada_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: SolicitacaoEntrada_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `TimeJogador` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  timeJogador_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: TimeJogador_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "TimeJogador", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `TimePartida` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  timePartida_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: TimePartida_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "TimePartida", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Usuario` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  usuario_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Usuario_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario", purpose: DELETE_MULTIPLE)
+}

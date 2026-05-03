@@ -1,0 +1,2 @@
+class ListNotificationsUseCase {}
+class MarkNotificationAsReadUseCase {}

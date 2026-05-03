@@ -1,0 +1,8 @@
+connectorId: "bora"
+generate:
+  dartSdk:
+    outputDir: "../../lib/core/data_connect/generated"
+    package: "bora_jogo_data_connect"
+    clientCache:
+      maxAge: "0s"
+      storage: "memory"

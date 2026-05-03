@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bora Jogo - Dashboard do Organizador</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#abd600",
+                        "on-surface": "#dae2fd",
+                        "on-tertiary-fixed": "#231b00",
+                        "error": "#ffb4ab",
+                        "secondary-fixed": "#e9ddff",
+                        "tertiary-container": "#ffe083",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#161e00",
+                        "background": "#0b1326",
+                        "surface-container-lowest": "#060e20",
+                        "tertiary": "#ffffff",
+                        "surface-variant": "#2d3449",
+                        "tertiary-fixed-dim": "#eec200",
+                        "surface-dim": "#0b1326",
+                        "on-secondary-container": "#c4abff",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "inverse-on-surface": "#283044",
+                        "secondary-container": "#571bc1",
+                        "primary-container": "#c3f400",
+                        "inverse-surface": "#dae2fd",
+                        "surface-bright": "#31394d",
+                        "on-surface-variant": "#c4c9ac",
+                        "surface-container-low": "#131b2e",
+                        "surface-container-highest": "#2d3449",
+                        "tertiary-fixed": "#ffe083",
+                        "surface-container-high": "#222a3d",
+                        "primary-fixed": "#c3f400",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "on-error": "#690005",
+                        "on-secondary": "#3c0091",
+                        "surface-container": "#171f33",
+                        "primary": "#ffffff",
+                        "surface-tint": "#abd600",
+                        "outline": "#8e9379",
+                        "on-tertiary": "#3c2f00",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#dae2fd",
+                        "on-secondary-fixed": "#23005c",
+                        "on-tertiary-container": "#7a6200",
+                        "secondary": "#d0bcff",
+                        "on-primary-container": "#556d00",
+                        "inverse-primary": "#506600",
+                        "surface": "#0b1326",
+                        "on-primary": "#283500",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "outline-variant": "#444933"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "title-lg": ["Lexend"],
+                        "headline-md": ["Lexend"],
+                        "display-lg": ["Lexend"],
+                        "label-bold": ["Lexend"],
+                        "body-large": ["Inter"],
+                        "body-medium": ["Inter"]
+                    },
+                    "fontSize": {
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-bold": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "body-large": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-medium": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen pb-[100px]">
+<!-- TopAppBar -->
+<header class="bg-slate-900/90 backdrop-blur-md text-[#CCFF00] font-['Lexend'] font-bold text-lg tracking-tight docked full-width top-0 sticky z-50 border-b border-slate-800 shadow-lg shadow-black/20 flex justify-between items-center px-4 h-16 w-full">
+<div class="flex items-center gap-md hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-150 cursor-pointer">
+<img alt="User profile picture" class="w-8 h-8 rounded-full border-[1.5px] border-primary-container object-cover" data-alt="A close-up studio portrait of a serious young man with a neat haircut, lit by dynamic dual-tone lighting. A strong neon green light hits the right side of his face, contrasting with a deep navy blue shadow on the left. The background is pure black, creating a high-contrast, premium athletic aesthetic suitable for a modern sports app profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzn8gX9HYYYcLKBeFUFwqkmClySgoNk1qwrgjbAAsTbR0F4K6GKLu5-YA1lHOifm-8jvPXhCoaK2URtl-bKQU7VfT_szymSq2fZwhVTFBFla-OAwQ3q13wEwCp2frZy8_J8hKg7ZAOOfm4VbE8j8M1-GpLp-Lh2pkYJK0H9cZFEwA5wJpVHX9RUB-fUEZ5XBUvcbjbu9lK9iMNVFN2DpFtppPHp-uNSWIppeZmGyvPtY0gEpKU41xoe5gfaPaeX7daWR4AHvp62_ty"/>
+</div>
+<div class="text-xl font-black italic text-[#CCFF00] tracking-tighter">Bora Jogo</div>
+<button class="hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-150 flex items-center justify-center w-8 h-8 rounded-full bg-surface-container-high relative">
+<span class="material-symbols-outlined" style="font-size: 20px;">notifications</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span>
+</button>
+</header>
+<main class="max-w-[1200px] mx-auto w-full px-margin-mobile pt-lg flex flex-col gap-lg">
+<!-- Header Section -->
+<section class="relative bg-surface-container-low rounded-xl border border-outline-variant p-lg overflow-hidden shadow-lg flex flex-col justify-end min-h-[140px]">
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-low via-surface-container/80 to-transparent z-10"></div>
+<div class="absolute inset-0 opacity-30 bg-cover bg-center" data-alt="A low-angle, dramatic wide shot of a local artificial turf soccer field illuminated by intense floodlights against a pitch-black night sky. The glowing green turf contrasts sharply with the deep shadows. Particles of rubber and dust are visible in the bright beams of light, conveying a sense of gritty, high-energy competitive amateur sports." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDA0BNW8v-RdaSvVW2mjqrsg8f5Yl34QbYsosn4k8wDCJcv9HodpKSFmphQW3euM3M8ThyKJ279Z_e0t0yy04qzedRu0pZrcwCbcBDfxubrVHsDuONDm5xOEjidIkRX_FJxMCLiUHZYMB9qTXgKGl0j5eGk98DRoSsARKq9UnNFUwh0PwWQGyoiJqHvdfZjiW273tpndHB7NlrQ9NLSTqFjlG6kpNq0QQDmMcC1mPRnl7ONu4kTgQBWi4WMLm-w81d8eflWhkdEmZ8k');"></div>
+<div class="relative z-20">
+<p class="font-label-bold text-label-bold text-primary-container uppercase tracking-wider mb-xs">Painel do Organizador</p>
+<h1 class="font-display-lg text-display-lg text-primary">Elite da Quarta</h1>
+</div>
+</section>
+<!-- Primary Action Bento Grid -->
+<section class="grid grid-cols-3 gap-sm">
+<button class="col-span-1 bg-primary-container text-on-primary-container h-[72px] rounded-xl flex flex-col items-center justify-center gap-xs active:scale-95 transition-transform duration-150 shadow-[0_0_15px_rgba(195,244,0,0.2)]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-label-bold text-label-bold text-center leading-tight">Criar<br/>Partida</span>
+</button>
+<button class="col-span-1 bg-surface-container text-on-surface h-[72px] rounded-xl border border-outline-variant flex flex-col items-center justify-center gap-xs active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined text-secondary-fixed-dim">shuffle</span>
+<span class="font-label-bold text-label-bold text-center leading-tight">Sortear<br/>Times</span>
+</button>
+<button class="col-span-1 bg-surface-container text-on-surface h-[72px] rounded-xl border border-outline-variant flex flex-col items-center justify-center gap-xs active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined text-tertiary-fixed-dim">bar_chart</span>
+<span class="font-label-bold text-label-bold text-center leading-tight">Lançar<br/>Estatísticas</span>
+</button>
+</section>
+<!-- Next Match Card -->
+<section class="bg-surface-container-high rounded-xl border border-outline-variant p-md relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/5 rounded-full blur-2xl -mr-10 -mt-10"></div>
+<div class="flex justify-between items-start mb-md relative z-10">
+<div>
+<div class="flex items-center gap-sm mb-xs">
+<h2 class="font-title-lg text-title-lg text-primary">Próxima Partida</h2>
+<span class="bg-primary-container/20 text-primary-fixed-dim font-label-bold text-label-bold px-2 py-1 rounded-full border border-primary-fixed-dim/30">Confirmada</span>
+</div>
+<p class="font-body-medium text-body-medium text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span> Qua, 20:30 • Arena Society
+                    </p>
+</div>
+</div>
+<div class="bg-surface-container rounded-lg p-sm border border-outline-variant/50 relative z-10 flex flex-col gap-xs">
+<div class="flex justify-between items-center">
+<span class="font-body-medium text-body-medium text-on-surface">Lista de Presença</span>
+<span class="font-label-bold text-label-bold text-primary-container">14/14</span>
+</div>
+<div class="w-full bg-surface-container-lowest rounded-full h-2">
+<div class="bg-primary-container h-2 rounded-full w-full shadow-[0_0_8px_rgba(195,244,0,0.5)]"></div>
+</div>
+</div>
+</section>
+<!-- Metrics Bento Row -->
+<section class="grid grid-cols-2 gap-sm">
+<!-- Saldo -->
+<div class="bg-surface-container rounded-xl border border-outline-variant p-md flex flex-col gap-xs justify-between">
+<div class="flex items-center gap-sm text-on-surface-variant">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-body-medium text-body-medium">Saldo do Caixa</span>
+</div>
+<div class="font-headline-md text-headline-md text-primary">R$ 450,00</div>
+</div>
+<!-- Pendências / Solicitações -->
+<div class="flex flex-col gap-sm">
+<div class="bg-surface-container rounded-xl border border-error-container/50 p-sm flex justify-between items-center h-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error">warning</span>
+<span class="font-body-medium text-body-medium text-on-surface">Pendências</span>
+</div>
+<span class="font-label-bold text-label-bold text-error bg-error-container/30 px-2 py-1 rounded-md">R$ 90,00</span>
+</div>
+<div class="bg-surface-container rounded-xl border border-outline-variant p-sm flex justify-between items-center h-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed">group_add</span>
+<span class="font-body-medium text-body-medium text-on-surface">Solicitações</span>
+</div>
+<span class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-bold text-[10px]">3</span>
+</div>
+</div>
+</section>
+<!-- Mini Ranking -->
+<section class="flex flex-col gap-md">
+<h3 class="font-title-lg text-title-lg text-primary flex items-center gap-sm">
+<span class="material-symbols-outlined text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+                Destaques
+            </h3>
+<div class="grid grid-cols-2 gap-sm">
+<!-- Melhor do Mês MVP Card -->
+<div class="rounded-xl p-[1px] bg-gradient-to-br from-tertiary-fixed/60 via-surface-container to-surface-container">
+<div class="bg-surface-container-highest rounded-[11px] p-sm h-full flex items-center gap-sm relative overflow-hidden">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-tertiary-fixed/10 rounded-full blur-xl"></div>
+<img alt="MVP Player" class="w-12 h-12 rounded-lg border border-tertiary-fixed-dim object-cover z-10" data-alt="A tight, high-contrast studio portrait of a focused male soccer player. He has sweat on his brow, conveying intense physical effort. The lighting is cinematic, with a warm golden rim light outlining his profile against a dark, moody background, establishing a 'legendary card' aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABCQJ7fVHCxWeD38d6ZoMaSp_8fvaN32XPn7G3wTE5Lgko2LoVR2p7uXDMD_GYD2KbVmME9BBl1f37LIZ9oHIV4poUZ3A_3f9j7fsiyqscE-DjXpqt5-83bUIbFczbK85eGQhDDySTlovPdftkBIeaxYqEyu8m_VeFZMD98PONhuqk-Tb6yQYXEGSdlndPzc0ODgnl-RE73oCcN7dM_XVhtnyXcSFZyZjgRAN_4BoO3m9r0A0EOmb2XwS3xY8XD-oxOM0PMlt9fAap"/>
+<div class="z-10">
+<p class="font-label-bold text-[10px] text-tertiary-fixed uppercase tracking-wider">Melhor do Mês</p>
+<p class="font-body-large text-body-large text-primary font-bold">Juninho</p>
+<p class="font-body-medium text-[12px] text-on-surface-variant mt-[-2px]">Média 8.5</p>
+</div>
+</div>
+</div>
+<!-- Top Artilheiro Card -->
+<div class="bg-surface-container rounded-xl border border-outline-variant p-sm flex items-center gap-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-variant flex items-center justify-center border border-outline-variant/50">
+<span class="material-symbols-outlined text-on-surface-variant text-[28px]">sports_soccer</span>
+</div>
+<div>
+<p class="font-label-bold text-[10px] text-on-surface-variant uppercase tracking-wider">Artilheiro</p>
+<p class="font-body-large text-body-large text-primary font-bold">Marcão</p>
+<p class="font-body-medium text-[12px] text-primary-fixed-dim mt-[-2px]">12 Gols</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-2 bg-slate-900/95 backdrop-blur-xl font-['Lexend'] text-[10px] font-semibold uppercase tracking-widest rounded-t-2xl border-t border-slate-800 shadow-[0_-4px_20px_rgba(0,0,0,0.5)] md:hidden">
+<a class="flex flex-col items-center justify-center text-[#CCFF00] drop-shadow-[0_0_8px_rgba(204,255,0,0.5)] active:scale-90 transition-transform duration-200 w-16 gap-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span>Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 gap-1" href="#">
+<span class="material-symbols-outlined">sports_soccer</span>
+<span>Games</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 gap-1" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span>Groups</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 gap-1" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<span>Ranking</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 gap-1" href="#">
+<span class="material-symbols-outlined">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>

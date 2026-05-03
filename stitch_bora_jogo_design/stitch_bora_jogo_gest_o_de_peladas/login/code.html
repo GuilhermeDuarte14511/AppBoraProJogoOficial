@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bora Jogo - Entrar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-primary": "#506600",
+                    "surface-bright": "#31394d",
+                    "secondary-fixed": "#e9ddff",
+                    "surface-variant": "#2d3449",
+                    "on-secondary-container": "#c4abff",
+                    "on-background": "#dae2fd",
+                    "on-primary": "#283500",
+                    "on-secondary-fixed": "#23005c",
+                    "surface-container-lowest": "#060e20",
+                    "on-error-container": "#ffdad6",
+                    "on-primary-container": "#556d00",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "tertiary-fixed-dim": "#eec200",
+                    "on-tertiary": "#3c2f00",
+                    "tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#231b00",
+                    "surface-container": "#171f33",
+                    "primary": "#ffffff",
+                    "on-primary-fixed": "#161e00",
+                    "surface-container-low": "#131b2e",
+                    "secondary-container": "#571bc1",
+                    "on-secondary-fixed-variant": "#5516be",
+                    "primary-fixed": "#c3f400",
+                    "outline": "#8e9379",
+                    "on-secondary": "#3c0091",
+                    "inverse-surface": "#dae2fd",
+                    "background": "#0b1326",
+                    "secondary-fixed-dim": "#d0bcff",
+                    "surface-container-high": "#222a3d",
+                    "error-container": "#93000a",
+                    "surface-dim": "#0b1326",
+                    "on-surface-variant": "#c4c9ac",
+                    "surface": "#0b1326",
+                    "inverse-on-surface": "#283044",
+                    "error": "#ffb4ab",
+                    "primary-fixed-dim": "#abd600",
+                    "on-surface": "#dae2fd",
+                    "on-tertiary-container": "#7a6200",
+                    "tertiary-fixed": "#ffe083",
+                    "secondary": "#d0bcff",
+                    "on-primary-fixed-variant": "#3c4d00",
+                    "on-error": "#690005",
+                    "outline-variant": "#444933",
+                    "primary-container": "#c3f400",
+                    "surface-tint": "#abd600",
+                    "tertiary-container": "#ffe083",
+                    "surface-container-highest": "#2d3449"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "4px",
+                    "xl": "32px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "gutter": "16px",
+                    "margin-mobile": "16px",
+                    "xs": "4px",
+                    "lg": "24px"
+            },
+            "fontFamily": {
+                    "body-large": ["Inter"],
+                    "title-lg": ["Lexend"],
+                    "headline-md": ["Lexend"],
+                    "body-medium": ["Inter"],
+                    "display-lg": ["Lexend"],
+                    "label-bold": ["Lexend"]
+            },
+            "fontSize": {
+                    "body-large": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-medium": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-bold": ["12px", {"lineHeight": "16px", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-large min-h-screen flex items-center justify-center p-margin-mobile antialiased relative overflow-hidden">
+<!-- Abstract Background Element for depth -->
+<div class="absolute top-[-10%] right-[-10%] w-96 h-96 bg-primary-fixed/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-96 h-96 bg-secondary-container/20 rounded-full blur-[100px] pointer-events-none"></div>
+<main class="w-full max-w-md flex flex-col z-10">
+<!-- Header Section -->
+<header class="flex flex-col items-center mb-xl text-center">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-high border border-outline-variant flex items-center justify-center mb-md shadow-lg shadow-black/20">
+<span class="material-symbols-outlined text-[32px] text-primary-fixed" data-icon="sports_soccer">sports_soccer</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary-fixed italic tracking-tighter uppercase">Bora Jogo</h1>
+<p class="font-body-large text-body-large text-on-surface-variant mt-sm px-md">
+                Entre para gerenciar ou participar dos seus jogos
+            </p>
+</header>
+<!-- Form Section -->
+<form class="flex flex-col gap-md mb-lg w-full">
+<!-- Email Field -->
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-md flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant group-focus-within:text-primary-fixed transition-colors" data-icon="mail">mail</span>
+</div>
+<input class="w-full h-14 bg-surface-container-highest border-b-2 border-outline-variant focus:border-primary-fixed focus:outline-none rounded-t-lg pl-[48px] pr-md font-body-large text-body-large text-on-surface placeholder:text-on-surface-variant/50 transition-colors" id="email" placeholder="E-mail" type="email"/>
+</div>
+<!-- Password Field -->
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-md flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant group-focus-within:text-primary-fixed transition-colors" data-icon="lock">lock</span>
+</div>
+<input class="w-full h-14 bg-surface-container-highest border-b-2 border-outline-variant focus:border-primary-fixed focus:outline-none rounded-t-lg pl-[48px] pr-md font-body-large text-body-large text-on-surface placeholder:text-on-surface-variant/50 transition-colors" id="password" placeholder="Senha" type="password"/>
+</div>
+<!-- Forgot Password Link -->
+<div class="flex justify-end w-full mb-xs">
+<a class="font-label-bold text-label-bold text-primary-fixed hover:text-primary-fixed-dim transition-colors py-xs" href="#">
+                    Esqueci minha senha
+                </a>
+</div>
+<!-- Primary Action Button -->
+<button class="w-full h-[56px] bg-primary-fixed text-on-primary-fixed font-label-bold text-label-bold uppercase tracking-wider rounded-xl hover:bg-primary-fixed-dim active:scale-95 transition-all duration-150 shadow-lg shadow-primary-fixed/20 flex items-center justify-center mt-sm" type="button">
+                Entrar
+            </button>
+</form>
+<!-- Divider -->
+<div class="flex items-center w-full gap-md mb-lg opacity-60">
+<div class="h-px bg-outline-variant flex-1"></div>
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Ou</span>
+<div class="h-px bg-outline-variant flex-1"></div>
+</div>
+<!-- Social Logins -->
+<div class="flex flex-col gap-sm mb-xl w-full">
+<button class="w-full h-[56px] bg-transparent border border-outline-variant text-on-surface font-label-bold text-label-bold rounded-xl hover:bg-surface-container-highest active:scale-95 transition-all duration-150 flex items-center justify-center gap-sm" type="button">
+<svg class="w-5 h-5" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+                Entrar com Google
+            </button>
+<button class="w-full h-[56px] bg-transparent border border-outline-variant text-on-surface font-label-bold text-label-bold rounded-xl hover:bg-surface-container-highest active:scale-95 transition-all duration-150 flex items-center justify-center gap-sm" type="button">
+<svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.365 7.14c-1.39 0-2.81.9-3.7 1.87-.77.83-1.42 2-1.28 3.14 1.5.06 2.85-.75 3.65-1.72.84-.96 1.48-2.23 1.33-3.29zM16.595 12.3c-.03-2.61 2.13-3.87 2.22-3.92-1.21-1.77-3.1-2.02-3.77-2.05-1.61-.16-3.14.95-3.96.95-.82 0-2.09-.92-3.44-.9-1.75.03-3.37 1.02-4.28 2.6-1.85 3.2-.48 7.95 1.32 10.56.88 1.27 1.91 2.68 3.29 2.63 1.33-.05 1.83-.86 3.44-.86 1.6 0 2.07.86 3.46.83 1.41-.03 2.31-1.3 3.16-2.54 1.01-1.48 1.42-2.91 1.45-2.98-.03-.02-2.79-1.07-2.88-4.3z"></path>
+</svg>
+                Entrar com Apple
+            </button>
+</div>
+<!-- Footer Link -->
+<div class="text-center">
+<p class="font-body-medium text-body-medium text-on-surface-variant">
+                Não tem uma conta? 
+                <a class="font-label-bold text-label-bold text-primary-fixed hover:text-primary-fixed-dim hover:underline transition-all ml-xs" href="#">Criar conta</a>
+</p>
+</div>
+</main>
+</body></html>

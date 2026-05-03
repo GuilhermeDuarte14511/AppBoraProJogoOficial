@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-width=1.0" name="viewport"/>
+<title>Bora Jogo - Início</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Lexend:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#ffe083",
+                        "surface-tint": "#abd600",
+                        "surface-dim": "#0b1326",
+                        "primary": "#ffffff",
+                        "on-tertiary-fixed": "#231b00",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-container": "#ffe083",
+                        "surface-bright": "#31394d",
+                        "inverse-on-surface": "#283044",
+                        "surface-container-highest": "#2d3449",
+                        "surface-container": "#171f33",
+                        "surface": "#0b1326",
+                        "surface-container-low": "#131b2e",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "primary-container": "#c3f400",
+                        "inverse-primary": "#506600",
+                        "tertiary-fixed-dim": "#eec200",
+                        "surface-variant": "#2d3449",
+                        "surface-container-high": "#222a3d",
+                        "primary-fixed": "#c3f400",
+                        "on-tertiary-container": "#7a6200",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "surface-container-lowest": "#060e20",
+                        "error-container": "#93000a",
+                        "tertiary": "#ffffff",
+                        "primary-fixed-dim": "#abd600",
+                        "inverse-surface": "#dae2fd",
+                        "error": "#ffb4ab",
+                        "outline-variant": "#444933",
+                        "on-error": "#690005",
+                        "on-secondary-fixed": "#23005c",
+                        "on-tertiary": "#3c2f00",
+                        "background": "#0b1326",
+                        "on-primary": "#283500",
+                        "on-primary-fixed": "#161e00",
+                        "secondary-container": "#571bc1",
+                        "secondary": "#d0bcff",
+                        "on-surface-variant": "#c4c9ac",
+                        "on-background": "#dae2fd",
+                        "secondary-fixed": "#e9ddff",
+                        "on-secondary": "#3c0091",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "on-surface": "#dae2fd",
+                        "on-primary-container": "#556d00",
+                        "outline": "#8e9379",
+                        "on-secondary-container": "#c4abff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "lg": "24px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "gutter": "16px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Lexend"],
+                        "title-lg": ["Lexend"],
+                        "body-medium": ["Inter"],
+                        "headline-md": ["Lexend"],
+                        "body-large": ["Inter"],
+                        "display-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["12px", {"lineHeight": "16px", "fontWeight": "700"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-medium": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-large": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 16px); }
+        .glass-card {
+            background: linear-gradient(145deg, rgba(30,41,59,0.9) 0%, rgba(15,23,42,0.95) 100%);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.05);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.1), 0 4px 20px -4px rgba(0,0,0,0.5);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(204, 255, 0, 0.3);
+        }
+        .player-card-bg {
+            background: linear-gradient(160deg, #1e293b 0%, #0f172a 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .player-card-bg::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 2px;
+            background: linear-gradient(90deg, transparent, #CCFF00, transparent);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-large min-h-screen pb-24 selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-slate-950 font-['Lexend'] font-bold tracking-tight docked full-width top-0 border-b border-slate-800 shadow-none flex justify-between items-center w-full px-4 h-16 sticky z-40">
+<div class="flex items-center gap-3">
+<img alt="Avatar do Usuário" class="w-10 h-10 rounded-full object-cover border-2 border-primary-container" data-alt="A detailed close-up portrait of a young male soccer player with short dark hair, wearing a sleek black and neon green athletic jersey. The lighting is dramatic, highlighting the contours of his face against a dark, moody background, fitting a premium sports management app aesthetic. The color palette emphasizes deep blacks and vibrant neon green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0trsZsziCd8HfpIPNuOpaPnC-Hb9Oponr1alQUjIoogZi1-_oFR8lpAmZNb5vFVgRwGkMrlsTTaoDqSFZrEAi_p8Ecb4ie-rsJ__z3spaO0VPxjrKL1qDP6LQknVACm389e3qGuVsXo4KgjAXD4L2WTJ80fDEsd-Y96R-nJGLVlbuDjOeLbUB2akRr9LzwrFHjIhsBiBQrNWMqCdzOEBsRmd3SO_e8FqR0LU7GRCWcvzkb8X73x5k3s9LQ4WNWQgOm-zofwE0kws-"/>
+<span class="text-xl font-black italic text-lime-400 uppercase tracking-widest">BORA JOGO</span>
+</div>
+<button class="text-slate-400 hover:text-lime-400 transition-colors active:scale-95 duration-150 p-2 relative">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-[1200px] mx-auto px-margin-mobile md:px-lg pt-lg space-y-xl flex flex-col items-center">
+<div class="w-full max-w-3xl space-y-xl">
+<!-- Greeting Section -->
+<section class="flex flex-col gap-xs">
+<h1 class="font-headline-md text-headline-md text-primary">Olá, João Silva 👋</h1>
+<p class="font-body-large text-body-large text-on-surface-variant">Pronto para dar show em campo hoje?</p>
+</section>
+<!-- Mini Player Card Highlight -->
+<section class="glass-card rounded-xl p-md flex flex-row items-center gap-md relative overflow-hidden player-card-bg">
+<!-- Inner glow effect -->
+<div class="absolute -top-20 -right-20 w-40 h-40 bg-primary-container/20 rounded-full blur-[50px]"></div>
+<div class="relative z-10 shrink-0 w-20 h-24 bg-surface-container-highest rounded-lg border border-outline/30 flex flex-col items-center justify-between py-2 shadow-lg">
+<div class="flex w-full justify-between px-2 items-start">
+<span class="font-label-bold text-label-bold text-primary-container">85</span>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">ATA</span>
+</div>
+<img alt="Foto Cartinha" class="w-12 h-12 rounded-full object-cover border border-primary-container/50" data-alt="A dynamic, stylized portrait of a soccer player used for a digital sports card. The background is a dark, gradient slate with a subtle neon green rim light on the player. The player looks focused and competitive, wearing a modern athletic kit. The overall mood is intense and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfYqyoJ0_5dDI6eVfOsAwl9NpZIr9XfeF3AwTG50iKtykDP07tlYOXfec-dNVkYsIgGjKybS3aokGe7PBrMT3oy5v91pGPtz7z5c5BMxSULzYlQ29TCMX3QFpUhtw6U9lP1pb17MhPtGJswLOk3t_o0GOoDwffYnh1mEYR_wFgItU5hW72k1BxrByab7rjPgawMXgrQTZZoG88iI6wEI1b_upPCClQ2l0alDD7aub7nUGW7-1l67nXPfBKD-Gt0qUlUAczNbjKNusM"/>
+</div>
+<div class="flex-1 z-10 flex gap-4 justify-around text-center">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary">142</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Gols</span>
+</div>
+<div class="w-px bg-outline/20"></div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary">56</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Jogos</span>
+</div>
+<div class="w-px bg-outline/20"></div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary">38</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Assist.</span>
+</div>
+</div>
+</section>
+<!-- Next Match Card -->
+<section class="glass-card rounded-xl overflow-hidden neon-glow relative">
+<!-- Status Strip -->
+<div class="bg-surface-container-highest py-2 px-md flex justify-between items-center border-b border-outline/10">
+<span class="font-label-bold text-label-bold text-primary tracking-wider uppercase flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">timer</span>
+                        Próximo Jogo
+                    </span>
+<span class="font-label-bold text-label-bold text-error px-2 py-1 bg-error/10 rounded-md">Presença não confirmada</span>
+</div>
+<div class="p-md space-y-md relative z-10">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary-container">Pelada Quarta 21h</h2>
+<div class="flex items-center gap-2 mt-1 text-on-surface-variant font-body-medium text-body-medium">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Arena Soccer Club</span>
+<span class="mx-1">•</span>
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Hoje, 21:00</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-sm border border-outline/20 flex justify-between items-center">
+<div class="flex -space-x-3 px-2">
+<img alt="Player" class="w-8 h-8 rounded-full border-2 border-surface-container-low object-cover" data-alt="A small circular avatar portrait of a male soccer player." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHpj3rqUtnlNV6rTa_nzhPt_UJRoUqUN4VPvrjTbkzuJq5fyNXbq7F5KXt6UJqHIjgBEhQV0qhwAiRG7qMPl2wqLIXSOSB-IOTGHMf3qVAM-gpOjQmHID8O4hxiF-JMw_uQ7ySh044emUK_wrB1u14QSh9Fxz8YKKaVe56_ExVDUnhgGHRhTe-BYA_pmbjXV5fb3PmNPUwaD_hv3xH97ZvwSHGMMyCSR3dxwbajFYWmspvIvD3ZGTsGsj-l2ngpYWmlZBylp0TqS_-"/>
+<img alt="Player" class="w-8 h-8 rounded-full border-2 border-surface-container-low object-cover" data-alt="A small circular avatar portrait of a female soccer player." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA72jDeyhGRwmryAOCxeo-9K1SlCNld7lznYczQ0MJQgddyOcHA9ZPFqG6mlnPsDqBzYrzSHa_6OiBC6lj14pNKsY09nbJ58GhYYwhbTpsnwMzbEljCJ3IXQG6a5ZhVXMBKPq65-ap6gXl8ww-QK5PCWcdnqGXKGlacAKkpxIY7uIp-TuvNcdnIkSFt8UWw4MaYzOx8oKNYHCjvYayDtuM8dxpPwbYIi_tLlm7O5JA01FnIGgFF7gjhs0lLcXz51Vft4nH8ZmwUQHa6"/>
+<img alt="Player" class="w-8 h-8 rounded-full border-2 border-surface-container-low object-cover" data-alt="A small circular avatar portrait of a male soccer player." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDraOogK8Zti04YRitaeqB_qRv2w4QL-JC5CCegcz-dNh4jYlrcasShQo9ZcdMe_-adtVaI-y7GzvChTNvgQZXqdvbyrvTSQnI4lPKuwEASZ-VAnXRH4jVNlGzbzNkd3Lt-yj0VUY-PdbSxq1f7cl9wi5M2TGdSqX3FSCZqWdHkglHHRnw9RDAn4_hHJkyZuSk7uCJzxn_QBn0KlEX68jJQ2zxdpJRnkdAr3ITeV66vvcBoM54sZiXZF6Qe5wF3ZONtlQrCBzDnR0RN"/>
+<div class="w-8 h-8 rounded-full border-2 border-surface-container-low bg-surface-container-highest flex items-center justify-center text-xs font-bold text-primary">+9</div>
+</div>
+<span class="font-label-bold text-label-bold text-on-surface">12/14 Confirmados</span>
+</div>
+<div class="flex gap-sm pt-sm">
+<button class="flex-1 h-[56px] bg-primary-container text-on-primary-container font-title-lg text-title-lg rounded-lg active:scale-95 transition-transform duration-150 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Vou jogar
+                        </button>
+<button class="flex-1 h-[56px] border-2 border-surface-container-highest text-primary font-title-lg text-title-lg rounded-lg active:scale-95 transition-transform duration-150 hover:bg-surface-container-highest flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">cancel</span>
+                            Não vou
+                        </button>
+</div>
+</div>
+</section>
+<!-- My Activity Grid -->
+<section class="space-y-md">
+<h3 class="font-title-lg text-title-lg text-primary">Minha Atividade</h3>
+<div class="grid grid-cols-2 gap-sm md:gap-md">
+<!-- Meus Grupos -->
+<div class="glass-card rounded-xl p-md flex flex-col justify-between aspect-square hover:bg-surface-container-highest transition-colors cursor-pointer group">
+<div class="flex justify-between items-start">
+<div class="w-10 h-10 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary-container group-hover:bg-secondary-container group-hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<span class="bg-primary-container text-on-primary-container font-label-bold text-label-bold px-2 py-1 rounded-full">3</span>
+</div>
+<div>
+<span class="font-title-lg text-title-lg text-primary block">Meus Grupos</span>
+<span class="font-body-medium text-body-medium text-on-surface-variant">Gerenciar</span>
+</div>
+</div>
+<!-- Ranking Global -->
+<div class="glass-card rounded-xl p-md flex flex-col justify-between aspect-square hover:bg-surface-container-highest transition-colors cursor-pointer group relative overflow-hidden">
+<div class="absolute -bottom-4 -right-4 opacity-10 rotate-[-15deg]">
+<span class="material-symbols-outlined text-[100px]">trophy</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed/20 flex items-center justify-center text-tertiary-fixed group-hover:bg-tertiary-fixed group-hover:text-on-tertiary-fixed transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+</div>
+<div>
+<span class="font-title-lg text-title-lg text-primary block">Ranking</span>
+<span class="font-body-medium text-body-medium text-tertiary-fixed font-semibold">Sua posição: #12</span>
+</div>
+</div>
+<!-- Evolução -->
+<div class="glass-card rounded-xl p-md flex flex-col justify-between aspect-square hover:bg-surface-container-highest transition-colors cursor-pointer group">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center text-primary-container group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+</div>
+<div>
+<span class="font-title-lg text-title-lg text-primary block">Evolução</span>
+<span class="font-body-medium text-body-medium text-primary-container">+4 OVR este mês</span>
+</div>
+</div>
+<!-- Financeiro -->
+<div class="glass-card rounded-xl p-md flex flex-col justify-between aspect-square hover:bg-surface-container-highest transition-colors cursor-pointer group">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<div>
+<span class="font-title-lg text-title-lg text-primary block">Financeiro</span>
+<span class="font-body-medium text-body-medium text-on-surface-variant flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary-container inline-block"></span>
+                                Tudo em dia
+                            </span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="bg-slate-900/95 backdrop-blur-md font-['Lexend'] text-[10px] font-semibold uppercase fixed bottom-0 w-full z-50 border-t border-slate-700 shadow-[0_-4px_12px_rgba(0,0,0,0.5)] flex justify-around items-center px-2 py-3 pb-safe md:hidden">
+<a class="flex flex-col items-center justify-center text-lime-400 bg-lime-400/10 rounded-lg py-1 px-3 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">home</span>
+            Início
+        </a>
+<a class="flex flex-col items-center justify-center text-slate-500 py-1 px-3 hover:text-lime-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1">sports_soccer</span>
+            Jogos
+        </a>
+<a class="flex flex-col items-center justify-center text-slate-500 py-1 px-3 hover:text-lime-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1">groups</span>
+            Grupos
+        </a>
+<a class="flex flex-col items-center justify-center text-slate-500 py-1 px-3 hover:text-lime-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1">leaderboard</span>
+            Ranking
+        </a>
+<a class="flex flex-col items-center justify-center text-slate-500 py-1 px-3 hover:text-lime-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+            Perfil
+        </a>
+</nav>
+</body></html>

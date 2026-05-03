@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Suas Conquistas - Bora Jogo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "error": "#ffb4ab",
+                "primary": "#ffffff",
+                "on-background": "#dae2fd",
+                "tertiary-fixed": "#ffe083",
+                "on-tertiary-fixed": "#231b00",
+                "error-container": "#93000a",
+                "secondary-fixed": "#e9ddff",
+                "surface-variant": "#2d3449",
+                "on-primary-fixed": "#161e00",
+                "inverse-primary": "#506600",
+                "inverse-on-surface": "#283044",
+                "on-surface-variant": "#c4c9ac",
+                "surface": "#0b1326",
+                "secondary-container": "#571bc1",
+                "on-primary": "#283500",
+                "on-surface": "#dae2fd",
+                "on-error-container": "#ffdad6",
+                "on-tertiary-container": "#7a6200",
+                "surface-container": "#171f33",
+                "surface-dim": "#0b1326",
+                "on-secondary-container": "#c4abff",
+                "surface-container-lowest": "#060e20",
+                "on-secondary-fixed-variant": "#5516be",
+                "on-secondary-fixed": "#23005c",
+                "tertiary-fixed-dim": "#eec200",
+                "tertiary-container": "#ffe083",
+                "primary-fixed-dim": "#abd600",
+                "surface-container-highest": "#2d3449",
+                "inverse-surface": "#dae2fd",
+                "surface-container-low": "#131b2e",
+                "primary-fixed": "#c3f400",
+                "on-tertiary": "#3c2f00",
+                "on-primary-fixed-variant": "#3c4d00",
+                "surface-tint": "#abd600",
+                "background": "#0b1326",
+                "outline": "#8e9379",
+                "on-error": "#690005",
+                "on-secondary": "#3c0091",
+                "primary-container": "#c3f400",
+                "secondary": "#d0bcff",
+                "secondary-fixed-dim": "#d0bcff",
+                "surface-bright": "#31394d",
+                "on-tertiary-fixed-variant": "#574500",
+                "on-primary-container": "#556d00",
+                "tertiary": "#ffffff",
+                "surface-container-high": "#222a3d",
+                "outline-variant": "#444933"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "sm": "8px",
+                "base": "4px",
+                "md": "16px",
+                "lg": "24px",
+                "gutter": "16px",
+                "xs": "4px",
+                "xl": "32px",
+                "margin-mobile": "16px"
+        },
+        "fontFamily": {
+                "display-lg": ["Lexend"],
+                "title-lg": ["Lexend"],
+                "body-medium": ["Inter"],
+                "body-large": ["Inter"],
+                "label-bold": ["Lexend"],
+                "headline-md": ["Lexend"]
+        },
+        "fontSize": {
+                "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "body-medium": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                "body-large": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "label-bold": ["12px", {"lineHeight": "16px", "fontWeight": "700"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24 md:pb-0 pt-16 md:pt-20">
+<!-- TopAppBar (Web & Mobile) -->
+<header class="bg-slate-900/90 backdrop-blur-md font-['Lexend'] font-bold text-lg tracking-tight docked full-width top-0 sticky z-50 border-b border-slate-700/50 shadow-lg shadow-black/20 flex justify-between items-center w-full px-4 h-16">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container flex items-center justify-center border-2 border-primary-container">
+<img alt="User Profile Photo" class="w-full h-full object-cover" data-alt="A close-up profile portrait of a confident young soccer player with a slightly sweaty brow, looking directly at the camera. The lighting is cinematic and moody, matching the dark fantasy sports aesthetic of the application. High contrast with a subtle neon green rim light on the edge of the face." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKotwIk7I59J3-q2-QM1xk5XUxpdwEBxiqjIeZS23DzpT1aoWnfal5oqCXkUcvcbylzrv1Tiatz43LM-TUBhPk-_N8Hrz19pifcnrqgCnQlAxTdN_yRDLCJ4CdBYsRuSXkuXJ7IhlYKrRrVmRQKtQ-e7DqvPwirDV8n7EUCuiOEJcl7rFEFhyaXjRwI2THs1ffadgPQvCf3yE0hg5ABrX1TZoVj2kjJwTbD7VrGQsizjF_nIsQqbXxQS0MnJyQ7FTDCYCFDhhukAxb"/>
+</div>
+<span class="text-[#CCFF00] font-black italic tracking-tighter text-xl">Bora Jogo</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-[#CCFF00] hover:bg-white/10 transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="max-w-[1200px] mx-auto px-margin-mobile md:px-lg py-lg">
+<header class="mb-lg">
+<h1 class="font-display-lg text-display-lg text-primary mb-xs">Suas Conquistas</h1>
+<p class="font-body-large text-body-large text-on-surface-variant">Evolua seu jogador e alcance o status de Lenda.</p>
+</header>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-md md:gap-lg">
+<!-- Bronze Card (OVR 55) -->
+<div class="relative w-full aspect-[2/3] rounded-xl overflow-hidden border border-[#A57164]/30 bg-gradient-to-b from-[#4A3228] to-[#1E1410] shadow-lg flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay"></div>
+<!-- Top Section -->
+<div class="flex justify-between items-start p-4 z-10">
+<div class="flex flex-col items-center">
+<span class="font-display-lg text-[32px] leading-none text-[#CD7F32] font-black drop-shadow-md">55</span>
+<span class="font-label-bold text-[10px] text-[#CD7F32]/80 uppercase mt-1">ZAG</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-[#CD7F32]/20 flex items-center justify-center border border-[#CD7F32]/50">
+<span class="material-symbols-outlined text-[#CD7F32] text-sm">shield</span>
+</div>
+</div>
+<!-- Image Area -->
+<div class="flex-grow flex items-end justify-center px-4 z-10 relative">
+<div class="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-[#1E1410] to-transparent z-10"></div>
+<img alt="Bronze Player" class="w-[80%] h-auto object-contain drop-shadow-2xl grayscale contrast-125 z-0" data-alt="A full body cutout of a determined amateur soccer player standing with arms crossed, wearing a simple dark jersey. The image is stylized in black and white with high contrast, isolated on a transparent background, lit with dramatic top lighting typical of a sports promo." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSdNXN-GcEhg5v_aZh5woKs9NWecECMAXOXtOznhiBrt6KjBE3H6_FHXbM1pEh-1BaFEQ-j2Josrmw3W4g_0c_7JZy9zUekU449SP8HLmNbTZF7-nGKQ_FgTDFOuI9ALYywZljpEmHL8JAJCvpgxMikZOFzohavHlQiyJZ7aSzGPNRIaUe6olzpf8mmxsCRRelTd8zbD5zMxkmktwt1WeiW7o2kd6OEJLp6IGYBPbblkVAmvAAljttLJAWsxdgYsu3vZUan3CQexLZ"/>
+</div>
+<!-- Info Area -->
+<div class="p-4 z-20 bg-[#1E1410]">
+<h3 class="font-headline-md text-headline-md text-[#CD7F32] text-center mb-4 uppercase tracking-widest border-b border-[#CD7F32]/20 pb-2">Silva</h3>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2">
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">RIT</span> <span class="font-body-medium text-body-medium text-[#CD7F32] font-semibold">52</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">DRI</span> <span class="font-body-medium text-body-medium text-[#CD7F32] font-semibold">48</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">FIN</span> <span class="font-body-medium text-body-medium text-[#CD7F32] font-semibold">45</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">DEF</span> <span class="font-body-medium text-body-medium text-[#CD7F32] font-semibold">58</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">PAS</span> <span class="font-body-medium text-body-medium text-[#CD7F32] font-semibold">50</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">FIS</span> <span class="font-body-medium text-body-medium text-[#CD7F32] font-semibold">62</span></div>
+</div>
+</div>
+</div>
+<!-- Silver Card (OVR 68) -->
+<div class="relative w-full aspect-[2/3] rounded-xl overflow-hidden border border-[#E0E0E0]/30 bg-gradient-to-b from-[#6A7B8A] to-[#2D3740] shadow-lg flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-15 mix-blend-overlay"></div>
+<!-- Top Section -->
+<div class="flex justify-between items-start p-4 z-10">
+<div class="flex flex-col items-center">
+<span class="font-display-lg text-[32px] leading-none text-[#E0E0E0] font-black drop-shadow-md">68</span>
+<span class="font-label-bold text-[10px] text-[#E0E0E0]/80 uppercase mt-1">VOL</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-[#E0E0E0]/20 flex items-center justify-center border border-[#E0E0E0]/50">
+<span class="material-symbols-outlined text-[#E0E0E0] text-sm">swap_horiz</span>
+</div>
+</div>
+<!-- Image Area -->
+<div class="flex-grow flex items-end justify-center px-4 z-10 relative">
+<div class="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-[#2D3740] to-transparent z-10"></div>
+<img alt="Silver Player" class="w-[85%] h-auto object-contain drop-shadow-2xl z-0" data-alt="A dynamic mid-shot cutout of an amateur soccer player jogging lightly, wearing a dark blue jersey. Subtle silver rim lighting outlines the figure. Isolated on transparent background, high contrast, crisp details matching a sports card presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8smAr8rN6sCjwKIvyS0YfBEcZN-NbbbtY1oLDpTSuW99hUFgyP2Tey78mJ6s146AEEORpQJNq0rKUYo5q5suvuzUgny-9xHkWngQUmJO1pY7VoSvuRhqS1VMI2a8rPc2_SF7ud3l7c48XLrjk7BTA4VrRk8guKK7ulClmjPibyp-ccYWgVp_P6zVzDn9TaaaIsZqKxkd13y78JOd-rTN8opsLcHeIrwL9Mp4vYBeQra_CHMSDlbn9dAvOlmr5FBN2pZWvkVDKGkwL"/>
+</div>
+<!-- Info Area -->
+<div class="p-4 z-20 bg-[#2D3740]">
+<h3 class="font-headline-md text-headline-md text-[#E0E0E0] text-center mb-4 uppercase tracking-widest border-b border-[#E0E0E0]/20 pb-2">Santos</h3>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2">
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">RIT</span> <span class="font-body-medium text-body-medium text-[#E0E0E0] font-semibold">65</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">DRI</span> <span class="font-body-medium text-body-medium text-[#E0E0E0] font-semibold">62</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">FIN</span> <span class="font-body-medium text-body-medium text-[#E0E0E0] font-semibold">58</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">DEF</span> <span class="font-body-medium text-body-medium text-[#E0E0E0] font-semibold">66</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">PAS</span> <span class="font-body-medium text-body-medium text-[#E0E0E0] font-semibold">70</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-on-surface-variant">FIS</span> <span class="font-body-medium text-body-medium text-[#E0E0E0] font-semibold">71</span></div>
+</div>
+</div>
+</div>
+<!-- Gold Card (OVR 82) -->
+<div class="relative w-full aspect-[2/3] rounded-xl overflow-hidden border border-tertiary-fixed/50 bg-gradient-to-b from-[#B8860B] to-[#4B3600] shadow-[0_0_15px_rgba(255,224,131,0.2)] flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-20 mix-blend-overlay"></div>
+<!-- Top Section -->
+<div class="flex justify-between items-start p-4 z-10">
+<div class="flex flex-col items-center">
+<span class="font-display-lg text-[34px] leading-none text-tertiary-fixed font-black drop-shadow-md">82</span>
+<span class="font-label-bold text-[10px] text-tertiary-fixed/90 uppercase mt-1">MEI</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed/20 flex items-center justify-center border border-tertiary-fixed/50">
+<span class="material-symbols-outlined text-tertiary-fixed text-sm">sports_soccer</span>
+</div>
+</div>
+<!-- Image Area -->
+<div class="flex-grow flex items-end justify-center px-4 z-10 relative">
+<div class="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-[#4B3600] to-transparent z-10"></div>
+<img alt="Gold Player" class="w-[90%] h-auto object-contain drop-shadow-2xl z-0" data-alt="An action shot cutout of a focused soccer player mid-dribble, looking upfield. They are wearing a sharp black kit with gold trim. Warm, cinematic golden hour lighting highlights their features. Isolated on transparent background, rich colors, premium sports card aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6givM6_u_PHeNl5lXeWnSgSdfae7b4e21CLFjSoEARj8nS5JYZI4pTSghZDodYtXZW2CMN7ZKndj0kD0peiOiE0Kl-CiN3rNxvT3C0RgyrJVDTtdOx9rEKdyMSTTt5p-6rtxlq4ARncxT67-VG9LSgVYLN0RRn2oLkLA49fJ1Nm5woJGbsvji0pz0ce19OtcuKjdmQSe8baD2-2gruhfCWAb4vQhj8CEiIj4EzrrPoNXWbpeYwWbdscPtgf6ArhCANclFfm08xR6w"/>
+</div>
+<!-- Info Area -->
+<div class="p-4 z-20 bg-[#4B3600]">
+<h3 class="font-headline-md text-headline-md text-tertiary-fixed text-center mb-4 uppercase tracking-widest border-b border-tertiary-fixed/30 pb-2">Oliveira</h3>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2">
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-tertiary-fixed/70">RIT</span> <span class="font-body-medium text-body-medium text-tertiary-fixed font-bold">84</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-tertiary-fixed/70">DRI</span> <span class="font-body-medium text-body-medium text-tertiary-fixed font-bold">85</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-tertiary-fixed/70">FIN</span> <span class="font-body-medium text-body-medium text-tertiary-fixed font-bold">78</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-tertiary-fixed/70">DEF</span> <span class="font-body-medium text-body-medium text-tertiary-fixed font-bold">60</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-tertiary-fixed/70">PAS</span> <span class="font-body-medium text-body-medium text-tertiary-fixed font-bold">86</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-tertiary-fixed/70">FIS</span> <span class="font-body-medium text-body-medium text-tertiary-fixed font-bold">74</span></div>
+</div>
+</div>
+</div>
+<!-- Special Card (OVR 90) -->
+<div class="relative w-full aspect-[2/3] rounded-xl overflow-hidden border-2 border-[#D0BCFF] bg-gradient-to-br from-[#3C0091] via-[#571BC1] to-[#0B1326] shadow-[0_0_20px_rgba(208,188,255,0.4)] flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-30 mix-blend-color-burn"></div>
+<div class="absolute top-0 right-0 w-32 h-32 bg-[#C3F400] blur-[80px] opacity-20 rounded-full"></div>
+<!-- Top Section -->
+<div class="flex justify-between items-start p-4 z-10">
+<div class="flex flex-col items-center">
+<span class="font-display-lg text-[36px] leading-none text-secondary font-black drop-shadow-[0_0_8px_rgba(208,188,255,0.8)]">90</span>
+<span class="font-label-bold text-[11px] text-secondary/90 uppercase mt-1">ATA</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-secondary/20 flex items-center justify-center border border-secondary shadow-[0_0_10px_rgba(208,188,255,0.5)]">
+<span class="material-symbols-outlined text-secondary text-sm">bolt</span>
+</div>
+</div>
+<!-- Image Area -->
+<div class="flex-grow flex items-end justify-center px-4 z-10 relative">
+<div class="absolute bottom-0 w-full h-2/3 bg-gradient-to-t from-[#1A0B2E] to-transparent z-10"></div>
+<img alt="Special Player" class="w-[95%] h-auto object-contain drop-shadow-[0_10px_15px_rgba(0,0,0,0.8)] z-0" data-alt="A dramatic cutout portrait of a soccer forward roaring in celebration. Illuminated by intense, moody neon purple and blue rim lighting. The player wears a dark, modern kit. Highly stylized, high contrast, isolated on transparent background, exuding raw energy and fantasy sports vibes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5q4DUU4nouE3WdfBrUoFsxlYgzHwfI3ZgNUQ7IV4LtWIgq79lAuYzODreKvu9lPeixHZKQ8_DNlfKAtujgNeoLa5QZrCB5JZ2aq_6laCeW841WUXttGqk7nUzQG46Piz1sdOCz_ezaaDDe3VBXbZuDa6iBF4X_H9GNMFqlQ2XXuJ2I7y9jApiLGcn43nkK5W8YuBC7onKz13bqQe0JL0Tj30_wMaltP8X3Lw6ddGp-efLaemfdW2Y5gQwhheTfVJn0G4NjZBJbU7s"/>
+</div>
+<!-- Info Area -->
+<div class="p-4 z-20 bg-gradient-to-t from-[#0B0515] to-[#1A0B2E]">
+<h3 class="font-headline-md text-headline-md text-secondary text-center mb-4 uppercase tracking-widest border-b border-secondary/40 pb-2 drop-shadow-md">Ribeiro</h3>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2">
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-secondary-fixed/70">RIT</span> <span class="font-body-medium text-body-medium text-primary-fixed font-black">94</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-secondary-fixed/70">DRI</span> <span class="font-body-medium text-body-medium text-secondary font-bold">91</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-secondary-fixed/70">FIN</span> <span class="font-body-medium text-body-medium text-primary-fixed font-black">92</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-secondary-fixed/70">DEF</span> <span class="font-body-medium text-body-medium text-secondary font-bold">45</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-secondary-fixed/70">PAS</span> <span class="font-body-medium text-body-medium text-secondary font-bold">84</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-secondary-fixed/70">FIS</span> <span class="font-body-medium text-body-medium text-secondary font-bold">80</span></div>
+</div>
+</div>
+</div>
+<!-- Legendary Card (OVR 97) -->
+<div class="relative w-full aspect-[2/3] rounded-xl overflow-hidden border border-primary-fixed/50 bg-gradient-to-b from-[#060E20] via-[#131B2E] to-[#000000] shadow-[0_0_25px_rgba(195,244,0,0.3)] flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-40"></div>
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-primary-fixed blur-[100px] opacity-30 rounded-full"></div>
+<!-- Top Section -->
+<div class="flex justify-between items-start p-4 z-10">
+<div class="flex flex-col items-center">
+<span class="font-display-lg text-[40px] leading-none text-primary-fixed font-black drop-shadow-[0_0_10px_rgba(195,244,0,0.8)]">97</span>
+<span class="font-label-bold text-[12px] text-primary-fixed uppercase mt-1 tracking-widest">PE</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary-fixed/20 flex items-center justify-center border-2 border-primary-fixed shadow-[0_0_15px_rgba(195,244,0,0.6)]">
+<span class="material-symbols-outlined text-primary-fixed font-bold">star</span>
+</div>
+</div>
+<!-- Image Area -->
+<div class="flex-grow flex items-end justify-center px-4 z-10 relative">
+<div class="absolute bottom-0 w-full h-3/4 bg-gradient-to-t from-black via-black/80 to-transparent z-10"></div>
+<img alt="Legendary Player" class="w-[100%] h-auto object-contain drop-shadow-[0_15px_20px_rgba(0,0,0,1)] z-0" data-alt="A legendary, iconic full-body cutout of an elite soccer player in a poised, ready stance. Deep shadow contrast with piercing neon green and gold rim lighting that outlines their silhouette. Black background, intense competitive mood, ultra-premium 'Ultimate Team' card visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC82nMqyPvOToDU_sZ3-F0utrAZLAeCDonehB7Lripowrvk8bcmDdlwT_2m3gZgW1TV_1Q0norFzbbPTYck-tyqnR5F_nT8ALhP8hnKnZT5JZdMFxSn-SG2x6CdhLUIyfzZANUCktxf1VHy8dyOBKg2O5XYglbRpFjIfzMMGQHdn_gfGzlQN1ET5-GRj0j9dSfVvHKM_HsspyF-2aK0Mqner_kMI1tG3YZu74sE8csVr364GJ5rWeA2MCdcFp7J1pmSPbvWtbJpebbs"/>
+</div>
+<!-- Info Area -->
+<div class="p-4 z-20 bg-black/80 backdrop-blur-sm border-t border-primary-fixed/20">
+<h3 class="font-display-lg text-title-lg text-primary-fixed text-center mb-4 uppercase tracking-[0.2em] drop-shadow-[0_0_5px_rgba(195,244,0,0.5)]">O Lenda</h3>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2">
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-outline">RIT</span> <span class="font-body-medium text-body-medium text-primary font-black drop-shadow-md">99</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-outline">DRI</span> <span class="font-body-medium text-body-medium text-primary font-black drop-shadow-md">98</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-outline">FIN</span> <span class="font-body-medium text-body-medium text-primary font-black drop-shadow-md">96</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-outline">DEF</span> <span class="font-body-medium text-body-medium text-primary font-black drop-shadow-md">55</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-outline">PAS</span> <span class="font-body-medium text-body-medium text-primary font-black drop-shadow-md">95</span></div>
+<div class="flex justify-between items-center"><span class="font-label-bold text-label-bold text-outline">FIS</span> <span class="font-body-medium text-body-medium text-primary font-black drop-shadow-md">88</span></div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-xl border-t border-slate-700/50 shadow-[0_-4px_12px_rgba(0,0,0,0.5)] bg-[#1E293B] fixed bottom-0 left-0 w-full flex justify-around items-center px-2 py-3 bg-[#1E293B]">
+<button class="flex flex-col items-center justify-center text-slate-400 py-1 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-['Lexend'] text-[10px] font-semibold uppercase tracking-wider">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 py-1 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1">sports_soccer</span>
+<span class="font-['Lexend'] text-[10px] font-semibold uppercase tracking-wider">Games</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 py-1 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1">groups</span>
+<span class="font-['Lexend'] text-[10px] font-semibold uppercase tracking-wider">Groups</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#CCFF00] bg-slate-800/50 rounded-lg py-1 px-3 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="font-['Lexend'] text-[10px] font-semibold uppercase tracking-wider">Ranking</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 py-1 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-['Lexend'] text-[10px] font-semibold uppercase tracking-wider">Profile</span>
+</button>
+</nav>
+</body></html>

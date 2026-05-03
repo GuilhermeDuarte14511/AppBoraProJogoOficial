@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Monte sua cartinha - Bora Jogo</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config from Brand Anchors -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ffb4ab",
+                    "primary": "#ffffff",
+                    "on-background": "#dae2fd",
+                    "tertiary-fixed": "#ffe083",
+                    "on-tertiary-fixed": "#231b00",
+                    "error-container": "#93000a",
+                    "secondary-fixed": "#e9ddff",
+                    "surface-variant": "#2d3449",
+                    "on-primary-fixed": "#161e00",
+                    "inverse-primary": "#506600",
+                    "inverse-on-surface": "#283044",
+                    "on-surface-variant": "#c4c9ac",
+                    "surface": "#0b1326",
+                    "secondary-container": "#571bc1",
+                    "on-primary": "#283500",
+                    "on-surface": "#dae2fd",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-container": "#7a6200",
+                    "surface-container": "#171f33",
+                    "surface-dim": "#0b1326",
+                    "on-secondary-container": "#c4abff",
+                    "surface-container-lowest": "#060e20",
+                    "on-secondary-fixed-variant": "#5516be",
+                    "on-secondary-fixed": "#23005c",
+                    "tertiary-fixed-dim": "#eec200",
+                    "tertiary-container": "#ffe083",
+                    "primary-fixed-dim": "#abd600",
+                    "surface-container-highest": "#2d3449",
+                    "inverse-surface": "#dae2fd",
+                    "surface-container-low": "#131b2e",
+                    "primary-fixed": "#c3f400",
+                    "on-tertiary": "#3c2f00",
+                    "on-primary-fixed-variant": "#3c4d00",
+                    "surface-tint": "#abd600",
+                    "background": "#0b1326",
+                    "outline": "#8e9379",
+                    "on-error": "#690005",
+                    "on-secondary": "#3c0091",
+                    "primary-container": "#c3f400",
+                    "secondary": "#d0bcff",
+                    "secondary-fixed-dim": "#d0bcff",
+                    "surface-bright": "#31394d",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-primary-container": "#556d00",
+                    "tertiary": "#ffffff",
+                    "surface-container-high": "#222a3d",
+                    "outline-variant": "#444933"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "8px",
+                    "base": "4px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "gutter": "16px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "display-lg": [
+                            "Lexend"
+                    ],
+                    "title-lg": [
+                            "Lexend"
+                    ],
+                    "body-medium": [
+                            "Inter"
+                    ],
+                    "body-large": [
+                            "Inter"
+                    ],
+                    "label-bold": [
+                            "Lexend"
+                    ],
+                    "headline-md": [
+                            "Lexend"
+                    ]
+            },
+            "fontSize": {
+                    "display-lg": [
+                            "40px",
+                            {
+                                    "lineHeight": "48px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "title-lg": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-medium": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-large": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-bold": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex justify-center antialiased">
+<!-- Mobile-First Fluid Grid Container -->
+<div class="w-full max-w-[480px] flex flex-col relative pb-[88px] bg-surface">
+<!-- Task Header (Linear task, global nav suppressed) -->
+<header class="flex items-center px-md py-md gap-md sticky top-0 bg-surface/90 backdrop-blur-md z-40 border-b border-surface-container">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface tracking-tight">Monte sua cartinha</h1>
+</header>
+<!-- Main Canvas -->
+<main class="flex flex-col flex-1 overflow-y-auto">
+<!-- Description -->
+<section class="px-md pt-sm pb-lg text-center">
+<p class="font-body-medium text-body-medium text-on-surface-variant">
+                    Defina suas habilidades iniciais. Elas poderão evoluir com seus jogos.
+                </p>
+</section>
+<!-- Card Preview Section (Bento/Glassmorphism style container) -->
+<section class="px-md mb-xl flex justify-center">
+<!-- Gold Tier Player Card -->
+<div class="w-[220px] aspect-[2/3] rounded-xl bg-gradient-to-br from-tertiary-fixed to-tertiary-fixed-dim p-sm flex flex-col relative overflow-hidden shadow-[0_0_32px_rgba(238,194,0,0.25)] border border-tertiary-fixed/40 transition-transform hover:scale-[1.02]">
+<!-- Inner Texture/Glow -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-white/10 mix-blend-overlay"></div>
+<!-- Top Corner Elements -->
+<div class="flex justify-between items-start relative z-10 w-full px-sm pt-xs">
+<div class="flex flex-col items-center">
+<span class="font-title-lg text-title-lg text-on-tertiary-fixed opacity-90">ATA</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-display-lg text-display-lg text-on-tertiary-fixed leading-none tracking-tighter">82</span>
+<span class="font-label-bold text-label-bold text-on-tertiary-fixed/80 uppercase tracking-widest mt-[-4px]">OVR</span>
+</div>
+</div>
+<!-- Player Portrait Area -->
+<div class="flex-1 flex items-end justify-center relative z-0 pb-md">
+<div class="w-[140px] h-[140px] rounded-full bg-surface-container-lowest/20 flex items-center justify-center overflow-hidden border-2 border-tertiary-fixed/50 backdrop-blur-sm relative shadow-inner">
+<img alt="Avatar Preview" class="absolute inset-0 w-full h-full object-cover mix-blend-luminosity opacity-90" data-alt="A striking, high-contrast portrait of a male amateur soccer player looking directly at the camera with determination. The lighting mimics professional sports broadcast portraits with subtle neon rim light. The background is a deep, dark slate to isolate the subject, perfectly matching a premium 'Ultimate Team' fantasy card aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZvkTvbxHUaz18Z-JDuWaQd7yaAa6Xic5Epp9Ud87GWztdlnLM8rNFhHYpy1RO6WfJMobobV_amoCZneVNfs6tHg--HJvEumCkP7vwbdsUwENmICBYIgXJmZ6oSDwzhNpyszeiUSw1gtAanfLAzSDvwkdnZwWk6uQvaCjtDHSsoZXiGXu57cVfMwb4wYHFOOaDEDgJkmWH_LH5m3rZOwEYO846zCWQkKZJNp5-Uuw2NGlwUtbL6DG3bkGQ06WZQu0LYA7aH0t1MbYl"/>
+</div>
+</div>
+<!-- Card Footer Info -->
+<div class="relative z-10 mt-auto border-t border-on-tertiary-fixed/10 pt-sm pb-xs px-xs">
+<div class="grid grid-cols-3 gap-x-1 gap-y-2 text-center">
+<!-- Mini stats preview (Dynamic in real app) -->
+<div class="flex flex-col"><span class="font-label-bold text-[9px] text-on-tertiary-fixed/70 leading-none">RIT</span><span class="font-label-bold text-label-bold text-on-tertiary-fixed">85</span></div>
+<div class="flex flex-col"><span class="font-label-bold text-[9px] text-on-tertiary-fixed/70 leading-none">FIN</span><span class="font-label-bold text-label-bold text-on-tertiary-fixed">78</span></div>
+<div class="flex flex-col"><span class="font-label-bold text-[9px] text-on-tertiary-fixed/70 leading-none">PAS</span><span class="font-label-bold text-label-bold text-on-tertiary-fixed">80</span></div>
+<div class="flex flex-col"><span class="font-label-bold text-[9px] text-on-tertiary-fixed/70 leading-none">DRI</span><span class="font-label-bold text-label-bold text-on-tertiary-fixed">86</span></div>
+<div class="flex flex-col"><span class="font-label-bold text-[9px] text-on-tertiary-fixed/70 leading-none">DEF</span><span class="font-label-bold text-label-bold text-on-tertiary-fixed">65</span></div>
+<div class="flex flex-col"><span class="font-label-bold text-[9px] text-on-tertiary-fixed/70 leading-none">FIS</span><span class="font-label-bold text-label-bold text-on-tertiary-fixed">75</span></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sliders Configuration -->
+<section class="px-md flex flex-col gap-lg pb-xl">
+<!-- Slider: Ritmo -->
+<div class="flex flex-col gap-sm group">
+<div class="flex justify-between items-baseline">
+<label class="font-label-bold text-body-large text-on-surface uppercase tracking-wide">Ritmo</label>
+<span class="font-headline-md text-title-lg text-primary-fixed group-hover:text-primary-container transition-colors">85</span>
+</div>
+<div class="relative h-[8px] bg-surface-container-high rounded-full overflow-hidden shadow-inner">
+<div class="absolute top-0 left-0 h-full bg-primary-container rounded-full" style="width: 85%;"></div>
+</div>
+</div>
+<!-- Slider: Finalização -->
+<div class="flex flex-col gap-sm group">
+<div class="flex justify-between items-baseline">
+<label class="font-label-bold text-body-large text-on-surface uppercase tracking-wide">Finalização</label>
+<span class="font-headline-md text-title-lg text-primary-fixed group-hover:text-primary-container transition-colors">78</span>
+</div>
+<div class="relative h-[8px] bg-surface-container-high rounded-full overflow-hidden shadow-inner">
+<div class="absolute top-0 left-0 h-full bg-primary-container rounded-full" style="width: 78%;"></div>
+</div>
+</div>
+<!-- Slider: Passe -->
+<div class="flex flex-col gap-sm group">
+<div class="flex justify-between items-baseline">
+<label class="font-label-bold text-body-large text-on-surface uppercase tracking-wide">Passe</label>
+<span class="font-headline-md text-title-lg text-primary-fixed group-hover:text-primary-container transition-colors">80</span>
+</div>
+<div class="relative h-[8px] bg-surface-container-high rounded-full overflow-hidden shadow-inner">
+<div class="absolute top-0 left-0 h-full bg-primary-container rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+<!-- Slider: Dribble -->
+<div class="flex flex-col gap-sm group">
+<div class="flex justify-between items-baseline">
+<label class="font-label-bold text-body-large text-on-surface uppercase tracking-wide">Dribble</label>
+<span class="font-headline-md text-title-lg text-primary-fixed group-hover:text-primary-container transition-colors">86</span>
+</div>
+<div class="relative h-[8px] bg-surface-container-high rounded-full overflow-hidden shadow-inner">
+<div class="absolute top-0 left-0 h-full bg-primary-container rounded-full" style="width: 86%;"></div>
+</div>
+</div>
+<!-- Slider: Defesa -->
+<div class="flex flex-col gap-sm group">
+<div class="flex justify-between items-baseline">
+<label class="font-label-bold text-body-large text-on-surface uppercase tracking-wide">Defesa</label>
+<span class="font-headline-md text-title-lg text-primary-fixed group-hover:text-primary-container transition-colors">65</span>
+</div>
+<div class="relative h-[8px] bg-surface-container-high rounded-full overflow-hidden shadow-inner">
+<div class="absolute top-0 left-0 h-full bg-primary-container rounded-full" style="width: 65%;"></div>
+</div>
+</div>
+<!-- Slider: Físico -->
+<div class="flex flex-col gap-sm group">
+<div class="flex justify-between items-baseline">
+<label class="font-label-bold text-body-large text-on-surface uppercase tracking-wide">Físico</label>
+<span class="font-headline-md text-title-lg text-primary-fixed group-hover:text-primary-container transition-colors">75</span>
+</div>
+<div class="relative h-[8px] bg-surface-container-high rounded-full overflow-hidden shadow-inner">
+<div class="absolute top-0 left-0 h-full bg-primary-container rounded-full" style="width: 75%;"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Fixed Action Area -->
+<div class="fixed bottom-0 left-0 w-full max-w-[480px] left-1/2 -translate-x-1/2 p-md bg-surface/95 backdrop-blur-lg z-50 border-t border-surface-container-highest shadow-[0_-8px_24px_rgba(0,0,0,0.4)]">
+<button class="w-full h-[56px] rounded-lg bg-primary-container hover:bg-primary-fixed text-on-primary-container font-label-bold text-body-large uppercase tracking-wide flex items-center justify-center active:scale-95 transition-all duration-150 shadow-lg shadow-primary-container/20">
+                Salvar minha cartinha
+            </button>
+</div>
+</div>
+</body></html>

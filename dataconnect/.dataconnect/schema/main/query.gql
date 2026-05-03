@@ -1,0 +1,1016 @@
+extend type Query {
+  """
+  ✨ Look up a single `CaixaMovimentacao` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  caixaMovimentacao(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: CaixaMovimentacao_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: CaixaMovimentacao_FirstRow
+  ): CaixaMovimentacao @fdc_generated(from: "CaixaMovimentacao", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `CartinhaJogador` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  cartinhaJogador(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: CartinhaJogador_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: CartinhaJogador_FirstRow
+  ): CartinhaJogador @fdc_generated(from: "CartinhaJogador", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Convite` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  convite(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Convite_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Convite_FirstRow
+  ): Convite @fdc_generated(from: "Convite", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `EstatisticaGoleiroPartida` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  estatisticaGoleiroPartida(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: EstatisticaGoleiroPartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: EstatisticaGoleiroPartida_FirstRow
+  ): EstatisticaGoleiroPartida @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `EstatisticaPartida` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  estatisticaPartida(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: EstatisticaPartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: EstatisticaPartida_FirstRow
+  ): EstatisticaPartida @fdc_generated(from: "EstatisticaPartida", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `FirstAccessProgress` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  firstAccessProgress(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: FirstAccessProgress_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: FirstAccessProgress_FirstRow
+  ): FirstAccessProgress @fdc_generated(from: "FirstAccessProgress", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Grupo` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  grupo(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Grupo_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Grupo_FirstRow
+  ): Grupo @fdc_generated(from: "Grupo", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `GrupoMembro` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  grupoMembro(
+    """
+    The key used to identify the object.
+    """
+    key: GrupoMembro_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: GrupoMembro_FirstRow
+  ): GrupoMembro @fdc_generated(from: "GrupoMembro", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `HistoricoOverall` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  historicoOverall(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: HistoricoOverall_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: HistoricoOverall_FirstRow
+  ): HistoricoOverall @fdc_generated(from: "HistoricoOverall", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `JogadorSkills` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  jogadorSkill(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: JogadorSkills_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: JogadorSkills_FirstRow
+  ): JogadorSkills @fdc_generated(from: "JogadorSkills", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Notificacao` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  notificacao(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Notificacao_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Notificacao_FirstRow
+  ): Notificacao @fdc_generated(from: "Notificacao", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Pagamento` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  pagamento(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Pagamento_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Pagamento_FirstRow
+  ): Pagamento @fdc_generated(from: "Pagamento", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Partida` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  partida(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Partida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Partida_FirstRow
+  ): Partida @fdc_generated(from: "Partida", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `PartidaJogador` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  partidaJogador(
+    """
+    The key used to identify the object.
+    """
+    key: PartidaJogador_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PartidaJogador_FirstRow
+  ): PartidaJogador @fdc_generated(from: "PartidaJogador", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `SolicitacaoEntrada` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  solicitacaoEntrada(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: SolicitacaoEntrada_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: SolicitacaoEntrada_FirstRow
+  ): SolicitacaoEntrada @fdc_generated(from: "SolicitacaoEntrada", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `TimeJogador` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  timeJogador(
+    """
+    The key used to identify the object.
+    """
+    key: TimeJogador_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: TimeJogador_FirstRow
+  ): TimeJogador @fdc_generated(from: "TimeJogador", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `TimePartida` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  timePartida(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: TimePartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: TimePartida_FirstRow
+  ): TimePartida @fdc_generated(from: "TimePartida", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Usuario` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  usuario(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Usuario_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Usuario_FirstRow
+  ): Usuario @fdc_generated(from: "Usuario", purpose: QUERY_SINGLE)
+  """
+  ✨ List `CaixaMovimentacao` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  caixaMovimentacoes(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: CaixaMovimentacao_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [CaixaMovimentacao_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: CaixaMovimentacao_Having
+  ): [CaixaMovimentacao!]! @fdc_generated(from: "CaixaMovimentacao", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `CartinhaJogador` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  cartinhasJogador(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: CartinhaJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [CartinhaJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: CartinhaJogador_Having
+  ): [CartinhaJogador!]! @fdc_generated(from: "CartinhaJogador", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Convite` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  convites(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Convite_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Convite_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Convite_Having
+  ): [Convite!]! @fdc_generated(from: "Convite", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `EstatisticaGoleiroPartida` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  estatisticasGoleiroPartida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: EstatisticaGoleiroPartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [EstatisticaGoleiroPartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: EstatisticaGoleiroPartida_Having
+  ): [EstatisticaGoleiroPartida!]! @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `EstatisticaPartida` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  estatisticasPartida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: EstatisticaPartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [EstatisticaPartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: EstatisticaPartida_Having
+  ): [EstatisticaPartida!]! @fdc_generated(from: "EstatisticaPartida", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `FirstAccessProgress` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  firstAccessProgresses(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: FirstAccessProgress_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [FirstAccessProgress_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: FirstAccessProgress_Having
+  ): [FirstAccessProgress!]! @fdc_generated(from: "FirstAccessProgress", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Grupo` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  grupos(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Grupo_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Grupo_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Grupo_Having
+  ): [Grupo!]! @fdc_generated(from: "Grupo", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `GrupoMembro` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  grupoMembros(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: GrupoMembro_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [GrupoMembro_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: GrupoMembro_Having
+  ): [GrupoMembro!]! @fdc_generated(from: "GrupoMembro", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `HistoricoOverall` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  historicosOverall(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: HistoricoOverall_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [HistoricoOverall_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: HistoricoOverall_Having
+  ): [HistoricoOverall!]! @fdc_generated(from: "HistoricoOverall", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `JogadorSkills` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  jogadorSkills(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: JogadorSkills_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [JogadorSkills_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: JogadorSkills_Having
+  ): [JogadorSkills!]! @fdc_generated(from: "JogadorSkills", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Notificacao` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  notificacoes(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Notificacao_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Notificacao_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Notificacao_Having
+  ): [Notificacao!]! @fdc_generated(from: "Notificacao", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Pagamento` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  pagamentos(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Pagamento_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Pagamento_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Pagamento_Having
+  ): [Pagamento!]! @fdc_generated(from: "Pagamento", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Partida` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  partidas(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Partida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Partida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Partida_Having
+  ): [Partida!]! @fdc_generated(from: "Partida", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `PartidaJogador` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  partidaJogadores(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PartidaJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PartidaJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PartidaJogador_Having
+  ): [PartidaJogador!]! @fdc_generated(from: "PartidaJogador", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `SolicitacaoEntrada` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  solicitacoesEntrada(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: SolicitacaoEntrada_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [SolicitacaoEntrada_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: SolicitacaoEntrada_Having
+  ): [SolicitacaoEntrada!]! @fdc_generated(from: "SolicitacaoEntrada", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `TimeJogador` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  timeJogadores(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: TimeJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [TimeJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: TimeJogador_Having
+  ): [TimeJogador!]! @fdc_generated(from: "TimeJogador", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `TimePartida` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  timesPartida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: TimePartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [TimePartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: TimePartida_Having
+  ): [TimePartida!]! @fdc_generated(from: "TimePartida", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Usuario` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  usuarios(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Usuario_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Usuario_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Usuario_Having
+  ): [Usuario!]! @fdc_generated(from: "Usuario", purpose: QUERY_MULTIPLE)
+}

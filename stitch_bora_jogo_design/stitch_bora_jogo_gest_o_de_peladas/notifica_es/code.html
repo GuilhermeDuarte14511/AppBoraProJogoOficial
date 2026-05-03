@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notificações - Bora Jogo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#eec200",
+                        "on-secondary": "#3c0091",
+                        "outline": "#8e9379",
+                        "on-primary": "#283500",
+                        "inverse-surface": "#dae2fd",
+                        "surface": "#0b1326",
+                        "background": "#0b1326",
+                        "primary-fixed": "#c3f400",
+                        "on-secondary-fixed": "#23005c",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "surface-container": "#171f33",
+                        "tertiary-fixed": "#ffe083",
+                        "surface-container-highest": "#2d3449",
+                        "inverse-primary": "#506600",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "on-secondary-container": "#c4abff",
+                        "secondary-fixed": "#e9ddff",
+                        "primary-fixed-dim": "#abd600",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#c4c9ac",
+                        "inverse-on-surface": "#283044",
+                        "secondary-container": "#571bc1",
+                        "secondary": "#d0bcff",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "surface-container-low": "#131b2e",
+                        "surface-dim": "#0b1326",
+                        "on-tertiary-container": "#7a6200",
+                        "tertiary-container": "#ffe083",
+                        "on-primary-fixed": "#161e00",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#060e20",
+                        "outline-variant": "#444933",
+                        "surface-bright": "#31394d",
+                        "on-tertiary-fixed": "#231b00",
+                        "on-surface": "#dae2fd",
+                        "on-tertiary": "#3c2f00",
+                        "primary": "#ffffff",
+                        "surface-container-high": "#222a3d",
+                        "on-background": "#dae2fd",
+                        "surface-variant": "#2d3449",
+                        "surface-tint": "#abd600",
+                        "on-error": "#690005",
+                        "on-primary-container": "#556d00",
+                        "tertiary": "#ffffff",
+                        "primary-container": "#c3f400",
+                        "error": "#ffb4ab"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "md": "16px",
+                        "base": "4px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "lg": "24px",
+                        "sm": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Lexend"],
+                        "body-large": ["Inter"],
+                        "title-lg": ["Lexend"],
+                        "headline-md": ["Lexend"],
+                        "body-medium": ["Inter"],
+                        "label-bold": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-large": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-medium": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-bold": ["12px", { "lineHeight": "16px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        /* Tonal Layering Inner Glow */
+        .card-glow { box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.1); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased min-h-screen flex flex-col">
+<!-- TopAppBar Component (from JSON) -->
+<header class="bg-slate-950 flex justify-between items-center w-full px-4 h-16 border-b border-slate-800 shadow-none sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant hover:opacity-80 transition-opacity">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A close-up portrait of a young athletic person looking determined. The lighting is cinematic, casting a soft glow on their face against a dark, moody background. This image fits a premium sports aesthetic, utilizing high contrast and deep shadows to convey intensity. The color palette is subtle, allowing the subject's features to stand out in a dark-mode UI context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpKi-hdw32icgetepf_JVCxlepfutAM3ildPInxszwB0rtGGI2XcQH2orIrEEZYNoaAyvsJyNs0qo4kNksmnM8FYZEmiRA4Ty6E9u_AwgUl45CqLcheYOlyyKf_OVDyxY9BpBMoAsGIY9FXMqT2032gmc0h-6zmcnO7wMjK3zRLV1gWva1f_Tx_1eCf4i3WtFwFsyFGUv7rII8fo9s7M713emeX7Pp1nLjzS0zuW9LiYX6FV4sLpROBCYUGdaRdVhGfbUZmMvjDCNh"/>
+</button>
+</div>
+<h1 class="font-['Lexend'] font-bold tracking-tight text-xl font-black italic text-[#CCFF00]">
+            Bora Jogo
+        </h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:opacity-80 transition-opacity text-[#CCFF00]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-margin-mobile py-lg">
+<div class="mb-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface">Notificações</h2>
+</div>
+<!-- Notifications List -->
+<div class="flex flex-col gap-sm">
+<!-- Notification Item: Cartinha Evoluiu (Neon Green) -->
+<div class="flex gap-4 p-4 bg-surface-container rounded-xl border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-[#CCFF00]/10 border border-[#CCFF00]/20">
+<span class="material-symbols-outlined text-[#CCFF00]">bolt</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-title-lg text-title-lg text-on-surface">Sua cartinha evoluiu!</h3>
+<span class="font-label-bold text-label-bold text-on-surface-variant flex-shrink-0 mt-1">5 min</span>
+</div>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">Seus atributos de passe e finalização aumentaram após o último jogo.</p>
+</div>
+</div>
+<!-- Notification Item: Pagamento Pendente (Yellow) -->
+<div class="flex gap-4 p-4 bg-surface-container rounded-xl border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-tertiary-fixed-dim/10 border border-tertiary-fixed-dim/20">
+<span class="material-symbols-outlined text-tertiary-fixed-dim">payments</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-title-lg text-title-lg text-on-surface">Pagamento pendente</h3>
+<span class="font-label-bold text-label-bold text-on-surface-variant flex-shrink-0 mt-1">2 h</span>
+</div>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">A mensalidade do grupo 'Amigos da Vila' vence amanhã.</p>
+</div>
+</div>
+<!-- Notification Item: Novo sorteio de times (Secondary/Purple mapping to requested 'Blue' in theme) -->
+<div class="flex gap-4 p-4 bg-surface-container rounded-xl border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-secondary/10 border border-secondary/20">
+<span class="material-symbols-outlined text-secondary">group_add</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-title-lg text-title-lg text-on-surface">Novo sorteio de times</h3>
+<span class="font-label-bold text-label-bold text-on-surface-variant flex-shrink-0 mt-1">1 d</span>
+</div>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">Os times para a pelada de quinta-feira já foram sorteados. Confira seu time!</p>
+</div>
+</div>
+<!-- Notification Item: Solicitação aprovada (Green) -->
+<div class="flex gap-4 p-4 bg-surface-container rounded-xl border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-primary-fixed/10 border border-primary-fixed/20">
+<span class="material-symbols-outlined text-primary-fixed">check_circle</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-title-lg text-title-lg text-on-surface">Solicitação de entrada aprovada</h3>
+<span class="font-label-bold text-label-bold text-on-surface-variant flex-shrink-0 mt-1">2 d</span>
+</div>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">Você foi aceito no grupo 'Panteras FC'. Bem-vindo ao elenco!</p>
+</div>
+</div>
+<!-- Older notifications divider (optional UX enhancement) -->
+<div class="flex items-center gap-4 py-sm mt-md">
+<div class="h-px bg-outline-variant flex-grow"></div>
+<span class="font-label-bold text-label-bold text-outline uppercase tracking-wider">Anteriores</span>
+<div class="h-px bg-outline-variant flex-grow"></div>
+</div>
+<!-- Older Notification Example -->
+<div class="flex gap-4 p-4 bg-surface-container-low rounded-xl border border-transparent opacity-75 hover:opacity-100 transition-opacity cursor-pointer">
+<div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-surface-container-highest">
+<span class="material-symbols-outlined text-on-surface-variant">sports_soccer</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-title-lg text-title-lg text-on-surface">Fim de jogo</h3>
+<span class="font-label-bold text-label-bold text-on-surface-variant flex-shrink-0 mt-1">1 sem</span>
+</div>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">Avalie os jogadores da última partida para atualizar o ranking.</p>
+</div>
+</div>
+</div>
+</main>
+</body></html>

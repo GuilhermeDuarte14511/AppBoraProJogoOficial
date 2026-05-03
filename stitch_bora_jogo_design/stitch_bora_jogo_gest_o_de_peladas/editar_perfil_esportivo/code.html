@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edição de Perfil - Bora Jogo</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#23005c",
+                    "on-background": "#dae2fd",
+                    "tertiary-fixed": "#ffe083",
+                    "on-primary-fixed-variant": "#3c4d00",
+                    "surface-dim": "#0b1326",
+                    "surface": "#0b1326",
+                    "on-error": "#690005",
+                    "surface-variant": "#2d3449",
+                    "secondary-fixed": "#e9ddff",
+                    "on-secondary-fixed-variant": "#5516be",
+                    "surface-container-low": "#131b2e",
+                    "on-tertiary-fixed": "#231b00",
+                    "on-tertiary": "#3c2f00",
+                    "on-primary": "#283500",
+                    "on-secondary-container": "#c4abff",
+                    "surface-container-lowest": "#060e20",
+                    "secondary": "#d0bcff",
+                    "inverse-surface": "#dae2fd",
+                    "error-container": "#93000a",
+                    "surface-container": "#171f33",
+                    "secondary-fixed-dim": "#d0bcff",
+                    "primary-fixed-dim": "#abd600",
+                    "tertiary": "#ffffff",
+                    "primary-container": "#c3f400",
+                    "tertiary-fixed-dim": "#eec200",
+                    "surface-container-high": "#222a3d",
+                    "secondary-container": "#571bc1",
+                    "primary-fixed": "#c3f400",
+                    "on-primary-fixed": "#161e00",
+                    "inverse-primary": "#506600",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-primary-container": "#556d00",
+                    "outline-variant": "#444933",
+                    "on-secondary": "#3c0091",
+                    "on-error-container": "#ffdad6",
+                    "surface-container-highest": "#2d3449",
+                    "on-surface": "#dae2fd",
+                    "primary": "#ffffff",
+                    "on-surface-variant": "#c4c9ac",
+                    "outline": "#8e9379",
+                    "on-tertiary-container": "#7a6200",
+                    "background": "#0b1326",
+                    "surface-tint": "#abd600",
+                    "surface-bright": "#31394d",
+                    "error": "#ffb4ab",
+                    "tertiary-container": "#ffe083",
+                    "inverse-on-surface": "#283044"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "xl": "32px",
+                    "base": "4px",
+                    "margin-mobile": "16px",
+                    "sm": "8px",
+                    "gutter": "16px",
+                    "md": "16px",
+                    "lg": "24px"
+            },
+            "fontFamily": {
+                    "body-large": ["Inter", "sans-serif"],
+                    "headline-md": ["Lexend", "sans-serif"],
+                    "label-bold": ["Lexend", "sans-serif"],
+                    "title-lg": ["Lexend", "sans-serif"],
+                    "display-lg": ["Lexend", "sans-serif"],
+                    "body-medium": ["Inter", "sans-serif"]
+            },
+            "fontSize": {
+                    "body-large": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-bold": ["12px", {"lineHeight": "16px", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-medium": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom scrollbar for dark theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b1326; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2d3449; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #444933; 
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen font-body-large flex flex-col pb-24 selection:bg-primary-container selection:text-black">
+<!-- TopAppBar (Shared Component) -->
+<header class="flex justify-between items-center w-full px-4 h-16 bg-slate-900 text-lime-400 font-lexend tracking-tight docked full-width top-0 border-b border-slate-800 flat no shadows fixed z-50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-high border border-outline-variant flex items-center justify-center">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="A close-up portrait of a determined amateur soccer player with a light sweat on his forehead, illuminated by dramatic, high-contrast stadium lighting. The background is a deeply blurred night sky with hints of dark navy and subtle neon green light flares, fitting a premium, intense sports aesthetic. The mood is focused and highly competitive." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYLIVdAr3VO0galpmEAcsa_-5uS1SkZo8o3KZ2wNLknyO4XFSCQEKOFRuHn6gQPWh31G8u0EkuNCJIzb_G2tD_5sItTixyAxm1XlnNl-GLp4h41RNFAIrjrFlGYglcKhnAYSRb-G63JL-0TEgEk2ad7nX1HkDTY5QY1XtK7WIMzEgKMWPelFYGgXiltHDuriHqtU6ODcS7rbMEqw0A-4SvIgAiTIj7fwdMNEfkfGI1jFvvCHj8X4acEIhlpNhMy3TPvXja0AQYTmRv"/>
+</div>
+<h1 class="text-xl font-black italic text-lime-400">Bora Jogo</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:opacity-80 active:scale-95 transition-transform text-lime-400">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 px-margin-mobile md:px-0 max-w-[1200px] mx-auto w-full flex flex-col gap-lg">
+<!-- Header / Avatar Edit -->
+<section class="flex flex-col items-center justify-center pt-md pb-lg">
+<div class="relative group cursor-pointer mb-4">
+<!-- Outer Glow -->
+<div class="absolute inset-0 bg-primary-container rounded-full blur-xl opacity-20 group-hover:opacity-40 transition-opacity duration-300"></div>
+<!-- Avatar -->
+<div class="relative w-32 h-32 rounded-full overflow-hidden border-4 border-surface-container-high z-10 shadow-[0_8px_32px_rgba(0,0,0,0.6)]">
+<img alt="Profile Picture" class="w-full h-full object-cover" data-alt="A close-up portrait of a determined amateur soccer player with a light sweat on his forehead, illuminated by dramatic, high-contrast stadium lighting. The background is a deeply blurred night sky with hints of dark navy and subtle neon green light flares, fitting a premium, intense sports aesthetic. The mood is focused and highly competitive." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK8o5ie7gd4UsGGl77QPxH-U9Bv-MnwP1C-lqBsITNC3PZwtIAHQvg0MUkilENnhDiEefJpFnXDKVnyRWlFK8-gxaHc0DIDIlP0V3xcnvLv9Fggrf_tvjTgoufwFXj9_B0FUL3sPY2Ta9huoWo9Hu0sDL7wc-LLF8Ua8DDd21NszcwN23JiJ5cptzjsbeqWXwIIkwCFGqgU5GfR90ir_hqi7-7l3y63CBn0kQwnY_Wa49GRW2H3ZnSaxxO46gq_CGYMIDSPXWczNnb"/>
+<!-- Overlay -->
+<div class="absolute inset-0 bg-black/50 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+<span class="material-symbols-outlined text-white icon-fill text-3xl mb-1">photo_camera</span>
+<span class="font-label-bold text-label-bold text-white uppercase tracking-wider">Alterar</span>
+</div>
+</div>
+<!-- Mini OVR Badge (FUT style) -->
+<div class="absolute -bottom-2 -right-2 w-12 h-12 bg-surface-container-high border-2 border-primary-container rounded-lg flex flex-col items-center justify-center z-20 shadow-lg transform rotate-3">
+<span class="font-label-bold text-[10px] text-on-surface-variant leading-none mt-1">OVR</span>
+<span class="font-display-lg text-[20px] font-black text-primary-container leading-none">88</span>
+</div>
+</div>
+<h2 class="font-title-lg text-title-lg text-on-surface text-center">Editar Perfil</h2>
+<p class="font-body-medium text-body-medium text-on-surface-variant text-center mt-1">Mantenha seus dados de jogo atualizados.</p>
+</section>
+<!-- Form Container -->
+<form class="flex flex-col gap-lg pb-xl">
+<!-- Section: Personal Info -->
+<div class="bg-surface-container rounded-xl p-md border border-outline-variant/30 shadow-[0_4px_24px_rgba(0,0,0,0.2)]">
+<h3 class="font-headline-md text-[18px] text-primary-container mb-md flex items-center gap-2 border-b border-surface-container-highest pb-2">
+<span class="material-symbols-outlined">person</span>
+                    Informações Pessoais
+                </h3>
+<div class="flex flex-col gap-4">
+<!-- Input: Nome -->
+<div class="flex flex-col gap-1">
+<label class="font-label-bold text-label-bold text-on-surface-variant pl-3 uppercase tracking-wider" for="nome">Nome Completo</label>
+<div class="relative flex items-center bg-surface-container-high rounded-t-DEFAULT border-b-2 border-outline-variant focus-within:border-primary-container focus-within:bg-surface-bright transition-all group">
+<span class="material-symbols-outlined pl-4 text-on-surface-variant group-focus-within:text-primary-container transition-colors">badge</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-body-large text-body-large py-3 px-4 placeholder-on-surface-variant/50" id="nome" placeholder="Seu nome real" type="text" value="Alex Silva"/>
+</div>
+</div>
+<!-- Input: Apelido -->
+<div class="flex flex-col gap-1">
+<label class="font-label-bold text-label-bold text-on-surface-variant pl-3 uppercase tracking-wider" for="apelido">Apelido em Campo</label>
+<div class="relative flex items-center bg-surface-container-high rounded-t-DEFAULT border-b-2 border-outline-variant focus-within:border-primary-container focus-within:bg-surface-bright transition-all group">
+<span class="material-symbols-outlined pl-4 text-on-surface-variant group-focus-within:text-primary-container transition-colors">face</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-body-large text-body-large py-3 px-4 placeholder-on-surface-variant/50" id="apelido" placeholder="Como te chamam?" type="text" value="Alecs"/>
+</div>
+</div>
+<!-- Input: Cidade -->
+<div class="flex flex-col gap-1">
+<label class="font-label-bold text-label-bold text-on-surface-variant pl-3 uppercase tracking-wider" for="cidade">Cidade Base</label>
+<div class="relative flex items-center bg-surface-container-high rounded-t-DEFAULT border-b-2 border-outline-variant focus-within:border-primary-container focus-within:bg-surface-bright transition-all group">
+<span class="material-symbols-outlined pl-4 text-on-surface-variant group-focus-within:text-primary-container transition-colors">location_on</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-body-large text-body-large py-3 px-4 placeholder-on-surface-variant/50" id="cidade" placeholder="Sua cidade" type="text" value="São Paulo, SP"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Pitch Attributes -->
+<div class="bg-surface-container rounded-xl p-md border border-outline-variant/30 shadow-[0_4px_24px_rgba(0,0,0,0.2)]">
+<h3 class="font-headline-md text-[18px] text-primary-container mb-md flex items-center gap-2 border-b border-surface-container-highest pb-2">
+<span class="material-symbols-outlined">sports_soccer</span>
+                    Atributos em Campo
+                </h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Select: Posição Principal -->
+<div class="flex flex-col gap-1">
+<label class="font-label-bold text-label-bold text-on-surface-variant pl-3 uppercase tracking-wider" for="pos-principal">Posição Principal</label>
+<div class="relative flex items-center bg-surface-container-high rounded-t-DEFAULT border-b-2 border-outline-variant focus-within:border-primary-container focus-within:bg-surface-bright transition-all group">
+<span class="material-symbols-outlined pl-4 text-on-surface-variant group-focus-within:text-primary-container transition-colors">directions_run</span>
+<select class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-body-large text-body-large py-3 px-4 appearance-none cursor-pointer" id="pos-principal">
+<option class="bg-surface-container-high text-on-surface" value="ata">Atacante (ATA)</option>
+<option class="bg-surface-container-high text-on-surface" selected="" value="mei">Meio-Campo (MEI)</option>
+<option class="bg-surface-container-high text-on-surface" value="zag">Zagueiro (ZAG)</option>
+<option class="bg-surface-container-high text-on-surface" value="lat">Lateral (LAT)</option>
+<option class="bg-surface-container-high text-on-surface" value="gol">Goleiro (GOL)</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 text-on-surface-variant pointer-events-none">arrow_drop_down</span>
+</div>
+</div>
+<!-- Select: Posição Secundária -->
+<div class="flex flex-col gap-1">
+<label class="font-label-bold text-label-bold text-on-surface-variant pl-3 uppercase tracking-wider" for="pos-secundaria">Posição Secundária</label>
+<div class="relative flex items-center bg-surface-container-high rounded-t-DEFAULT border-b-2 border-outline-variant focus-within:border-primary-container focus-within:bg-surface-bright transition-all group">
+<span class="material-symbols-outlined pl-4 text-on-surface-variant group-focus-within:text-primary-container transition-colors">swap_horiz</span>
+<select class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-body-large text-body-large py-3 px-4 appearance-none cursor-pointer" id="pos-secundaria">
+<option class="bg-surface-container-high text-on-surface" selected="" value="ata">Atacante (ATA)</option>
+<option class="bg-surface-container-high text-on-surface" value="mei">Meio-Campo (MEI)</option>
+<option class="bg-surface-container-high text-on-surface" value="zag">Zagueiro (ZAG)</option>
+<option class="bg-surface-container-high text-on-surface" value="lat">Lateral (LAT)</option>
+<option class="bg-surface-container-high text-on-surface" value="gol">Goleiro (GOL)</option>
+<option class="bg-surface-container-high text-on-surface" value="nenhuma">Nenhuma</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 text-on-surface-variant pointer-events-none">arrow_drop_down</span>
+</div>
+</div>
+<!-- Select: Pé Dominante -->
+<div class="flex flex-col gap-1">
+<label class="font-label-bold text-label-bold text-on-surface-variant pl-3 uppercase tracking-wider" for="pe-dominante">Pé Dominante</label>
+<div class="relative flex items-center bg-surface-container-high rounded-t-DEFAULT border-b-2 border-outline-variant focus-within:border-primary-container focus-within:bg-surface-bright transition-all group">
+<span class="material-symbols-outlined pl-4 text-on-surface-variant group-focus-within:text-primary-container transition-colors">footprint</span>
+<select class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-body-large text-body-large py-3 px-4 appearance-none cursor-pointer" id="pe-dominante">
+<option class="bg-surface-container-high text-on-surface" selected="" value="direito">Direito</option>
+<option class="bg-surface-container-high text-on-surface" value="esquerdo">Esquerdo</option>
+<option class="bg-surface-container-high text-on-surface" value="ambidestro">Ambidestro</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 text-on-surface-variant pointer-events-none">arrow_drop_down</span>
+</div>
+</div>
+<!-- Input: Número da Camisa -->
+<div class="flex flex-col gap-1">
+<label class="font-label-bold text-label-bold text-on-surface-variant pl-3 uppercase tracking-wider" for="numero-camisa">Número Favorito</label>
+<div class="relative flex items-center bg-surface-container-high rounded-t-DEFAULT border-b-2 border-outline-variant focus-within:border-primary-container focus-within:bg-surface-bright transition-all group">
+<span class="material-symbols-outlined pl-4 text-on-surface-variant group-focus-within:text-primary-container transition-colors">tag</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-body-large text-body-large py-3 px-4 placeholder-on-surface-variant/50" id="numero-camisa" max="99" min="1" type="number" value="10"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Area -->
+<div class="mt-4">
+<button class="w-full h-[56px] bg-primary-container text-[#000000] font-title-lg text-title-lg rounded-xl active:scale-95 hover:bg-primary-fixed-dim transition-all shadow-[0_0_20px_rgba(195,244,0,0.3)] hover:shadow-[0_0_30px_rgba(195,244,0,0.5)] flex items-center justify-center gap-3" type="button">
+<span class="material-symbols-outlined icon-fill">check_circle</span>
+                    Salvar Alterações
+                </button>
+</div>
+</form>
+</main>
+<!-- BottomNavBar (Shared Component) - Profile is Active -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-4 pb-2 bg-slate-900/95 backdrop-blur-md text-[10px] font-lexend font-bold uppercase text-lime-400 docked full-width bottom-0 rounded-t-2xl border-t border-slate-800 shadow-[0_-4px_16px_rgba(0,0,0,0.4)] md:hidden">
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-lime-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-2xl">sports_soccer</span>
+<span>Match</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-lime-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-2xl">leaderboard</span>
+<span>Stats</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-lime-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-2xl">history</span>
+<span>History</span>
+</a>
+<!-- Active State Applied Here -->
+<a class="flex flex-col items-center justify-center text-lime-400 bg-slate-800/50 rounded-xl px-4 py-1 active:scale-90 transition-all duration-200 shadow-[inset_0_0_10px_rgba(195,244,0,0.1)]" href="#">
+<span class="material-symbols-outlined icon-fill mb-1 text-2xl">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>

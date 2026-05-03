@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Início - Sem Jogos</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#dae2fd",
+                        "secondary": "#d0bcff",
+                        "outline": "#8e9379",
+                        "inverse-surface": "#dae2fd",
+                        "inverse-primary": "#506600",
+                        "on-tertiary": "#3c2f00",
+                        "surface-container": "#171f33",
+                        "on-secondary-fixed": "#23005c",
+                        "surface-container-high": "#222a3d",
+                        "on-primary-container": "#556d00",
+                        "on-primary-fixed": "#161e00",
+                        "tertiary-container": "#ffe083",
+                        "on-tertiary-container": "#7a6200",
+                        "primary-fixed-dim": "#abd600",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-primary": "#283500",
+                        "tertiary": "#ffffff",
+                        "on-error": "#690005",
+                        "on-surface": "#dae2fd",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "surface-dim": "#0b1326",
+                        "surface-tint": "#abd600",
+                        "on-surface-variant": "#c4c9ac",
+                        "surface-container-low": "#131b2e",
+                        "surface-container-highest": "#2d3449",
+                        "primary-container": "#c3f400",
+                        "on-secondary": "#3c0091",
+                        "secondary-fixed": "#e9ddff",
+                        "tertiary-fixed": "#ffe083",
+                        "error-container": "#93000a",
+                        "secondary-container": "#571bc1",
+                        "on-secondary-container": "#c4abff",
+                        "background": "#0b1326",
+                        "surface-variant": "#2d3449",
+                        "outline-variant": "#444933",
+                        "on-tertiary-fixed": "#231b00",
+                        "error": "#ffb4ab",
+                        "surface": "#0b1326",
+                        "surface-bright": "#31394d",
+                        "primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "inverse-on-surface": "#283044",
+                        "surface-container-lowest": "#060e20",
+                        "tertiary-fixed-dim": "#eec200",
+                        "primary-fixed": "#c3f400"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "gutter": "16px",
+                        "margin-mobile": "16px",
+                        "base": "4px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Lexend"],
+                        "headline-md": ["Lexend"],
+                        "display-lg": ["Lexend"],
+                        "title-lg": ["Lexend"],
+                        "body-large": ["Inter"],
+                        "body-medium": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-large": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-medium": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-medium text-body-medium">
+<!-- TopAppBar -->
+<header class="bg-slate-900/90 backdrop-blur-md text-[#CCFF00] font-['Lexend'] font-bold text-lg tracking-tight docked full-width top-0 sticky z-50 border-b border-slate-800 shadow-lg shadow-black/20 flex justify-between items-center px-4 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">person</span>
+</div>
+</div>
+<div class="text-xl font-black italic text-[#CCFF00] tracking-tighter">Bora Jogo</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-white/5 transition-colors active:scale-95 transition-transform duration-150 text-[#CCFF00]">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center px-gutter pt-8 pb-32 max-w-[1200px] mx-auto w-full">
+<!-- Illustration -->
+<div class="w-full max-w-[320px] aspect-square mb-lg rounded-2xl overflow-hidden relative shadow-[0_0_40px_rgba(204,255,0,0.05)] border border-surface-container-high bg-surface-container">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<img class="w-full h-full object-cover opacity-80 mix-blend-luminosity" data-alt="A highly detailed, cinematic 3D illustration of a solitary soccer ball resting perfectly on the center spot of a dark, visually striking synthetic turf field. The scene is illuminated by a single, dramatic overhead spotlight that casts deep, structural shadows, embodying a premium modern kinetic design system. The background fades into a sophisticated deep navy blue void (#0F172A), while subtle, glowing neon green (#CCFF00) line markings provide a high-contrast accent. The mood is highly anticipated and energetic, feeling like a high-end fantasy sports interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi-VtJP97q5drbHHduWeYqKNctD5DNeqOmdMndK9kpGmbeUYyOV2n4tsIaG6ePB5-_z9Fpn7anuKqWdHmQ6Ynj9Sp21vANkPsRs7cPLa-KFlQlDJaHG2LZCVxbfvvdclhzPdyTUM2owdq1wXWwrgsOou4euEHLvThQC3s9NhWth6rIxL9tg7dNR1Ul4CljrrpdIJx-O_AshapwBGIYjsALT41gtpGbRw-da8XHtCARoxyt_tzbzlBgseBV6Iq8zdj_V3TAzkegup55"/>
+<div class="absolute inset-0 flex items-center justify-center z-20">
+<span class="material-symbols-outlined text-[80px] text-primary-container drop-shadow-[0_0_15px_rgba(195,244,0,0.4)]" style="font-variation-settings: 'FILL' 0;">sports_soccer</span>
+</div>
+</div>
+<!-- Text Content -->
+<div class="text-center mb-xl max-w-md">
+<h1 class="font-headline-md text-headline-md text-on-background mb-sm">Nenhum jogo por aqui ainda</h1>
+<p class="font-body-large text-body-large text-on-surface-variant">Que tal organizar a pelada da galera ou encontrar um jogo próximo?</p>
+</div>
+<!-- Actions -->
+<div class="w-full max-w-md flex flex-col gap-sm">
+<button class="w-full h-[56px] bg-primary-container text-on-primary-fixed rounded-xl font-label-bold text-label-bold uppercase tracking-wide flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-[0_0_15px_rgba(195,244,0,0.15)]">
+<span class="material-symbols-outlined">calendar_month</span>
+                Criar Partida Mensal
+            </button>
+<button class="w-full h-[56px] bg-surface-container-high text-on-surface border border-outline-variant rounded-xl font-label-bold text-label-bold uppercase tracking-wide flex items-center justify-center gap-2 active:scale-95 transition-transform hover:bg-surface-container-highest">
+<span class="material-symbols-outlined">add_circle</span>
+                Criar Partida Avulsa
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden bg-slate-900/95 backdrop-blur-xl font-['Lexend'] text-[10px] font-semibold uppercase tracking-widest fixed bottom-0 w-full rounded-t-2xl border-t border-slate-800 shadow-[0_-4px_20px_rgba(0,0,0,0.5)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-2">
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 h-full gap-1" href="#">
+<span class="material-symbols-outlined">home</span>
+<span>Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#CCFF00] drop-shadow-[0_0_8px_rgba(204,255,0,0.5)] active:scale-90 transition-transform duration-200 w-16 h-full gap-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">sports_soccer</span>
+<span>Games</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 h-full gap-1" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span>Groups</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 h-full gap-1" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<span>Ranking</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#CCFF00] transition-colors active:scale-90 transition-transform duration-200 w-16 h-full gap-1" href="#">
+<span class="material-symbols-outlined">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>

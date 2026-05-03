@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Completar Perfil Esportivo - Nível Técnico</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#93000a",
+                        "surface-variant": "#2d3449",
+                        "on-secondary": "#3c0091",
+                        "surface-container-low": "#131b2e",
+                        "secondary": "#d0bcff",
+                        "on-surface-variant": "#c4c9ac",
+                        "on-primary": "#283500",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "surface-container-lowest": "#060e20",
+                        "on-primary-container": "#556d00",
+                        "primary": "#ffffff",
+                        "tertiary-container": "#ffe083",
+                        "on-tertiary-container": "#7a6200",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "tertiary-fixed-dim": "#eec200",
+                        "surface-dim": "#0b1326",
+                        "on-secondary-fixed": "#23005c",
+                        "primary-fixed": "#c3f400",
+                        "outline": "#8e9379",
+                        "surface-tint": "#abd600",
+                        "primary-container": "#c3f400",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "outline-variant": "#444933",
+                        "on-background": "#dae2fd",
+                        "inverse-surface": "#dae2fd",
+                        "on-primary-fixed": "#161e00",
+                        "tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#231b00",
+                        "on-tertiary": "#3c2f00",
+                        "surface-container-highest": "#2d3449",
+                        "surface-container-high": "#222a3d",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed": "#ffe083",
+                        "surface-bright": "#31394d",
+                        "inverse-primary": "#506600",
+                        "surface": "#0b1326",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "primary-fixed-dim": "#abd600",
+                        "inverse-on-surface": "#283044",
+                        "background": "#0b1326",
+                        "secondary-container": "#571bc1",
+                        "surface-container": "#171f33",
+                        "on-error-container": "#ffdad6",
+                        "on-surface": "#dae2fd",
+                        "on-secondary-container": "#c4abff",
+                        "on-error": "#690005",
+                        "secondary-fixed": "#e9ddff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "margin-mobile": "16px",
+                        "base": "4px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Lexend"],
+                        "display-lg": ["Lexend"],
+                        "body-medium": ["Inter"],
+                        "headline-md": ["Lexend"],
+                        "title-lg": ["Lexend"],
+                        "body-large": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["12px", {"lineHeight": "16px", "fontWeight": "700"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-medium": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-large": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(195, 244, 0, 0.3);
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            background: #c3f400;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(195, 244, 0, 0.8);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-large min-h-screen flex flex-col items-center pb-24">
+<!-- Top Navigation Placeholder (suppressed for onboarding flow, but keeping a simple back action) -->
+<header class="w-full max-w-[1200px] flex items-center justify-between px-gutter py-md">
+<button class="text-on-background p-2 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex gap-2 items-center">
+<div class="h-2 w-8 bg-surface-container-high rounded-full"></div>
+<div class="h-2 w-16 bg-primary-container rounded-full neon-glow"></div>
+<div class="h-2 w-8 bg-surface-container-high rounded-full"></div>
+</div>
+<div class="w-10"></div> <!-- Spacer for center alignment -->
+</header>
+<main class="w-full max-w-md px-gutter flex-1 flex flex-col gap-xl mt-sm">
+<!-- Header Section -->
+<section class="text-center">
+<h1 class="font-headline-md text-headline-md text-on-surface mb-xs">Nível Técnico</h1>
+<p class="font-body-medium text-body-medium text-on-surface-variant">Configure seu perfil para encontrar as melhores partidas.</p>
+</section>
+<!-- Technical Level Selection (Slider approach) -->
+<section class="glass-panel rounded-xl p-lg flex flex-col gap-md">
+<div class="flex justify-between items-center mb-sm">
+<h2 class="font-title-lg text-title-lg text-on-surface">Seu Nível</h2>
+<span class="font-label-bold text-label-bold text-primary-container bg-primary-container/10 px-3 py-1 rounded-full border border-primary-container/30">Bom</span>
+</div>
+<div class="relative pt-6 pb-2">
+<input class="w-full h-2 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary-container" max="5" min="1" type="range" value="3"/>
+<div class="flex justify-between text-[10px] uppercase font-label-bold text-outline mt-4 px-1">
+<span>Iniciante</span>
+<span>Regular</span>
+<span class="text-primary-container">Bom</span>
+<span>M. Bom</span>
+<span>Diferenciado</span>
+</div>
+</div>
+</section>
+<!-- Player Type Selection (Chips) -->
+<section class="flex flex-col gap-sm">
+<h2 class="font-title-lg text-title-lg text-on-surface mb-xs">Tipo de Jogador</h2>
+<div class="grid grid-cols-1 gap-3">
+<label class="relative flex items-center p-md rounded-xl border border-surface-container-high bg-surface-container-low cursor-pointer hover:border-outline-variant transition-colors group">
+<input class="peer sr-only" name="player_type" type="radio" value="mensalista"/>
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-highest mr-md text-on-surface-variant peer-checked:bg-primary-container/20 peer-checked:text-primary-container transition-colors">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<div class="flex-1">
+<h3 class="font-headline-md text-[16px] leading-tight text-on-surface peer-checked:text-primary-container">Mensalista</h3>
+<p class="font-body-medium text-[12px] text-on-surface-variant">Joga com frequência fixa.</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-outline peer-checked:border-primary-container flex items-center justify-center">
+<div class="w-2.5 h-2.5 rounded-full bg-primary-container opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+</div>
+</label>
+<label class="relative flex items-center p-md rounded-xl border border-primary-container bg-surface-container-low cursor-pointer neon-glow group">
+<input checked="" class="peer sr-only" name="player_type" type="radio" value="avulso"/>
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-primary-container/20 mr-md text-primary-container transition-colors">
+<span class="material-symbols-outlined">person_play</span>
+</div>
+<div class="flex-1">
+<h3 class="font-headline-md text-[16px] leading-tight text-primary-container">Avulso</h3>
+<p class="font-body-medium text-[12px] text-on-surface-variant">Joga quando convidado ou encontra vagas.</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-primary-container flex items-center justify-center">
+<div class="w-2.5 h-2.5 rounded-full bg-primary-container transition-opacity"></div>
+</div>
+</label>
+<label class="relative flex items-center p-md rounded-xl border border-surface-container-high bg-surface-container-low cursor-pointer hover:border-outline-variant transition-colors group">
+<input class="peer sr-only" name="player_type" type="radio" value="organizador"/>
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-highest mr-md text-on-surface-variant peer-checked:bg-primary-container/20 peer-checked:text-primary-container transition-colors">
+<span class="material-symbols-outlined">sports</span>
+</div>
+<div class="flex-1">
+<h3 class="font-headline-md text-[16px] leading-tight text-on-surface peer-checked:text-primary-container">Organizador</h3>
+<p class="font-body-medium text-[12px] text-on-surface-variant">Responsável por montar as peladas.</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-outline peer-checked:border-primary-container flex items-center justify-center">
+<div class="w-2.5 h-2.5 rounded-full bg-primary-container opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+</div>
+</label>
+</div>
+</section>
+<!-- Physical Attributes (Subtle inputs) -->
+<section class="flex gap-md">
+<div class="flex-1 glass-panel rounded-xl p-md">
+<label class="font-label-bold text-label-bold text-outline uppercase tracking-wider block mb-sm">Altura (cm)</label>
+<div class="flex items-center border-b-2 border-surface-container-highest focus-within:border-primary-container transition-colors pb-1">
+<span class="material-symbols-outlined text-on-surface-variant mr-2" style="font-variation-settings: 'FILL' 0;">height</span>
+<input class="bg-transparent border-none outline-none text-on-surface font-headline-md text-headline-md w-full focus:ring-0 p-0 text-center" placeholder="175" type="number"/>
+</div>
+</div>
+<div class="flex-1 glass-panel rounded-xl p-md">
+<label class="font-label-bold text-label-bold text-outline uppercase tracking-wider block mb-sm">Peso (kg)</label>
+<div class="flex items-center border-b-2 border-surface-container-highest focus-within:border-primary-container transition-colors pb-1">
+<span class="material-symbols-outlined text-on-surface-variant mr-2" style="font-variation-settings: 'FILL' 0;">monitor_weight</span>
+<input class="bg-transparent border-none outline-none text-on-surface font-headline-md text-headline-md w-full focus:ring-0 p-0 text-center" placeholder="70" type="number"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Fixed Bottom Action -->
+<div class="fixed bottom-0 left-0 w-full p-gutter bg-surface-container-lowest/90 backdrop-blur-md border-t border-surface-container-high z-50 flex justify-center">
+<button class="w-full max-w-md h-[56px] bg-primary-container text-on-primary-fixed font-headline-md text-[18px] rounded-xl flex items-center justify-center gap-2 hover:bg-surface-tint active:scale-95 transition-all shadow-[0_0_20px_rgba(195,244,0,0.4)]">
+<span>Continuar para Skills</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</button>
+</div>
+</body></html>

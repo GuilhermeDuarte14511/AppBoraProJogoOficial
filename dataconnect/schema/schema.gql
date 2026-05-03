@@ -1,0 +1,316 @@
+# Bora Jogo relational schema for Firebase Data Connect / SQL Connect.
+# Table names stay in snake_case for Postgres; GraphQL fields stay camelCase.
+
+type Usuario @table(name: "usuarios", singular: "usuario", plural: "usuarios", key: "id") {
+  id: String! @col(dataType: "varchar(64)") @default(expr: "auth.uid")
+  authId: String! @col(name: "auth_id", dataType: "varchar(128)") @unique
+  nome: String!
+  apelido: String! @col(dataType: "varchar(40)")
+  email: String! @unique
+  telefone: String @col(dataType: "varchar(30)")
+  fotoUrl: String @col(name: "foto_url")
+  cidade: String! @col(dataType: "varchar(80)")
+  posicaoPrincipal: String! @col(name: "posicao_principal", dataType: "varchar(30)")
+  posicoesSecundarias: [String] @col(name: "posicoes_secundarias")
+  peDominante: String! @col(name: "pe_dominante", dataType: "varchar(20)")
+  nivelTecnicoInicial: Int! @col(name: "nivel_tecnico_inicial")
+  tipoJogador: String! @col(name: "tipo_jogador", dataType: "varchar(30)") @default(value: "avulso")
+  estilosDeJogo: [String] @col(name: "estilos_de_jogo")
+  numeroCamisa: Int @col(name: "numero_camisa")
+  overall: Int! @default(value: 70)
+  nivelCarta: String! @col(name: "nivel_carta", dataType: "varchar(20)") @default(value: "prata")
+  ativo: Boolean! @default(value: true)
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  updatedAt: Timestamp! @col(name: "updated_at") @default(expr: "request.time")
+}
+
+type FirstAccessProgress @table(name: "first_access_progress", singular: "firstAccessProgress", plural: "firstAccessProgresses", key: "id") {
+  id: String! @col(dataType: "varchar(64)") @default(expr: "auth.uid")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)") @unique
+  status: String! @col(dataType: "varchar(40)") @default(value: "naoIniciado")
+  onboardingVisto: Boolean! @col(name: "onboarding_visto") @default(value: false)
+  startedAt: Timestamp! @col(name: "started_at") @default(expr: "request.time")
+  completedAt: Timestamp @col(name: "completed_at")
+  updatedAt: Timestamp! @col(name: "updated_at") @default(expr: "request.time")
+}
+
+type JogadorSkills @table(name: "jogador_skills", singular: "jogadorSkill", plural: "jogadorSkills", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)") @unique
+  ritmo: Int!
+  finalizacao: Int!
+  passe: Int!
+  drible: Int!
+  defesa: Int!
+  fisico: Int!
+  reflexo: Int!
+  posicionamento: Int!
+  saidaBola: Int! @col(name: "saida_bola")
+  agilidade: Int!
+  overall: Int!
+  nivelCarta: String! @col(name: "nivel_carta", dataType: "varchar(20)")
+  updatedAt: Timestamp @col(name: "updated_at") @default(expr: "request.time")
+}
+
+type CartinhaJogador @table(name: "cartinhas_jogador", singular: "cartinhaJogador", plural: "cartinhasJogador", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)") @unique
+  nome: String!
+  apelido: String @col(dataType: "varchar(40)")
+  fotoUrl: String @col(name: "foto_url")
+  posicao: String! @col(dataType: "varchar(30)")
+  peDominante: String! @col(name: "pe_dominante", dataType: "varchar(20)")
+  numeroCamisa: Int @col(name: "numero_camisa")
+  overall: Int!
+  nivelCarta: String! @col(name: "nivel_carta", dataType: "varchar(20)")
+  ritmo: Int!
+  finalizacao: Int!
+  passe: Int!
+  drible: Int!
+  defesa: Int!
+  fisico: Int!
+  reflexo: Int!
+  posicionamento: Int!
+  saidaBola: Int! @col(name: "saida_bola")
+  agilidade: Int!
+  jogos: Int! @default(value: 0)
+  gols: Int! @default(value: 0)
+  assistencias: Int! @default(value: 0)
+  vitorias: Int! @default(value: 0)
+  notaMedia: Float! @col(name: "nota_media") @default(value: 0)
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  updatedAt: Timestamp! @col(name: "updated_at") @default(expr: "request.time")
+}
+
+type Grupo @table(name: "grupos", singular: "grupo", plural: "grupos", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  nome: String!
+  descricao: String!
+  fotoUrl: String @col(name: "foto_url")
+  cidade: String! @col(dataType: "varchar(80)")
+  localPadrao: String! @col(name: "local_padrao")
+  diaSemana: String! @col(name: "dia_semana", dataType: "varchar(20)")
+  horarioPadrao: String! @col(name: "horario_padrao", dataType: "varchar(10)")
+  duracaoMinutos: Int! @col(name: "duracao_minutos")
+  valorMensalCentavos: Int! @col(name: "valor_mensal_centavos")
+  valorAvulsoCentavos: Int! @col(name: "valor_avulso_centavos")
+  limiteJogadores: Int! @col(name: "limite_jogadores")
+  criadoPor: Usuario! @ref(fields: "criadoPorId")
+  criadoPorId: String! @col(name: "criado_por_id", dataType: "varchar(64)")
+  permiteConvidados: Boolean! @col(name: "permite_convidados") @default(value: true)
+  exigeAprovacaoExternos: Boolean! @col(name: "exige_aprovacao_externos") @default(value: true)
+  permiteRanking: Boolean! @col(name: "permite_ranking") @default(value: true)
+  permiteEvolucaoCartinha: Boolean! @col(name: "permite_evolucao_cartinha") @default(value: true)
+  ativo: Boolean! @default(value: true)
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  updatedAt: Timestamp! @col(name: "updated_at") @default(expr: "request.time")
+}
+
+type GrupoMembro @table(name: "grupo_membros", singular: "grupoMembro", plural: "grupoMembros", key: ["grupo", "usuario"]) {
+  id: String! @col(dataType: "varchar(64)") @unique
+  grupo: Grupo! @ref(fields: "grupoId")
+  grupoId: String! @col(name: "grupo_id", dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)")
+  papel: String! @col(dataType: "varchar(30)")
+  status: String! @col(dataType: "varchar(30)")
+  mensalista: Boolean! @default(value: true)
+  dataEntrada: Date! @col(name: "data_entrada")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  updatedAt: Timestamp! @col(name: "updated_at") @default(expr: "request.time")
+}
+
+type Partida @table(name: "partidas", singular: "partida", plural: "partidas", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  grupo: Grupo! @ref(fields: "grupoId")
+  grupoId: String! @col(name: "grupo_id", dataType: "varchar(64)")
+  titulo: String!
+  descricao: String!
+  dataHoraInicio: Timestamp! @col(name: "data_hora_inicio")
+  dataHoraFim: Timestamp! @col(name: "data_hora_fim")
+  local: String!
+  tipo: String! @col(dataType: "varchar(30)")
+  status: String! @col(dataType: "varchar(30)")
+  limiteJogadores: Int! @col(name: "limite_jogadores")
+  valorAvulsoCentavos: Int! @col(name: "valor_avulso_centavos")
+  permiteConvidados: Boolean! @col(name: "permite_convidados")
+  exigeAprovacaoExternos: Boolean! @col(name: "exige_aprovacao_externos")
+  contabilizaRanking: Boolean! @col(name: "contabiliza_ranking")
+  permiteEvolucaoOverall: Boolean! @col(name: "permite_evolucao_overall")
+  criadaPor: Usuario! @ref(fields: "criadaPorId")
+  criadaPorId: String! @col(name: "criada_por_id", dataType: "varchar(64)")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  updatedAt: Timestamp! @col(name: "updated_at") @default(expr: "request.time")
+}
+
+type PartidaJogador @table(name: "partida_jogadores", singular: "partidaJogador", plural: "partidaJogadores", key: ["partida", "usuario"]) {
+  id: String! @col(dataType: "varchar(64)") @unique
+  partida: Partida! @ref(fields: "partidaId")
+  partidaId: String! @col(name: "partida_id", dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)")
+  statusPresenca: String! @col(name: "status_presenca", dataType: "varchar(30)")
+  origem: String! @col(dataType: "varchar(30)")
+  ordemListaEspera: Int @col(name: "ordem_lista_espera")
+  confirmadoEm: Timestamp @col(name: "confirmado_em")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  updatedAt: Timestamp! @col(name: "updated_at") @default(expr: "request.time")
+}
+
+type SolicitacaoEntrada @table(name: "solicitacoes_entrada", singular: "solicitacaoEntrada", plural: "solicitacoesEntrada", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  grupo: Grupo @ref(fields: "grupoId")
+  grupoId: String @col(name: "grupo_id", dataType: "varchar(64)")
+  partida: Partida @ref(fields: "partidaId")
+  partidaId: String @col(name: "partida_id", dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)")
+  mensagem: String!
+  status: String! @col(dataType: "varchar(30)")
+  avaliadoPor: Usuario @ref(fields: "avaliadoPorId")
+  avaliadoPorId: String @col(name: "avaliado_por_id", dataType: "varchar(64)")
+  avaliadoEm: Timestamp @col(name: "avaliado_em")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}
+
+type Convite @table(name: "convites", singular: "convite", plural: "convites", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  grupo: Grupo! @ref(fields: "grupoId")
+  grupoId: String! @col(name: "grupo_id", dataType: "varchar(64)")
+  partida: Partida @ref(fields: "partidaId")
+  partidaId: String @col(name: "partida_id", dataType: "varchar(64)")
+  convidado: Usuario @ref(fields: "convidadoId")
+  convidadoId: String @col(name: "convidado_id", dataType: "varchar(64)")
+  telefoneConvidado: String @col(name: "telefone_convidado", dataType: "varchar(30)")
+  emailConvidado: String @col(name: "email_convidado")
+  status: String! @col(dataType: "varchar(30)")
+  token: String! @unique
+  enviadoPor: Usuario! @ref(fields: "enviadoPorId")
+  enviadoPorId: String! @col(name: "enviado_por_id", dataType: "varchar(64)")
+  expiraEm: Timestamp @col(name: "expira_em")
+  respondidoEm: Timestamp @col(name: "respondido_em")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}
+
+type Pagamento @table(name: "pagamentos", singular: "pagamento", plural: "pagamentos", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  grupo: Grupo! @ref(fields: "grupoId")
+  grupoId: String! @col(name: "grupo_id", dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)")
+  partida: Partida @ref(fields: "partidaId")
+  partidaId: String @col(name: "partida_id", dataType: "varchar(64)")
+  competencia: String! @col(dataType: "varchar(7)")
+  valorCentavos: Int! @col(name: "valor_centavos")
+  metodoPagamento: String! @col(name: "metodo_pagamento", dataType: "varchar(30)")
+  status: String! @col(dataType: "varchar(30)")
+  pagoEm: Timestamp @col(name: "pago_em")
+  registradoPor: Usuario! @ref(fields: "registradoPorId")
+  registradoPorId: String! @col(name: "registrado_por_id", dataType: "varchar(64)")
+  observacao: String
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  updatedAt: Timestamp! @col(name: "updated_at") @default(expr: "request.time")
+}
+
+type CaixaMovimentacao @table(name: "caixa_movimentacoes", singular: "caixaMovimentacao", plural: "caixaMovimentacoes", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  grupo: Grupo! @ref(fields: "grupoId")
+  grupoId: String! @col(name: "grupo_id", dataType: "varchar(64)")
+  pagamento: Pagamento @ref(fields: "pagamentoId")
+  pagamentoId: String @col(name: "pagamento_id", dataType: "varchar(64)")
+  tipo: String! @col(dataType: "varchar(20)")
+  descricao: String!
+  valorCentavos: Int! @col(name: "valor_centavos")
+  dataMovimento: Timestamp! @col(name: "data_movimento")
+  criadoPor: Usuario! @ref(fields: "criadoPorId")
+  criadoPorId: String! @col(name: "criado_por_id", dataType: "varchar(64)")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}
+
+type TimePartida @table(name: "times_partida", singular: "timePartida", plural: "timesPartida", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  partida: Partida! @ref(fields: "partidaId")
+  partidaId: String! @col(name: "partida_id", dataType: "varchar(64)")
+  nome: String! @col(dataType: "varchar(40)")
+  cor: String! @col(dataType: "varchar(20)")
+  mediaOverall: Float! @col(name: "media_overall")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}
+
+type TimeJogador @table(name: "time_jogadores", singular: "timeJogador", plural: "timeJogadores", key: ["timePartida", "usuario"]) {
+  id: String! @col(dataType: "varchar(64)") @unique
+  timePartida: TimePartida! @ref(fields: "timePartidaId")
+  timePartidaId: String! @col(name: "time_partida_id", dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}
+
+type EstatisticaPartida @table(name: "estatisticas_partida", singular: "estatisticaPartida", plural: "estatisticasPartida", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  partida: Partida! @ref(fields: "partidaId")
+  partidaId: String! @col(name: "partida_id", dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)")
+  timePartida: TimePartida @ref(fields: "timePartidaId")
+  timePartidaId: String @col(name: "time_partida_id", dataType: "varchar(64)")
+  gols: Int! @default(value: 0)
+  assistencias: Int! @default(value: 0)
+  vitorias: Int! @default(value: 0)
+  nota: Float!
+  cartaoAmarelo: Boolean! @col(name: "cartao_amarelo") @default(value: false)
+  cartaoVermelho: Boolean! @col(name: "cartao_vermelho") @default(value: false)
+  melhorDaPartida: Boolean! @col(name: "melhor_da_partida") @default(value: false)
+  destaqueOfensivo: Boolean! @col(name: "destaque_ofensivo") @default(value: false)
+  destaqueDefensivo: Boolean! @col(name: "destaque_defensivo") @default(value: false)
+  observacao: String
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}
+
+type EstatisticaGoleiroPartida @table(name: "estatisticas_goleiro_partida", singular: "estatisticaGoleiroPartida", plural: "estatisticasGoleiroPartida", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  partida: Partida! @ref(fields: "partidaId")
+  partidaId: String! @col(name: "partida_id", dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)")
+  timePartida: TimePartida @ref(fields: "timePartidaId")
+  timePartidaId: String @col(name: "time_partida_id", dataType: "varchar(64)")
+  golsSofridos: Int! @col(name: "gols_sofridos") @default(value: 0)
+  defesasImportantes: Int! @col(name: "defesas_importantes") @default(value: 0)
+  semSofrerGol: Boolean! @col(name: "sem_sofrer_gol") @default(value: false)
+  assistencias: Int! @default(value: 0)
+  nota: Float!
+  cartaoAmarelo: Boolean! @col(name: "cartao_amarelo") @default(value: false)
+  cartaoVermelho: Boolean! @col(name: "cartao_vermelho") @default(value: false)
+  melhorDaPartida: Boolean! @col(name: "melhor_da_partida") @default(value: false)
+  observacao: String
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}
+
+type HistoricoOverall @table(name: "historico_overall", singular: "historicoOverall", plural: "historicosOverall", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)")
+  partida: Partida @ref(fields: "partidaId")
+  partidaId: String @col(name: "partida_id", dataType: "varchar(64)")
+  overallAnterior: Int! @col(name: "overall_anterior")
+  overallNovo: Int! @col(name: "overall_novo")
+  skillAlterada: String! @col(name: "skill_alterada", dataType: "varchar(40)")
+  valorAnterior: Int! @col(name: "valor_anterior")
+  valorNovo: Int! @col(name: "valor_novo")
+  motivo: String!
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}
+
+type Notificacao @table(name: "notificacoes", singular: "notificacao", plural: "notificacoes", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  usuario: Usuario! @ref(fields: "usuarioId")
+  usuarioId: String! @col(name: "usuario_id", dataType: "varchar(64)")
+  titulo: String!
+  mensagem: String!
+  tipo: String! @col(dataType: "varchar(40)")
+  lida: Boolean! @default(value: false)
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}

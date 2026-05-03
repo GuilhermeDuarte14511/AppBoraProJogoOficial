@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gerenciar Administradores</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#060e20",
+                      "on-tertiary-container": "#7a6200",
+                      "on-secondary-fixed-variant": "#5516be",
+                      "secondary-container": "#571bc1",
+                      "primary-fixed": "#c3f400",
+                      "background": "#0b1326",
+                      "surface-dim": "#0b1326",
+                      "surface-tint": "#abd600",
+                      "secondary-fixed-dim": "#d0bcff",
+                      "inverse-on-surface": "#283044",
+                      "tertiary": "#ffffff",
+                      "on-primary-fixed": "#161e00",
+                      "inverse-surface": "#dae2fd",
+                      "on-primary-container": "#556d00",
+                      "tertiary-container": "#ffe083",
+                      "surface-container-highest": "#2d3449",
+                      "on-tertiary-fixed": "#231b00",
+                      "primary": "#ffffff",
+                      "surface-container-high": "#222a3d",
+                      "error-container": "#93000a",
+                      "surface-container-low": "#131b2e",
+                      "on-secondary-fixed": "#23005c",
+                      "inverse-primary": "#506600",
+                      "on-secondary-container": "#c4abff",
+                      "error": "#ffb4ab",
+                      "on-secondary": "#3c0091",
+                      "surface": "#0b1326",
+                      "outline-variant": "#444933",
+                      "on-tertiary": "#3c2f00",
+                      "on-primary-fixed-variant": "#3c4d00",
+                      "secondary": "#d0bcff",
+                      "on-error": "#690005",
+                      "tertiary-fixed": "#ffe083",
+                      "on-surface": "#dae2fd",
+                      "surface-variant": "#2d3449",
+                      "primary-fixed-dim": "#abd600",
+                      "primary-container": "#c3f400",
+                      "on-tertiary-fixed-variant": "#574500",
+                      "on-primary": "#283500",
+                      "tertiary-fixed-dim": "#eec200",
+                      "surface-container": "#171f33",
+                      "on-error-container": "#ffdad6",
+                      "surface-bright": "#31394d",
+                      "secondary-fixed": "#e9ddff",
+                      "on-background": "#dae2fd",
+                      "outline": "#8e9379",
+                      "on-surface-variant": "#c4c9ac"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "sm": "8px",
+                      "lg": "24px",
+                      "xl": "32px",
+                      "base": "4px",
+                      "margin-mobile": "16px",
+                      "md": "16px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "label-bold": [
+                              "Lexend"
+                      ],
+                      "headline-md": [
+                              "Lexend"
+                      ],
+                      "body-large": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Lexend"
+                      ],
+                      "title-lg": [
+                              "Lexend"
+                      ],
+                      "body-medium": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "label-bold": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-large": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "title-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-medium": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-[#0F172A] dark:bg-[#0F172A] sticky top-0 z-40 border-b border-[#334155] shadow-none flex justify-between items-center w-full px-4 h-16">
+<div class="flex items-center gap-3">
+<button class="text-[#CCFF00] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-['Lexend'] font-bold text-lg tracking-tight text-[#CCFF00]">Administradores do Grupo</h1>
+</div>
+<div class="flex items-center gap-3">
+<button class="text-[#CCFF00] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+</button>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-margin-mobile md:px-lg py-lg space-y-lg">
+<!-- Info Card: Poderes de Admin -->
+<section class="bg-surface-container-high rounded-xl p-md border border-outline-variant shadow-lg relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/5 to-transparent opacity-50"></div>
+<div class="relative z-10 flex gap-4">
+<div class="flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-primary-container text-3xl" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+</div>
+<div>
+<h2 class="font-title-lg text-title-lg text-primary-container mb-2">Poderes de Administrador</h2>
+<p class="font-body-medium text-body-medium text-on-surface-variant">
+                        Administradores têm acesso total para gerenciar o grupo. Eles podem editar informações do grupo, lançar notas (ratings) após as partidas, aprovar ou remover membros, e agendar novos eventos. Conceda este acesso apenas a membros de confiança.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Administradores Atuais -->
+<section class="space-y-4">
+<h2 class="font-headline-md text-headline-md text-on-background flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed-dim" style="font-variation-settings: 'FILL' 1;">admin_panel_settings</span>
+                Administradores Atuais
+            </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Admin Card 1 -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-4 flex items-center justify-between shadow-sm relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary-container"></div>
+<div class="flex items-center gap-4 z-10">
+<img alt="Avatar do usuário admin principal" class="w-12 h-12 rounded-full object-cover border-2 border-primary-container" data-alt="A close up portrait photo of a man in a sporty athletic setting, dramatic lighting, high contrast cinematic style, dark background with subtle neon rim light, highly detailed face." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvEBwL06px0uqFzX1NIZ1Hr6qbLUL1aguM-XQ0T6_t_jIaW_hYdwrU1_RWmMddVeqfShy0W4Vv-0t2zmj9mWHOX4dEXEkbu1D_hObAS68V2Pfi9u-mUfQuKk5Y86IoC3_wcQUFJohFFYIHA-vNCMPnj5Tt0gfhkf53CVqn7wmcYtrOKGi32Welo4tIDvLjxRA8AspYjFkJb0nuf7W-C7C6RBZaW8N6YgT4OBdwzHPW7tzftiXilrWLPBNetnJqSyQAEo0-CvUjS7IH"/>
+<div>
+<p class="font-title-lg text-[16px] leading-[24px] text-on-surface">Carlos Silva (Você)</p>
+<span class="inline-flex items-center gap-1 bg-primary-container/20 text-primary-fixed px-2 py-0.5 rounded text-[10px] font-label-bold uppercase mt-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                Proprietário
+                            </span>
+</div>
+</div>
+</div>
+<!-- Admin Card 2 -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-4 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-4">
+<img alt="Avatar do usuário admin secundário" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-alt="A portrait of a male soccer player looking confident, slightly sweaty after a match, cinematic dark sports theme lighting, moody background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiKkWOTl_m_ClmrKA0uzz5tYcb1sP_68n65mBDJU1QQoS3TSrv0P7JkFSe7DGLYkCdW0HmRYh-KTkmAfCEuD69EPDzamVjmITaXfc99puSQFntbjAoo8mTrb9o7-E9LkhijQp6JqBP7PBApbfTbUUoKuClGHYULdQf4vhup_kVDY4RB-SptfDPx_rPBPCpaTVSmrT614qFaOFq_Lz1iq_SKLamx840s6HfaBFRG3ED7PYaU1GYx2Pg4ey6Rzp_VsoH_LAwO3RsBQbU"/>
+<div>
+<p class="font-title-lg text-[16px] leading-[24px] text-on-surface">Marcos Paulo</p>
+<span class="inline-flex items-center gap-1 bg-secondary-container/30 text-secondary-fixed-dim px-2 py-0.5 rounded text-[10px] font-label-bold uppercase mt-1">
+                                Admin
+                            </span>
+</div>
+</div>
+<button aria-label="Remover Admin" class="text-error hover:bg-error-container/20 p-2 rounded-full transition-colors active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person_remove</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Separator -->
+<hr class="border-outline-variant opacity-50 my-6"/>
+<!-- Membros do Grupo -->
+<section class="space-y-4">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<h2 class="font-headline-md text-headline-md text-on-background flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant" style="font-variation-settings: 'FILL' 0;">groups</span>
+                    Membros do Grupo
+                </h2>
+<!-- Search Bar -->
+<div class="relative w-full md:w-72">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-low border-b-2 border-transparent focus:border-primary-container text-on-surface placeholder-on-surface-variant pl-10 pr-4 py-3 rounded-t-lg transition-colors focus:outline-none font-body-medium" placeholder="Buscar membro..." type="text"/>
+</div>
+</div>
+<!-- Members List -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+<!-- Member 1 -->
+<div class="bg-surface-container-low border border-surface-container-highest rounded-lg p-3 flex items-center justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-3">
+<img alt="Avatar membro" class="w-10 h-10 rounded-full object-cover" data-alt="A profile picture of an amateur athlete, dramatic lighting, dark background, intense look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv74DAOPlT8BZpR-S98W1uNBsG-L7nNn7lcp4gYd-um5UFC-mbx9dN3NE6P4wikcCRmfsS-F2J86OQTpo4SFtJMUmjY5MGPc6M7gB9vG0f0sdu5YkQR1QgVqjIrLEyRS_XAEa_U0bVcJYO6D83RGvJGV-59mpurs78MwKWB9pGeqO6ogcygZIRvIdnBcWbULvG4A_w9KAmxHwKUgq3MBGLxwA3pFPXl0LI3KCJ6ycGlp2sYthvnPbSNbfR50ozEIWk3qhbkqK6DFOB"/>
+<div>
+<p class="font-body-large text-body-large text-on-surface font-semibold">Lucas Fernandes</p>
+<p class="font-body-medium text-[12px] text-on-surface-variant">Atacante • OVR 82</p>
+</div>
+</div>
+<button class="flex items-center justify-center bg-transparent border border-outline-variant text-on-surface-variant hover:text-primary-container hover:border-primary-container px-3 py-1.5 rounded-lg transition-colors active:scale-95 gap-1 text-[12px] font-label-bold uppercase">
+<span class="material-symbols-outlined text-[16px]">person_add</span>
+                        Tornar Admin
+                    </button>
+</div>
+<!-- Member 2 -->
+<div class="bg-surface-container-low border border-surface-container-highest rounded-lg p-3 flex items-center justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-3">
+<img alt="Avatar membro" class="w-10 h-10 rounded-full object-cover" data-alt="A portrait of a female soccer player, looking determined, sweat on brow, cinematic dark lighting with green neon rim light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhtm8vAf4q_4Bn6I8cp6EpmQIF4xlOsPv4zH4jgW8socW2GQ452AVDOvkh1atKhKhwv9gUdOmb6Vc-Tev3yEpz09xUsLTV9kk4dDR6B37T3FU0X_t1U60zkFmKDxmpCd7BlhNY-EFEwr6AO7u_1Jyhk_-l8excLtszq2Ybj916Dt5SWmNNBmfsmGqzhw_jBQn3j2OPE_q5tbD77iv9pUZqjxJsexYZoFccFp3nYbFAknC9kdSP-Vd2RT0cGH5iBOee96aEg2RCbc9G"/>
+<div>
+<p class="font-body-large text-body-large text-on-surface font-semibold">Ana Paula</p>
+<p class="font-body-medium text-[12px] text-on-surface-variant">Meio-Campo • OVR 79</p>
+</div>
+</div>
+<button class="flex items-center justify-center bg-transparent border border-outline-variant text-on-surface-variant hover:text-primary-container hover:border-primary-container px-3 py-1.5 rounded-lg transition-colors active:scale-95 gap-1 text-[12px] font-label-bold uppercase">
+<span class="material-symbols-outlined text-[16px]">person_add</span>
+                        Tornar Admin
+                    </button>
+</div>
+<!-- Member 3 -->
+<div class="bg-surface-container-low border border-surface-container-highest rounded-lg p-3 flex items-center justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant font-label-bold">
+                            RF
+                        </div>
+<div>
+<p class="font-body-large text-body-large text-on-surface font-semibold">Rafael Costa</p>
+<p class="font-body-medium text-[12px] text-on-surface-variant">Goleiro • OVR 85</p>
+</div>
+</div>
+<button class="flex items-center justify-center bg-transparent border border-outline-variant text-on-surface-variant hover:text-primary-container hover:border-primary-container px-3 py-1.5 rounded-lg transition-colors active:scale-95 gap-1 text-[12px] font-label-bold uppercase">
+<span class="material-symbols-outlined text-[16px]">person_add</span>
+                        Tornar Admin
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden bg-[#1E293B] dark:bg-[#1E293B] border-t border-[#334155] shadow-[0_-4px_16px_rgba(0,0,0,0.4)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-2 pb-safe rounded-t-lg">
+<button class="flex flex-col items-center justify-center text-slate-400 opacity-60 hover:text-[#CCFF00] transition-colors active:scale-90 duration-150 w-full h-full">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider">Início</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 opacity-60 hover:text-[#CCFF00] transition-colors active:scale-90 duration-150 w-full h-full">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">sports_soccer</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider">Partidas</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#CCFF00] bg-[#CCFF00]/10 rounded-xl px-3 py-1 hover:text-[#CCFF00] transition-colors active:scale-90 duration-150 w-full h-full">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">groups</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider">Grupos</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 opacity-60 hover:text-[#CCFF00] transition-colors active:scale-90 duration-150 w-full h-full">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">leaderboard</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider">Ranking</span>
+</button>
+</nav>
+</body></html>

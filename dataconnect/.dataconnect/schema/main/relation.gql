@@ -1,0 +1,5284 @@
+extend type CaixaMovimentacao {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "CaixaMovimentacao", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `CaixaMovimentacao` table.
+  """
+  _count: Int! @fdc_generated(from: "CaixaMovimentacao.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CaixaMovimentacao` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CaixaMovimentacao.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CaixaMovimentacao` table where the `criadoPorId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  criadoPorId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CaixaMovimentacao.criadoPorId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CaixaMovimentacao` table where the `dataMovimento` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  dataMovimento_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CaixaMovimentacao.dataMovimento", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CaixaMovimentacao` table where the `descricao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  descricao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CaixaMovimentacao.descricao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CaixaMovimentacao` table where the `grupoId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  grupoId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CaixaMovimentacao.grupoId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CaixaMovimentacao` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CaixaMovimentacao.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CaixaMovimentacao` table where the `pagamentoId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  pagamentoId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CaixaMovimentacao.pagamentoId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CaixaMovimentacao` table where the `tipo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  tipo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CaixaMovimentacao.tipo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CaixaMovimentacao` table where the `valorCentavos` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  valorCentavos_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CaixaMovimentacao.valorCentavos", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `valorCentavos` field in the `CaixaMovimentacao` table.
+  """
+  valorCentavos_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CaixaMovimentacao.valorCentavos", purpose: QUERY_SUM)
+  """
+  ✨ Average the `valorCentavos` field in the `CaixaMovimentacao` table.
+  """
+  valorCentavos_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CaixaMovimentacao.valorCentavos", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `CaixaMovimentacao` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "CaixaMovimentacao.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `dataMovimento` field in the `CaixaMovimentacao` table.
+  """
+  dataMovimento_min: Timestamp @fdc_generated(from: "CaixaMovimentacao.dataMovimento", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `valorCentavos` field in the `CaixaMovimentacao` table.
+  """
+  valorCentavos_min: Int @fdc_generated(from: "CaixaMovimentacao.valorCentavos", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `CaixaMovimentacao` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "CaixaMovimentacao.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `dataMovimento` field in the `CaixaMovimentacao` table.
+  """
+  dataMovimento_max: Timestamp @fdc_generated(from: "CaixaMovimentacao.dataMovimento", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `valorCentavos` field in the `CaixaMovimentacao` table.
+  """
+  valorCentavos_max: Int @fdc_generated(from: "CaixaMovimentacao.valorCentavos", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "CaixaMovimentacao.id", purpose: ENTITY_ID)
+}
+extend type CartinhaJogador {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "CartinhaJogador", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table.
+  """
+  _count: Int! @fdc_generated(from: "CartinhaJogador.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `agilidade` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  agilidade_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.agilidade", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `apelido` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  apelido_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.apelido", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `assistencias` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  assistencias_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.assistencias", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `defesa` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  defesa_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.defesa", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `drible` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  drible_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.drible", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `finalizacao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  finalizacao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.finalizacao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `fisico` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  fisico_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.fisico", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `fotoUrl` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  fotoUrl_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.fotoUrl", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `gols` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  gols_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.gols", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `jogos` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  jogos_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.jogos", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `nivelCarta` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nivelCarta_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.nivelCarta", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `nome` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nome_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.nome", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `notaMedia` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  notaMedia_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.notaMedia", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `numeroCamisa` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  numeroCamisa_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.numeroCamisa", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `overall` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  overall_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.overall", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `passe` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  passe_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.passe", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `peDominante` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  peDominante_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.peDominante", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `posicao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  posicao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.posicao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `posicionamento` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  posicionamento_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.posicionamento", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `reflexo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  reflexo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.reflexo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `ritmo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  ritmo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.ritmo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `saidaBola` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  saidaBola_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.saidaBola", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `CartinhaJogador` table where the `vitorias` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  vitorias_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "CartinhaJogador.vitorias", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `agilidade` field in the `CartinhaJogador` table.
+  """
+  agilidade_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.agilidade", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `assistencias` field in the `CartinhaJogador` table.
+  """
+  assistencias_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.assistencias", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `defesa` field in the `CartinhaJogador` table.
+  """
+  defesa_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.defesa", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `drible` field in the `CartinhaJogador` table.
+  """
+  drible_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.drible", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `finalizacao` field in the `CartinhaJogador` table.
+  """
+  finalizacao_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.finalizacao", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `fisico` field in the `CartinhaJogador` table.
+  """
+  fisico_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.fisico", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `gols` field in the `CartinhaJogador` table.
+  """
+  gols_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.gols", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `jogos` field in the `CartinhaJogador` table.
+  """
+  jogos_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.jogos", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `notaMedia` field in the `CartinhaJogador` table.
+  """
+  notaMedia_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.notaMedia", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `numeroCamisa` field in the `CartinhaJogador` table.
+  """
+  numeroCamisa_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.numeroCamisa", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `overall` field in the `CartinhaJogador` table.
+  """
+  overall_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.overall", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `passe` field in the `CartinhaJogador` table.
+  """
+  passe_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.passe", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `posicionamento` field in the `CartinhaJogador` table.
+  """
+  posicionamento_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.posicionamento", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `reflexo` field in the `CartinhaJogador` table.
+  """
+  reflexo_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.reflexo", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `ritmo` field in the `CartinhaJogador` table.
+  """
+  ritmo_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.ritmo", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `saidaBola` field in the `CartinhaJogador` table.
+  """
+  saidaBola_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.saidaBola", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `vitorias` field in the `CartinhaJogador` table.
+  """
+  vitorias_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "CartinhaJogador.vitorias", purpose: QUERY_SUM)
+  """
+  ✨ Average the `agilidade` field in the `CartinhaJogador` table.
+  """
+  agilidade_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.agilidade", purpose: QUERY_AVG)
+  """
+  ✨ Average the `assistencias` field in the `CartinhaJogador` table.
+  """
+  assistencias_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.assistencias", purpose: QUERY_AVG)
+  """
+  ✨ Average the `defesa` field in the `CartinhaJogador` table.
+  """
+  defesa_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.defesa", purpose: QUERY_AVG)
+  """
+  ✨ Average the `drible` field in the `CartinhaJogador` table.
+  """
+  drible_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.drible", purpose: QUERY_AVG)
+  """
+  ✨ Average the `finalizacao` field in the `CartinhaJogador` table.
+  """
+  finalizacao_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.finalizacao", purpose: QUERY_AVG)
+  """
+  ✨ Average the `fisico` field in the `CartinhaJogador` table.
+  """
+  fisico_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.fisico", purpose: QUERY_AVG)
+  """
+  ✨ Average the `gols` field in the `CartinhaJogador` table.
+  """
+  gols_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.gols", purpose: QUERY_AVG)
+  """
+  ✨ Average the `jogos` field in the `CartinhaJogador` table.
+  """
+  jogos_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.jogos", purpose: QUERY_AVG)
+  """
+  ✨ Average the `notaMedia` field in the `CartinhaJogador` table.
+  """
+  notaMedia_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.notaMedia", purpose: QUERY_AVG)
+  """
+  ✨ Average the `numeroCamisa` field in the `CartinhaJogador` table.
+  """
+  numeroCamisa_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.numeroCamisa", purpose: QUERY_AVG)
+  """
+  ✨ Average the `overall` field in the `CartinhaJogador` table.
+  """
+  overall_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.overall", purpose: QUERY_AVG)
+  """
+  ✨ Average the `passe` field in the `CartinhaJogador` table.
+  """
+  passe_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.passe", purpose: QUERY_AVG)
+  """
+  ✨ Average the `posicionamento` field in the `CartinhaJogador` table.
+  """
+  posicionamento_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.posicionamento", purpose: QUERY_AVG)
+  """
+  ✨ Average the `reflexo` field in the `CartinhaJogador` table.
+  """
+  reflexo_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.reflexo", purpose: QUERY_AVG)
+  """
+  ✨ Average the `ritmo` field in the `CartinhaJogador` table.
+  """
+  ritmo_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.ritmo", purpose: QUERY_AVG)
+  """
+  ✨ Average the `saidaBola` field in the `CartinhaJogador` table.
+  """
+  saidaBola_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.saidaBola", purpose: QUERY_AVG)
+  """
+  ✨ Average the `vitorias` field in the `CartinhaJogador` table.
+  """
+  vitorias_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "CartinhaJogador.vitorias", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `agilidade` field in the `CartinhaJogador` table.
+  """
+  agilidade_min: Int @fdc_generated(from: "CartinhaJogador.agilidade", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `assistencias` field in the `CartinhaJogador` table.
+  """
+  assistencias_min: Int @fdc_generated(from: "CartinhaJogador.assistencias", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `createdAt` field in the `CartinhaJogador` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "CartinhaJogador.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `defesa` field in the `CartinhaJogador` table.
+  """
+  defesa_min: Int @fdc_generated(from: "CartinhaJogador.defesa", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `drible` field in the `CartinhaJogador` table.
+  """
+  drible_min: Int @fdc_generated(from: "CartinhaJogador.drible", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `finalizacao` field in the `CartinhaJogador` table.
+  """
+  finalizacao_min: Int @fdc_generated(from: "CartinhaJogador.finalizacao", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `fisico` field in the `CartinhaJogador` table.
+  """
+  fisico_min: Int @fdc_generated(from: "CartinhaJogador.fisico", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `gols` field in the `CartinhaJogador` table.
+  """
+  gols_min: Int @fdc_generated(from: "CartinhaJogador.gols", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `jogos` field in the `CartinhaJogador` table.
+  """
+  jogos_min: Int @fdc_generated(from: "CartinhaJogador.jogos", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `notaMedia` field in the `CartinhaJogador` table.
+  """
+  notaMedia_min: Float @fdc_generated(from: "CartinhaJogador.notaMedia", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `numeroCamisa` field in the `CartinhaJogador` table.
+  """
+  numeroCamisa_min: Int @fdc_generated(from: "CartinhaJogador.numeroCamisa", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `overall` field in the `CartinhaJogador` table.
+  """
+  overall_min: Int @fdc_generated(from: "CartinhaJogador.overall", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `passe` field in the `CartinhaJogador` table.
+  """
+  passe_min: Int @fdc_generated(from: "CartinhaJogador.passe", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `posicionamento` field in the `CartinhaJogador` table.
+  """
+  posicionamento_min: Int @fdc_generated(from: "CartinhaJogador.posicionamento", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `reflexo` field in the `CartinhaJogador` table.
+  """
+  reflexo_min: Int @fdc_generated(from: "CartinhaJogador.reflexo", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `ritmo` field in the `CartinhaJogador` table.
+  """
+  ritmo_min: Int @fdc_generated(from: "CartinhaJogador.ritmo", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `saidaBola` field in the `CartinhaJogador` table.
+  """
+  saidaBola_min: Int @fdc_generated(from: "CartinhaJogador.saidaBola", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `CartinhaJogador` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "CartinhaJogador.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `vitorias` field in the `CartinhaJogador` table.
+  """
+  vitorias_min: Int @fdc_generated(from: "CartinhaJogador.vitorias", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `agilidade` field in the `CartinhaJogador` table.
+  """
+  agilidade_max: Int @fdc_generated(from: "CartinhaJogador.agilidade", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `assistencias` field in the `CartinhaJogador` table.
+  """
+  assistencias_max: Int @fdc_generated(from: "CartinhaJogador.assistencias", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `createdAt` field in the `CartinhaJogador` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "CartinhaJogador.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `defesa` field in the `CartinhaJogador` table.
+  """
+  defesa_max: Int @fdc_generated(from: "CartinhaJogador.defesa", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `drible` field in the `CartinhaJogador` table.
+  """
+  drible_max: Int @fdc_generated(from: "CartinhaJogador.drible", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `finalizacao` field in the `CartinhaJogador` table.
+  """
+  finalizacao_max: Int @fdc_generated(from: "CartinhaJogador.finalizacao", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `fisico` field in the `CartinhaJogador` table.
+  """
+  fisico_max: Int @fdc_generated(from: "CartinhaJogador.fisico", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `gols` field in the `CartinhaJogador` table.
+  """
+  gols_max: Int @fdc_generated(from: "CartinhaJogador.gols", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `jogos` field in the `CartinhaJogador` table.
+  """
+  jogos_max: Int @fdc_generated(from: "CartinhaJogador.jogos", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `notaMedia` field in the `CartinhaJogador` table.
+  """
+  notaMedia_max: Float @fdc_generated(from: "CartinhaJogador.notaMedia", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `numeroCamisa` field in the `CartinhaJogador` table.
+  """
+  numeroCamisa_max: Int @fdc_generated(from: "CartinhaJogador.numeroCamisa", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `overall` field in the `CartinhaJogador` table.
+  """
+  overall_max: Int @fdc_generated(from: "CartinhaJogador.overall", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `passe` field in the `CartinhaJogador` table.
+  """
+  passe_max: Int @fdc_generated(from: "CartinhaJogador.passe", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `posicionamento` field in the `CartinhaJogador` table.
+  """
+  posicionamento_max: Int @fdc_generated(from: "CartinhaJogador.posicionamento", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `reflexo` field in the `CartinhaJogador` table.
+  """
+  reflexo_max: Int @fdc_generated(from: "CartinhaJogador.reflexo", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `ritmo` field in the `CartinhaJogador` table.
+  """
+  ritmo_max: Int @fdc_generated(from: "CartinhaJogador.ritmo", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `saidaBola` field in the `CartinhaJogador` table.
+  """
+  saidaBola_max: Int @fdc_generated(from: "CartinhaJogador.saidaBola", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `CartinhaJogador` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "CartinhaJogador.updatedAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `vitorias` field in the `CartinhaJogador` table.
+  """
+  vitorias_max: Int @fdc_generated(from: "CartinhaJogador.vitorias", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "CartinhaJogador.id", purpose: ENTITY_ID)
+}
+extend type Convite {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Convite", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Convite` table.
+  """
+  _count: Int! @fdc_generated(from: "Convite.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `convidadoId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  convidadoId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.convidadoId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `emailConvidado` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  emailConvidado_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.emailConvidado", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `enviadoPorId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  enviadoPorId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.enviadoPorId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `expiraEm` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  expiraEm_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.expiraEm", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `grupoId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  grupoId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.grupoId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `partidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  partidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.partidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `respondidoEm` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  respondidoEm_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.respondidoEm", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `status` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  status_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.status", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `telefoneConvidado` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  telefoneConvidado_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.telefoneConvidado", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Convite` table where the `token` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  token_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Convite.token", purpose: QUERY_COUNT)
+  """
+  ✨ Minimum of the `createdAt` field in the `Convite` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "Convite.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `expiraEm` field in the `Convite` table.
+  """
+  expiraEm_min: Timestamp @fdc_generated(from: "Convite.expiraEm", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `respondidoEm` field in the `Convite` table.
+  """
+  respondidoEm_min: Timestamp @fdc_generated(from: "Convite.respondidoEm", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `Convite` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "Convite.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `expiraEm` field in the `Convite` table.
+  """
+  expiraEm_max: Timestamp @fdc_generated(from: "Convite.expiraEm", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `respondidoEm` field in the `Convite` table.
+  """
+  respondidoEm_max: Timestamp @fdc_generated(from: "Convite.respondidoEm", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Convite.id", purpose: ENTITY_ID)
+}
+extend type EstatisticaGoleiroPartida {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "EstatisticaGoleiroPartida", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table.
+  """
+  _count: Int! @fdc_generated(from: "EstatisticaGoleiroPartida.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `assistencias` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  assistencias_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.assistencias", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `cartaoAmarelo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  cartaoAmarelo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.cartaoAmarelo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `cartaoVermelho` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  cartaoVermelho_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.cartaoVermelho", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `defesasImportantes` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  defesasImportantes_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.defesasImportantes", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `golsSofridos` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  golsSofridos_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.golsSofridos", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `melhorDaPartida` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  melhorDaPartida_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.melhorDaPartida", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `nota` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nota_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.nota", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `observacao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  observacao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.observacao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `partidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  partidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.partidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `semSofrerGol` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  semSofrerGol_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.semSofrerGol", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `timePartidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  timePartidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.timePartidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaGoleiroPartida` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaGoleiroPartida.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `assistencias` field in the `EstatisticaGoleiroPartida` table.
+  """
+  assistencias_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "EstatisticaGoleiroPartida.assistencias", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `defesasImportantes` field in the `EstatisticaGoleiroPartida` table.
+  """
+  defesasImportantes_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "EstatisticaGoleiroPartida.defesasImportantes", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `golsSofridos` field in the `EstatisticaGoleiroPartida` table.
+  """
+  golsSofridos_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "EstatisticaGoleiroPartida.golsSofridos", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `nota` field in the `EstatisticaGoleiroPartida` table.
+  """
+  nota_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "EstatisticaGoleiroPartida.nota", purpose: QUERY_SUM)
+  """
+  ✨ Average the `assistencias` field in the `EstatisticaGoleiroPartida` table.
+  """
+  assistencias_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "EstatisticaGoleiroPartida.assistencias", purpose: QUERY_AVG)
+  """
+  ✨ Average the `defesasImportantes` field in the `EstatisticaGoleiroPartida` table.
+  """
+  defesasImportantes_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "EstatisticaGoleiroPartida.defesasImportantes", purpose: QUERY_AVG)
+  """
+  ✨ Average the `golsSofridos` field in the `EstatisticaGoleiroPartida` table.
+  """
+  golsSofridos_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "EstatisticaGoleiroPartida.golsSofridos", purpose: QUERY_AVG)
+  """
+  ✨ Average the `nota` field in the `EstatisticaGoleiroPartida` table.
+  """
+  nota_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "EstatisticaGoleiroPartida.nota", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `assistencias` field in the `EstatisticaGoleiroPartida` table.
+  """
+  assistencias_min: Int @fdc_generated(from: "EstatisticaGoleiroPartida.assistencias", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `createdAt` field in the `EstatisticaGoleiroPartida` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "EstatisticaGoleiroPartida.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `defesasImportantes` field in the `EstatisticaGoleiroPartida` table.
+  """
+  defesasImportantes_min: Int @fdc_generated(from: "EstatisticaGoleiroPartida.defesasImportantes", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `golsSofridos` field in the `EstatisticaGoleiroPartida` table.
+  """
+  golsSofridos_min: Int @fdc_generated(from: "EstatisticaGoleiroPartida.golsSofridos", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `nota` field in the `EstatisticaGoleiroPartida` table.
+  """
+  nota_min: Float @fdc_generated(from: "EstatisticaGoleiroPartida.nota", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `assistencias` field in the `EstatisticaGoleiroPartida` table.
+  """
+  assistencias_max: Int @fdc_generated(from: "EstatisticaGoleiroPartida.assistencias", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `createdAt` field in the `EstatisticaGoleiroPartida` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "EstatisticaGoleiroPartida.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `defesasImportantes` field in the `EstatisticaGoleiroPartida` table.
+  """
+  defesasImportantes_max: Int @fdc_generated(from: "EstatisticaGoleiroPartida.defesasImportantes", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `golsSofridos` field in the `EstatisticaGoleiroPartida` table.
+  """
+  golsSofridos_max: Int @fdc_generated(from: "EstatisticaGoleiroPartida.golsSofridos", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `nota` field in the `EstatisticaGoleiroPartida` table.
+  """
+  nota_max: Float @fdc_generated(from: "EstatisticaGoleiroPartida.nota", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "EstatisticaGoleiroPartida.id", purpose: ENTITY_ID)
+}
+extend type EstatisticaPartida {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "EstatisticaPartida", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table.
+  """
+  _count: Int! @fdc_generated(from: "EstatisticaPartida.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `assistencias` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  assistencias_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.assistencias", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `cartaoAmarelo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  cartaoAmarelo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.cartaoAmarelo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `cartaoVermelho` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  cartaoVermelho_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.cartaoVermelho", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `destaqueDefensivo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  destaqueDefensivo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.destaqueDefensivo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `destaqueOfensivo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  destaqueOfensivo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.destaqueOfensivo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `gols` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  gols_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.gols", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `melhorDaPartida` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  melhorDaPartida_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.melhorDaPartida", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `nota` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nota_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.nota", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `observacao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  observacao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.observacao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `partidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  partidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.partidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `timePartidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  timePartidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.timePartidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `EstatisticaPartida` table where the `vitorias` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  vitorias_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "EstatisticaPartida.vitorias", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `assistencias` field in the `EstatisticaPartida` table.
+  """
+  assistencias_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "EstatisticaPartida.assistencias", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `gols` field in the `EstatisticaPartida` table.
+  """
+  gols_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "EstatisticaPartida.gols", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `nota` field in the `EstatisticaPartida` table.
+  """
+  nota_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "EstatisticaPartida.nota", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `vitorias` field in the `EstatisticaPartida` table.
+  """
+  vitorias_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "EstatisticaPartida.vitorias", purpose: QUERY_SUM)
+  """
+  ✨ Average the `assistencias` field in the `EstatisticaPartida` table.
+  """
+  assistencias_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "EstatisticaPartida.assistencias", purpose: QUERY_AVG)
+  """
+  ✨ Average the `gols` field in the `EstatisticaPartida` table.
+  """
+  gols_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "EstatisticaPartida.gols", purpose: QUERY_AVG)
+  """
+  ✨ Average the `nota` field in the `EstatisticaPartida` table.
+  """
+  nota_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "EstatisticaPartida.nota", purpose: QUERY_AVG)
+  """
+  ✨ Average the `vitorias` field in the `EstatisticaPartida` table.
+  """
+  vitorias_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "EstatisticaPartida.vitorias", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `assistencias` field in the `EstatisticaPartida` table.
+  """
+  assistencias_min: Int @fdc_generated(from: "EstatisticaPartida.assistencias", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `createdAt` field in the `EstatisticaPartida` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "EstatisticaPartida.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `gols` field in the `EstatisticaPartida` table.
+  """
+  gols_min: Int @fdc_generated(from: "EstatisticaPartida.gols", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `nota` field in the `EstatisticaPartida` table.
+  """
+  nota_min: Float @fdc_generated(from: "EstatisticaPartida.nota", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `vitorias` field in the `EstatisticaPartida` table.
+  """
+  vitorias_min: Int @fdc_generated(from: "EstatisticaPartida.vitorias", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `assistencias` field in the `EstatisticaPartida` table.
+  """
+  assistencias_max: Int @fdc_generated(from: "EstatisticaPartida.assistencias", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `createdAt` field in the `EstatisticaPartida` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "EstatisticaPartida.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `gols` field in the `EstatisticaPartida` table.
+  """
+  gols_max: Int @fdc_generated(from: "EstatisticaPartida.gols", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `nota` field in the `EstatisticaPartida` table.
+  """
+  nota_max: Float @fdc_generated(from: "EstatisticaPartida.nota", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `vitorias` field in the `EstatisticaPartida` table.
+  """
+  vitorias_max: Int @fdc_generated(from: "EstatisticaPartida.vitorias", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "EstatisticaPartida.id", purpose: ENTITY_ID)
+}
+extend type FirstAccessProgress {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "FirstAccessProgress", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `FirstAccessProgress` table.
+  """
+  _count: Int! @fdc_generated(from: "FirstAccessProgress.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `FirstAccessProgress` table where the `completedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  completedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "FirstAccessProgress.completedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `FirstAccessProgress` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "FirstAccessProgress.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `FirstAccessProgress` table where the `onboardingVisto` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  onboardingVisto_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "FirstAccessProgress.onboardingVisto", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `FirstAccessProgress` table where the `startedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  startedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "FirstAccessProgress.startedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `FirstAccessProgress` table where the `status` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  status_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "FirstAccessProgress.status", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `FirstAccessProgress` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "FirstAccessProgress.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `FirstAccessProgress` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "FirstAccessProgress.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Minimum of the `completedAt` field in the `FirstAccessProgress` table.
+  """
+  completedAt_min: Timestamp @fdc_generated(from: "FirstAccessProgress.completedAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `startedAt` field in the `FirstAccessProgress` table.
+  """
+  startedAt_min: Timestamp @fdc_generated(from: "FirstAccessProgress.startedAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `FirstAccessProgress` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "FirstAccessProgress.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `completedAt` field in the `FirstAccessProgress` table.
+  """
+  completedAt_max: Timestamp @fdc_generated(from: "FirstAccessProgress.completedAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `startedAt` field in the `FirstAccessProgress` table.
+  """
+  startedAt_max: Timestamp @fdc_generated(from: "FirstAccessProgress.startedAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `FirstAccessProgress` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "FirstAccessProgress.updatedAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "FirstAccessProgress.id", purpose: ENTITY_ID)
+}
+extend type Grupo {
+  """
+  ✨ List `CaixaMovimentacao` objects in a one-to-many relationship (where `CaixaMovimentacao`.`grupo` is this object).
+  """
+  caixaMovimentacoes_on_grupo(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: CaixaMovimentacao_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [CaixaMovimentacao_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: CaixaMovimentacao_Having
+  ): [CaixaMovimentacao!]! @fdc_generated(from: "CaixaMovimentacao.grupo", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Convite` objects in a one-to-many relationship (where `Convite`.`grupo` is this object).
+  """
+  convites_on_grupo(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Convite_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Convite_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Convite_Having
+  ): [Convite!]! @fdc_generated(from: "Convite.grupo", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `GrupoMembro` objects in a one-to-many relationship (where `GrupoMembro`.`grupo` is this object).
+  """
+  grupoMembros_on_grupo(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: GrupoMembro_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [GrupoMembro_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: GrupoMembro_Having
+  ): [GrupoMembro!]! @fdc_generated(from: "GrupoMembro.grupo", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Pagamento` objects in a one-to-many relationship (where `Pagamento`.`grupo` is this object).
+  """
+  pagamentos_on_grupo(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Pagamento_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Pagamento_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Pagamento_Having
+  ): [Pagamento!]! @fdc_generated(from: "Pagamento.grupo", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Partida` objects in a one-to-many relationship (where `Partida`.`grupo` is this object).
+  """
+  partidas_on_grupo(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Partida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Partida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Partida_Having
+  ): [Partida!]! @fdc_generated(from: "Partida.grupo", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `SolicitacaoEntrada` objects in a one-to-many relationship (where `SolicitacaoEntrada`.`grupo` is this object).
+  """
+  solicitacoesEntrada_on_grupo(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: SolicitacaoEntrada_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [SolicitacaoEntrada_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: SolicitacaoEntrada_Having
+  ): [SolicitacaoEntrada!]! @fdc_generated(from: "SolicitacaoEntrada.grupo", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Usuario` objects using `GrupoMembro` as the join table (a `GrupoMembro` object exists where its `grupo` is this and its `usuario` is that).
+  """
+  usuarios_via_GrupoMembro(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: GrupoMembro_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [GrupoMembro_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: GrupoMembro_Having
+  ): [Usuario!]! @fdc_generated(from: "GrupoMembro", purpose: QUERY_MULTIPLE_MANY_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Grupo", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Grupo` table.
+  """
+  _count: Int! @fdc_generated(from: "Grupo.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `ativo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  ativo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.ativo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `cidade` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  cidade_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.cidade", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `criadoPorId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  criadoPorId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.criadoPorId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `descricao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  descricao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.descricao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `diaSemana` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  diaSemana_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.diaSemana", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `duracaoMinutos` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  duracaoMinutos_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.duracaoMinutos", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `exigeAprovacaoExternos` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  exigeAprovacaoExternos_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.exigeAprovacaoExternos", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `fotoUrl` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  fotoUrl_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.fotoUrl", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `horarioPadrao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  horarioPadrao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.horarioPadrao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `limiteJogadores` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  limiteJogadores_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.limiteJogadores", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `localPadrao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  localPadrao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.localPadrao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `nome` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nome_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.nome", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `permiteConvidados` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  permiteConvidados_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.permiteConvidados", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `permiteEvolucaoCartinha` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  permiteEvolucaoCartinha_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.permiteEvolucaoCartinha", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `permiteRanking` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  permiteRanking_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.permiteRanking", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `valorAvulsoCentavos` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  valorAvulsoCentavos_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.valorAvulsoCentavos", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Grupo` table where the `valorMensalCentavos` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  valorMensalCentavos_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Grupo.valorMensalCentavos", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `duracaoMinutos` field in the `Grupo` table.
+  """
+  duracaoMinutos_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Grupo.duracaoMinutos", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `limiteJogadores` field in the `Grupo` table.
+  """
+  limiteJogadores_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Grupo.limiteJogadores", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `valorAvulsoCentavos` field in the `Grupo` table.
+  """
+  valorAvulsoCentavos_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Grupo.valorAvulsoCentavos", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `valorMensalCentavos` field in the `Grupo` table.
+  """
+  valorMensalCentavos_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Grupo.valorMensalCentavos", purpose: QUERY_SUM)
+  """
+  ✨ Average the `duracaoMinutos` field in the `Grupo` table.
+  """
+  duracaoMinutos_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Grupo.duracaoMinutos", purpose: QUERY_AVG)
+  """
+  ✨ Average the `limiteJogadores` field in the `Grupo` table.
+  """
+  limiteJogadores_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Grupo.limiteJogadores", purpose: QUERY_AVG)
+  """
+  ✨ Average the `valorAvulsoCentavos` field in the `Grupo` table.
+  """
+  valorAvulsoCentavos_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Grupo.valorAvulsoCentavos", purpose: QUERY_AVG)
+  """
+  ✨ Average the `valorMensalCentavos` field in the `Grupo` table.
+  """
+  valorMensalCentavos_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Grupo.valorMensalCentavos", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `Grupo` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "Grupo.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `duracaoMinutos` field in the `Grupo` table.
+  """
+  duracaoMinutos_min: Int @fdc_generated(from: "Grupo.duracaoMinutos", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `limiteJogadores` field in the `Grupo` table.
+  """
+  limiteJogadores_min: Int @fdc_generated(from: "Grupo.limiteJogadores", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `Grupo` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "Grupo.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `valorAvulsoCentavos` field in the `Grupo` table.
+  """
+  valorAvulsoCentavos_min: Int @fdc_generated(from: "Grupo.valorAvulsoCentavos", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `valorMensalCentavos` field in the `Grupo` table.
+  """
+  valorMensalCentavos_min: Int @fdc_generated(from: "Grupo.valorMensalCentavos", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `Grupo` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "Grupo.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `duracaoMinutos` field in the `Grupo` table.
+  """
+  duracaoMinutos_max: Int @fdc_generated(from: "Grupo.duracaoMinutos", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `limiteJogadores` field in the `Grupo` table.
+  """
+  limiteJogadores_max: Int @fdc_generated(from: "Grupo.limiteJogadores", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `Grupo` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "Grupo.updatedAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `valorAvulsoCentavos` field in the `Grupo` table.
+  """
+  valorAvulsoCentavos_max: Int @fdc_generated(from: "Grupo.valorAvulsoCentavos", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `valorMensalCentavos` field in the `Grupo` table.
+  """
+  valorMensalCentavos_max: Int @fdc_generated(from: "Grupo.valorMensalCentavos", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Grupo.id", purpose: ENTITY_ID)
+}
+extend type GrupoMembro {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "GrupoMembro", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `GrupoMembro` table.
+  """
+  _count: Int! @fdc_generated(from: "GrupoMembro.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `GrupoMembro` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "GrupoMembro.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `GrupoMembro` table where the `dataEntrada` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  dataEntrada_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "GrupoMembro.dataEntrada", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `GrupoMembro` table where the `grupoId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  grupoId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "GrupoMembro.grupoId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `GrupoMembro` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "GrupoMembro.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `GrupoMembro` table where the `mensalista` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  mensalista_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "GrupoMembro.mensalista", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `GrupoMembro` table where the `papel` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  papel_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "GrupoMembro.papel", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `GrupoMembro` table where the `status` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  status_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "GrupoMembro.status", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `GrupoMembro` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "GrupoMembro.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `GrupoMembro` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "GrupoMembro.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Minimum of the `createdAt` field in the `GrupoMembro` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "GrupoMembro.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `dataEntrada` field in the `GrupoMembro` table.
+  """
+  dataEntrada_min: Date @fdc_generated(from: "GrupoMembro.dataEntrada", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `GrupoMembro` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "GrupoMembro.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `GrupoMembro` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "GrupoMembro.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `dataEntrada` field in the `GrupoMembro` table.
+  """
+  dataEntrada_max: Date @fdc_generated(from: "GrupoMembro.dataEntrada", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `GrupoMembro` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "GrupoMembro.updatedAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "GrupoMembro.grupoId,usuarioId", purpose: ENTITY_ID)
+}
+extend type HistoricoOverall {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "HistoricoOverall", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table.
+  """
+  _count: Int! @fdc_generated(from: "HistoricoOverall.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table where the `motivo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  motivo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall.motivo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table where the `overallAnterior` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  overallAnterior_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall.overallAnterior", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table where the `overallNovo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  overallNovo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall.overallNovo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table where the `partidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  partidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall.partidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table where the `skillAlterada` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  skillAlterada_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall.skillAlterada", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table where the `valorAnterior` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  valorAnterior_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall.valorAnterior", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `HistoricoOverall` table where the `valorNovo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  valorNovo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "HistoricoOverall.valorNovo", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `overallAnterior` field in the `HistoricoOverall` table.
+  """
+  overallAnterior_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "HistoricoOverall.overallAnterior", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `overallNovo` field in the `HistoricoOverall` table.
+  """
+  overallNovo_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "HistoricoOverall.overallNovo", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `valorAnterior` field in the `HistoricoOverall` table.
+  """
+  valorAnterior_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "HistoricoOverall.valorAnterior", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `valorNovo` field in the `HistoricoOverall` table.
+  """
+  valorNovo_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "HistoricoOverall.valorNovo", purpose: QUERY_SUM)
+  """
+  ✨ Average the `overallAnterior` field in the `HistoricoOverall` table.
+  """
+  overallAnterior_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "HistoricoOverall.overallAnterior", purpose: QUERY_AVG)
+  """
+  ✨ Average the `overallNovo` field in the `HistoricoOverall` table.
+  """
+  overallNovo_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "HistoricoOverall.overallNovo", purpose: QUERY_AVG)
+  """
+  ✨ Average the `valorAnterior` field in the `HistoricoOverall` table.
+  """
+  valorAnterior_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "HistoricoOverall.valorAnterior", purpose: QUERY_AVG)
+  """
+  ✨ Average the `valorNovo` field in the `HistoricoOverall` table.
+  """
+  valorNovo_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "HistoricoOverall.valorNovo", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `HistoricoOverall` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "HistoricoOverall.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `overallAnterior` field in the `HistoricoOverall` table.
+  """
+  overallAnterior_min: Int @fdc_generated(from: "HistoricoOverall.overallAnterior", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `overallNovo` field in the `HistoricoOverall` table.
+  """
+  overallNovo_min: Int @fdc_generated(from: "HistoricoOverall.overallNovo", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `valorAnterior` field in the `HistoricoOverall` table.
+  """
+  valorAnterior_min: Int @fdc_generated(from: "HistoricoOverall.valorAnterior", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `valorNovo` field in the `HistoricoOverall` table.
+  """
+  valorNovo_min: Int @fdc_generated(from: "HistoricoOverall.valorNovo", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `HistoricoOverall` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "HistoricoOverall.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `overallAnterior` field in the `HistoricoOverall` table.
+  """
+  overallAnterior_max: Int @fdc_generated(from: "HistoricoOverall.overallAnterior", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `overallNovo` field in the `HistoricoOverall` table.
+  """
+  overallNovo_max: Int @fdc_generated(from: "HistoricoOverall.overallNovo", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `valorAnterior` field in the `HistoricoOverall` table.
+  """
+  valorAnterior_max: Int @fdc_generated(from: "HistoricoOverall.valorAnterior", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `valorNovo` field in the `HistoricoOverall` table.
+  """
+  valorNovo_max: Int @fdc_generated(from: "HistoricoOverall.valorNovo", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "HistoricoOverall.id", purpose: ENTITY_ID)
+}
+extend type JogadorSkills {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "JogadorSkills", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table.
+  """
+  _count: Int! @fdc_generated(from: "JogadorSkills.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `agilidade` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  agilidade_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.agilidade", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `defesa` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  defesa_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.defesa", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `drible` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  drible_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.drible", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `finalizacao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  finalizacao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.finalizacao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `fisico` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  fisico_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.fisico", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `nivelCarta` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nivelCarta_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.nivelCarta", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `overall` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  overall_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.overall", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `passe` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  passe_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.passe", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `posicionamento` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  posicionamento_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.posicionamento", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `reflexo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  reflexo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.reflexo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `ritmo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  ritmo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.ritmo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `saidaBola` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  saidaBola_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.saidaBola", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `JogadorSkills` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "JogadorSkills.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `agilidade` field in the `JogadorSkills` table.
+  """
+  agilidade_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.agilidade", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `defesa` field in the `JogadorSkills` table.
+  """
+  defesa_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.defesa", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `drible` field in the `JogadorSkills` table.
+  """
+  drible_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.drible", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `finalizacao` field in the `JogadorSkills` table.
+  """
+  finalizacao_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.finalizacao", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `fisico` field in the `JogadorSkills` table.
+  """
+  fisico_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.fisico", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `overall` field in the `JogadorSkills` table.
+  """
+  overall_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.overall", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `passe` field in the `JogadorSkills` table.
+  """
+  passe_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.passe", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `posicionamento` field in the `JogadorSkills` table.
+  """
+  posicionamento_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.posicionamento", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `reflexo` field in the `JogadorSkills` table.
+  """
+  reflexo_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.reflexo", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `ritmo` field in the `JogadorSkills` table.
+  """
+  ritmo_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.ritmo", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `saidaBola` field in the `JogadorSkills` table.
+  """
+  saidaBola_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "JogadorSkills.saidaBola", purpose: QUERY_SUM)
+  """
+  ✨ Average the `agilidade` field in the `JogadorSkills` table.
+  """
+  agilidade_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.agilidade", purpose: QUERY_AVG)
+  """
+  ✨ Average the `defesa` field in the `JogadorSkills` table.
+  """
+  defesa_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.defesa", purpose: QUERY_AVG)
+  """
+  ✨ Average the `drible` field in the `JogadorSkills` table.
+  """
+  drible_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.drible", purpose: QUERY_AVG)
+  """
+  ✨ Average the `finalizacao` field in the `JogadorSkills` table.
+  """
+  finalizacao_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.finalizacao", purpose: QUERY_AVG)
+  """
+  ✨ Average the `fisico` field in the `JogadorSkills` table.
+  """
+  fisico_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.fisico", purpose: QUERY_AVG)
+  """
+  ✨ Average the `overall` field in the `JogadorSkills` table.
+  """
+  overall_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.overall", purpose: QUERY_AVG)
+  """
+  ✨ Average the `passe` field in the `JogadorSkills` table.
+  """
+  passe_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.passe", purpose: QUERY_AVG)
+  """
+  ✨ Average the `posicionamento` field in the `JogadorSkills` table.
+  """
+  posicionamento_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.posicionamento", purpose: QUERY_AVG)
+  """
+  ✨ Average the `reflexo` field in the `JogadorSkills` table.
+  """
+  reflexo_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.reflexo", purpose: QUERY_AVG)
+  """
+  ✨ Average the `ritmo` field in the `JogadorSkills` table.
+  """
+  ritmo_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.ritmo", purpose: QUERY_AVG)
+  """
+  ✨ Average the `saidaBola` field in the `JogadorSkills` table.
+  """
+  saidaBola_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "JogadorSkills.saidaBola", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `agilidade` field in the `JogadorSkills` table.
+  """
+  agilidade_min: Int @fdc_generated(from: "JogadorSkills.agilidade", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `defesa` field in the `JogadorSkills` table.
+  """
+  defesa_min: Int @fdc_generated(from: "JogadorSkills.defesa", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `drible` field in the `JogadorSkills` table.
+  """
+  drible_min: Int @fdc_generated(from: "JogadorSkills.drible", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `finalizacao` field in the `JogadorSkills` table.
+  """
+  finalizacao_min: Int @fdc_generated(from: "JogadorSkills.finalizacao", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `fisico` field in the `JogadorSkills` table.
+  """
+  fisico_min: Int @fdc_generated(from: "JogadorSkills.fisico", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `overall` field in the `JogadorSkills` table.
+  """
+  overall_min: Int @fdc_generated(from: "JogadorSkills.overall", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `passe` field in the `JogadorSkills` table.
+  """
+  passe_min: Int @fdc_generated(from: "JogadorSkills.passe", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `posicionamento` field in the `JogadorSkills` table.
+  """
+  posicionamento_min: Int @fdc_generated(from: "JogadorSkills.posicionamento", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `reflexo` field in the `JogadorSkills` table.
+  """
+  reflexo_min: Int @fdc_generated(from: "JogadorSkills.reflexo", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `ritmo` field in the `JogadorSkills` table.
+  """
+  ritmo_min: Int @fdc_generated(from: "JogadorSkills.ritmo", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `saidaBola` field in the `JogadorSkills` table.
+  """
+  saidaBola_min: Int @fdc_generated(from: "JogadorSkills.saidaBola", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `JogadorSkills` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "JogadorSkills.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `agilidade` field in the `JogadorSkills` table.
+  """
+  agilidade_max: Int @fdc_generated(from: "JogadorSkills.agilidade", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `defesa` field in the `JogadorSkills` table.
+  """
+  defesa_max: Int @fdc_generated(from: "JogadorSkills.defesa", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `drible` field in the `JogadorSkills` table.
+  """
+  drible_max: Int @fdc_generated(from: "JogadorSkills.drible", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `finalizacao` field in the `JogadorSkills` table.
+  """
+  finalizacao_max: Int @fdc_generated(from: "JogadorSkills.finalizacao", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `fisico` field in the `JogadorSkills` table.
+  """
+  fisico_max: Int @fdc_generated(from: "JogadorSkills.fisico", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `overall` field in the `JogadorSkills` table.
+  """
+  overall_max: Int @fdc_generated(from: "JogadorSkills.overall", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `passe` field in the `JogadorSkills` table.
+  """
+  passe_max: Int @fdc_generated(from: "JogadorSkills.passe", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `posicionamento` field in the `JogadorSkills` table.
+  """
+  posicionamento_max: Int @fdc_generated(from: "JogadorSkills.posicionamento", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `reflexo` field in the `JogadorSkills` table.
+  """
+  reflexo_max: Int @fdc_generated(from: "JogadorSkills.reflexo", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `ritmo` field in the `JogadorSkills` table.
+  """
+  ritmo_max: Int @fdc_generated(from: "JogadorSkills.ritmo", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `saidaBola` field in the `JogadorSkills` table.
+  """
+  saidaBola_max: Int @fdc_generated(from: "JogadorSkills.saidaBola", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `JogadorSkills` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "JogadorSkills.updatedAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "JogadorSkills.id", purpose: ENTITY_ID)
+}
+extend type Notificacao {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Notificacao", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Notificacao` table.
+  """
+  _count: Int! @fdc_generated(from: "Notificacao.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Notificacao` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Notificacao.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Notificacao` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Notificacao.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Notificacao` table where the `lida` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  lida_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Notificacao.lida", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Notificacao` table where the `mensagem` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  mensagem_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Notificacao.mensagem", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Notificacao` table where the `tipo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  tipo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Notificacao.tipo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Notificacao` table where the `titulo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  titulo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Notificacao.titulo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Notificacao` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Notificacao.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Minimum of the `createdAt` field in the `Notificacao` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "Notificacao.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `Notificacao` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "Notificacao.createdAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Notificacao.id", purpose: ENTITY_ID)
+}
+extend type Pagamento {
+  """
+  ✨ List `CaixaMovimentacao` objects in a one-to-many relationship (where `CaixaMovimentacao`.`pagamento` is this object).
+  """
+  caixaMovimentacoes_on_pagamento(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: CaixaMovimentacao_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [CaixaMovimentacao_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: CaixaMovimentacao_Having
+  ): [CaixaMovimentacao!]! @fdc_generated(from: "CaixaMovimentacao.pagamento", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Pagamento", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Pagamento` table.
+  """
+  _count: Int! @fdc_generated(from: "Pagamento.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `competencia` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  competencia_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.competencia", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `grupoId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  grupoId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.grupoId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `metodoPagamento` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  metodoPagamento_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.metodoPagamento", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `observacao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  observacao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.observacao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `pagoEm` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  pagoEm_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.pagoEm", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `partidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  partidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.partidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `registradoPorId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  registradoPorId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.registradoPorId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `status` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  status_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.status", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Pagamento` table where the `valorCentavos` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  valorCentavos_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Pagamento.valorCentavos", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `valorCentavos` field in the `Pagamento` table.
+  """
+  valorCentavos_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Pagamento.valorCentavos", purpose: QUERY_SUM)
+  """
+  ✨ Average the `valorCentavos` field in the `Pagamento` table.
+  """
+  valorCentavos_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Pagamento.valorCentavos", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `Pagamento` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "Pagamento.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `pagoEm` field in the `Pagamento` table.
+  """
+  pagoEm_min: Timestamp @fdc_generated(from: "Pagamento.pagoEm", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `Pagamento` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "Pagamento.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `valorCentavos` field in the `Pagamento` table.
+  """
+  valorCentavos_min: Int @fdc_generated(from: "Pagamento.valorCentavos", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `Pagamento` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "Pagamento.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `pagoEm` field in the `Pagamento` table.
+  """
+  pagoEm_max: Timestamp @fdc_generated(from: "Pagamento.pagoEm", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `Pagamento` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "Pagamento.updatedAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `valorCentavos` field in the `Pagamento` table.
+  """
+  valorCentavos_max: Int @fdc_generated(from: "Pagamento.valorCentavos", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Pagamento.id", purpose: ENTITY_ID)
+}
+extend type Partida {
+  """
+  ✨ List `Convite` objects in a one-to-many relationship (where `Convite`.`partida` is this object).
+  """
+  convites_on_partida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Convite_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Convite_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Convite_Having
+  ): [Convite!]! @fdc_generated(from: "Convite.partida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `EstatisticaGoleiroPartida` objects in a one-to-many relationship (where `EstatisticaGoleiroPartida`.`partida` is this object).
+  """
+  estatisticasGoleiroPartida_on_partida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: EstatisticaGoleiroPartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [EstatisticaGoleiroPartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: EstatisticaGoleiroPartida_Having
+  ): [EstatisticaGoleiroPartida!]! @fdc_generated(from: "EstatisticaGoleiroPartida.partida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `EstatisticaPartida` objects in a one-to-many relationship (where `EstatisticaPartida`.`partida` is this object).
+  """
+  estatisticasPartida_on_partida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: EstatisticaPartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [EstatisticaPartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: EstatisticaPartida_Having
+  ): [EstatisticaPartida!]! @fdc_generated(from: "EstatisticaPartida.partida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `HistoricoOverall` objects in a one-to-many relationship (where `HistoricoOverall`.`partida` is this object).
+  """
+  historicosOverall_on_partida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: HistoricoOverall_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [HistoricoOverall_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: HistoricoOverall_Having
+  ): [HistoricoOverall!]! @fdc_generated(from: "HistoricoOverall.partida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Pagamento` objects in a one-to-many relationship (where `Pagamento`.`partida` is this object).
+  """
+  pagamentos_on_partida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Pagamento_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Pagamento_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Pagamento_Having
+  ): [Pagamento!]! @fdc_generated(from: "Pagamento.partida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `PartidaJogador` objects in a one-to-many relationship (where `PartidaJogador`.`partida` is this object).
+  """
+  partidaJogadores_on_partida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PartidaJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PartidaJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PartidaJogador_Having
+  ): [PartidaJogador!]! @fdc_generated(from: "PartidaJogador.partida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `SolicitacaoEntrada` objects in a one-to-many relationship (where `SolicitacaoEntrada`.`partida` is this object).
+  """
+  solicitacoesEntrada_on_partida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: SolicitacaoEntrada_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [SolicitacaoEntrada_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: SolicitacaoEntrada_Having
+  ): [SolicitacaoEntrada!]! @fdc_generated(from: "SolicitacaoEntrada.partida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `TimePartida` objects in a one-to-many relationship (where `TimePartida`.`partida` is this object).
+  """
+  timesPartida_on_partida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: TimePartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [TimePartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: TimePartida_Having
+  ): [TimePartida!]! @fdc_generated(from: "TimePartida.partida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Usuario` objects using `PartidaJogador` as the join table (a `PartidaJogador` object exists where its `partida` is this and its `usuario` is that).
+  """
+  usuarios_via_PartidaJogador(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PartidaJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PartidaJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PartidaJogador_Having
+  ): [Usuario!]! @fdc_generated(from: "PartidaJogador", purpose: QUERY_MULTIPLE_MANY_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Partida", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Partida` table.
+  """
+  _count: Int! @fdc_generated(from: "Partida.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `contabilizaRanking` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  contabilizaRanking_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.contabilizaRanking", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `criadaPorId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  criadaPorId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.criadaPorId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `dataHoraFim` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  dataHoraFim_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.dataHoraFim", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `dataHoraInicio` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  dataHoraInicio_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.dataHoraInicio", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `descricao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  descricao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.descricao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `exigeAprovacaoExternos` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  exigeAprovacaoExternos_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.exigeAprovacaoExternos", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `grupoId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  grupoId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.grupoId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `limiteJogadores` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  limiteJogadores_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.limiteJogadores", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `local` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  local_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.local", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `permiteConvidados` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  permiteConvidados_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.permiteConvidados", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `permiteEvolucaoOverall` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  permiteEvolucaoOverall_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.permiteEvolucaoOverall", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `status` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  status_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.status", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `tipo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  tipo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.tipo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `titulo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  titulo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.titulo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Partida` table where the `valorAvulsoCentavos` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  valorAvulsoCentavos_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Partida.valorAvulsoCentavos", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `limiteJogadores` field in the `Partida` table.
+  """
+  limiteJogadores_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Partida.limiteJogadores", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `valorAvulsoCentavos` field in the `Partida` table.
+  """
+  valorAvulsoCentavos_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Partida.valorAvulsoCentavos", purpose: QUERY_SUM)
+  """
+  ✨ Average the `limiteJogadores` field in the `Partida` table.
+  """
+  limiteJogadores_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Partida.limiteJogadores", purpose: QUERY_AVG)
+  """
+  ✨ Average the `valorAvulsoCentavos` field in the `Partida` table.
+  """
+  valorAvulsoCentavos_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Partida.valorAvulsoCentavos", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `Partida` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "Partida.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `dataHoraFim` field in the `Partida` table.
+  """
+  dataHoraFim_min: Timestamp @fdc_generated(from: "Partida.dataHoraFim", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `dataHoraInicio` field in the `Partida` table.
+  """
+  dataHoraInicio_min: Timestamp @fdc_generated(from: "Partida.dataHoraInicio", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `limiteJogadores` field in the `Partida` table.
+  """
+  limiteJogadores_min: Int @fdc_generated(from: "Partida.limiteJogadores", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `Partida` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "Partida.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `valorAvulsoCentavos` field in the `Partida` table.
+  """
+  valorAvulsoCentavos_min: Int @fdc_generated(from: "Partida.valorAvulsoCentavos", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `Partida` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "Partida.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `dataHoraFim` field in the `Partida` table.
+  """
+  dataHoraFim_max: Timestamp @fdc_generated(from: "Partida.dataHoraFim", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `dataHoraInicio` field in the `Partida` table.
+  """
+  dataHoraInicio_max: Timestamp @fdc_generated(from: "Partida.dataHoraInicio", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `limiteJogadores` field in the `Partida` table.
+  """
+  limiteJogadores_max: Int @fdc_generated(from: "Partida.limiteJogadores", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `Partida` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "Partida.updatedAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `valorAvulsoCentavos` field in the `Partida` table.
+  """
+  valorAvulsoCentavos_max: Int @fdc_generated(from: "Partida.valorAvulsoCentavos", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Partida.id", purpose: ENTITY_ID)
+}
+extend type PartidaJogador {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "PartidaJogador", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `PartidaJogador` table.
+  """
+  _count: Int! @fdc_generated(from: "PartidaJogador.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaJogador` table where the `confirmadoEm` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  confirmadoEm_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaJogador.confirmadoEm", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaJogador` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaJogador.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaJogador` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaJogador.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaJogador` table where the `ordemListaEspera` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  ordemListaEspera_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaJogador.ordemListaEspera", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaJogador` table where the `origem` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  origem_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaJogador.origem", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaJogador` table where the `partidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  partidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaJogador.partidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaJogador` table where the `statusPresenca` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  statusPresenca_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaJogador.statusPresenca", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaJogador` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaJogador.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaJogador` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaJogador.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `ordemListaEspera` field in the `PartidaJogador` table.
+  """
+  ordemListaEspera_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "PartidaJogador.ordemListaEspera", purpose: QUERY_SUM)
+  """
+  ✨ Average the `ordemListaEspera` field in the `PartidaJogador` table.
+  """
+  ordemListaEspera_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "PartidaJogador.ordemListaEspera", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `confirmadoEm` field in the `PartidaJogador` table.
+  """
+  confirmadoEm_min: Timestamp @fdc_generated(from: "PartidaJogador.confirmadoEm", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `createdAt` field in the `PartidaJogador` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "PartidaJogador.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `ordemListaEspera` field in the `PartidaJogador` table.
+  """
+  ordemListaEspera_min: Int @fdc_generated(from: "PartidaJogador.ordemListaEspera", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `PartidaJogador` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "PartidaJogador.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `confirmadoEm` field in the `PartidaJogador` table.
+  """
+  confirmadoEm_max: Timestamp @fdc_generated(from: "PartidaJogador.confirmadoEm", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `createdAt` field in the `PartidaJogador` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "PartidaJogador.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `ordemListaEspera` field in the `PartidaJogador` table.
+  """
+  ordemListaEspera_max: Int @fdc_generated(from: "PartidaJogador.ordemListaEspera", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `PartidaJogador` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "PartidaJogador.updatedAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "PartidaJogador.partidaId,usuarioId", purpose: ENTITY_ID)
+}
+extend type SolicitacaoEntrada {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "SolicitacaoEntrada", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `SolicitacaoEntrada` table.
+  """
+  _count: Int! @fdc_generated(from: "SolicitacaoEntrada.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `SolicitacaoEntrada` table where the `avaliadoEm` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  avaliadoEm_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada.avaliadoEm", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `SolicitacaoEntrada` table where the `avaliadoPorId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  avaliadoPorId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada.avaliadoPorId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `SolicitacaoEntrada` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `SolicitacaoEntrada` table where the `grupoId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  grupoId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada.grupoId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `SolicitacaoEntrada` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `SolicitacaoEntrada` table where the `mensagem` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  mensagem_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada.mensagem", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `SolicitacaoEntrada` table where the `partidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  partidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada.partidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `SolicitacaoEntrada` table where the `status` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  status_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada.status", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `SolicitacaoEntrada` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "SolicitacaoEntrada.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Minimum of the `avaliadoEm` field in the `SolicitacaoEntrada` table.
+  """
+  avaliadoEm_min: Timestamp @fdc_generated(from: "SolicitacaoEntrada.avaliadoEm", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `createdAt` field in the `SolicitacaoEntrada` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "SolicitacaoEntrada.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `avaliadoEm` field in the `SolicitacaoEntrada` table.
+  """
+  avaliadoEm_max: Timestamp @fdc_generated(from: "SolicitacaoEntrada.avaliadoEm", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `createdAt` field in the `SolicitacaoEntrada` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "SolicitacaoEntrada.createdAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "SolicitacaoEntrada.id", purpose: ENTITY_ID)
+}
+extend type TimeJogador {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "TimeJogador", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `TimeJogador` table.
+  """
+  _count: Int! @fdc_generated(from: "TimeJogador.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `TimeJogador` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "TimeJogador.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `TimeJogador` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "TimeJogador.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `TimeJogador` table where the `timePartidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  timePartidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "TimeJogador.timePartidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `TimeJogador` table where the `usuarioId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  usuarioId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "TimeJogador.usuarioId", purpose: QUERY_COUNT)
+  """
+  ✨ Minimum of the `createdAt` field in the `TimeJogador` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "TimeJogador.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `TimeJogador` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "TimeJogador.createdAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "TimeJogador.timePartidaId,usuarioId", purpose: ENTITY_ID)
+}
+extend type TimePartida {
+  """
+  ✨ List `EstatisticaGoleiroPartida` objects in a one-to-many relationship (where `EstatisticaGoleiroPartida`.`timePartida` is this object).
+  """
+  estatisticasGoleiroPartida_on_timePartida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: EstatisticaGoleiroPartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [EstatisticaGoleiroPartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: EstatisticaGoleiroPartida_Having
+  ): [EstatisticaGoleiroPartida!]! @fdc_generated(from: "EstatisticaGoleiroPartida.timePartida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `EstatisticaPartida` objects in a one-to-many relationship (where `EstatisticaPartida`.`timePartida` is this object).
+  """
+  estatisticasPartida_on_timePartida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: EstatisticaPartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [EstatisticaPartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: EstatisticaPartida_Having
+  ): [EstatisticaPartida!]! @fdc_generated(from: "EstatisticaPartida.timePartida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `TimeJogador` objects in a one-to-many relationship (where `TimeJogador`.`timePartida` is this object).
+  """
+  timeJogadores_on_timePartida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: TimeJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [TimeJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: TimeJogador_Having
+  ): [TimeJogador!]! @fdc_generated(from: "TimeJogador.timePartida", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Usuario` objects using `TimeJogador` as the join table (a `TimeJogador` object exists where its `timePartida` is this and its `usuario` is that).
+  """
+  usuarios_via_TimeJogador(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: TimeJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [TimeJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: TimeJogador_Having
+  ): [Usuario!]! @fdc_generated(from: "TimeJogador", purpose: QUERY_MULTIPLE_MANY_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "TimePartida", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `TimePartida` table.
+  """
+  _count: Int! @fdc_generated(from: "TimePartida.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `TimePartida` table where the `cor` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  cor_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "TimePartida.cor", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `TimePartida` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "TimePartida.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `TimePartida` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "TimePartida.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `TimePartida` table where the `mediaOverall` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  mediaOverall_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "TimePartida.mediaOverall", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `TimePartida` table where the `nome` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nome_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "TimePartida.nome", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `TimePartida` table where the `partidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  partidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "TimePartida.partidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `mediaOverall` field in the `TimePartida` table.
+  """
+  mediaOverall_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "TimePartida.mediaOverall", purpose: QUERY_SUM)
+  """
+  ✨ Average the `mediaOverall` field in the `TimePartida` table.
+  """
+  mediaOverall_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "TimePartida.mediaOverall", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `TimePartida` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "TimePartida.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `mediaOverall` field in the `TimePartida` table.
+  """
+  mediaOverall_min: Float @fdc_generated(from: "TimePartida.mediaOverall", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `TimePartida` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "TimePartida.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `mediaOverall` field in the `TimePartida` table.
+  """
+  mediaOverall_max: Float @fdc_generated(from: "TimePartida.mediaOverall", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "TimePartida.id", purpose: ENTITY_ID)
+}
+extend type Usuario {
+  """
+  ✨ List `CaixaMovimentacao` objects in a one-to-many relationship (where `CaixaMovimentacao`.`criadoPor` is this object).
+  """
+  caixaMovimentacoes_on_criadoPor(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: CaixaMovimentacao_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [CaixaMovimentacao_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: CaixaMovimentacao_Having
+  ): [CaixaMovimentacao!]! @fdc_generated(from: "CaixaMovimentacao.criadoPor", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Convite` objects in a one-to-many relationship (where `Convite`.`convidado` is this object).
+  """
+  convites_on_convidado(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Convite_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Convite_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Convite_Having
+  ): [Convite!]! @fdc_generated(from: "Convite.convidado", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Convite` objects in a one-to-many relationship (where `Convite`.`enviadoPor` is this object).
+  """
+  convites_on_enviadoPor(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Convite_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Convite_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Convite_Having
+  ): [Convite!]! @fdc_generated(from: "Convite.enviadoPor", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `EstatisticaGoleiroPartida` objects in a one-to-many relationship (where `EstatisticaGoleiroPartida`.`usuario` is this object).
+  """
+  estatisticasGoleiroPartida_on_usuario(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: EstatisticaGoleiroPartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [EstatisticaGoleiroPartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: EstatisticaGoleiroPartida_Having
+  ): [EstatisticaGoleiroPartida!]! @fdc_generated(from: "EstatisticaGoleiroPartida.usuario", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `EstatisticaPartida` objects in a one-to-many relationship (where `EstatisticaPartida`.`usuario` is this object).
+  """
+  estatisticasPartida_on_usuario(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: EstatisticaPartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [EstatisticaPartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: EstatisticaPartida_Having
+  ): [EstatisticaPartida!]! @fdc_generated(from: "EstatisticaPartida.usuario", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Grupo` objects in a one-to-many relationship (where `Grupo`.`criadoPor` is this object).
+  """
+  grupos_on_criadoPor(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Grupo_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Grupo_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Grupo_Having
+  ): [Grupo!]! @fdc_generated(from: "Grupo.criadoPor", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `GrupoMembro` objects in a one-to-many relationship (where `GrupoMembro`.`usuario` is this object).
+  """
+  grupoMembros_on_usuario(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: GrupoMembro_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [GrupoMembro_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: GrupoMembro_Having
+  ): [GrupoMembro!]! @fdc_generated(from: "GrupoMembro.usuario", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `HistoricoOverall` objects in a one-to-many relationship (where `HistoricoOverall`.`usuario` is this object).
+  """
+  historicosOverall_on_usuario(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: HistoricoOverall_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [HistoricoOverall_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: HistoricoOverall_Having
+  ): [HistoricoOverall!]! @fdc_generated(from: "HistoricoOverall.usuario", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Notificacao` objects in a one-to-many relationship (where `Notificacao`.`usuario` is this object).
+  """
+  notificacoes_on_usuario(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Notificacao_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Notificacao_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Notificacao_Having
+  ): [Notificacao!]! @fdc_generated(from: "Notificacao.usuario", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Pagamento` objects in a one-to-many relationship (where `Pagamento`.`registradoPor` is this object).
+  """
+  pagamentos_on_registradoPor(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Pagamento_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Pagamento_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Pagamento_Having
+  ): [Pagamento!]! @fdc_generated(from: "Pagamento.registradoPor", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Pagamento` objects in a one-to-many relationship (where `Pagamento`.`usuario` is this object).
+  """
+  pagamentos_on_usuario(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Pagamento_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Pagamento_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Pagamento_Having
+  ): [Pagamento!]! @fdc_generated(from: "Pagamento.usuario", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Partida` objects in a one-to-many relationship (where `Partida`.`criadaPor` is this object).
+  """
+  partidas_on_criadaPor(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Partida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Partida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Partida_Having
+  ): [Partida!]! @fdc_generated(from: "Partida.criadaPor", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `PartidaJogador` objects in a one-to-many relationship (where `PartidaJogador`.`usuario` is this object).
+  """
+  partidaJogadores_on_usuario(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PartidaJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PartidaJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PartidaJogador_Having
+  ): [PartidaJogador!]! @fdc_generated(from: "PartidaJogador.usuario", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `SolicitacaoEntrada` objects in a one-to-many relationship (where `SolicitacaoEntrada`.`avaliadoPor` is this object).
+  """
+  solicitacoesEntrada_on_avaliadoPor(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: SolicitacaoEntrada_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [SolicitacaoEntrada_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: SolicitacaoEntrada_Having
+  ): [SolicitacaoEntrada!]! @fdc_generated(from: "SolicitacaoEntrada.avaliadoPor", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `SolicitacaoEntrada` objects in a one-to-many relationship (where `SolicitacaoEntrada`.`usuario` is this object).
+  """
+  solicitacoesEntrada_on_usuario(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: SolicitacaoEntrada_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [SolicitacaoEntrada_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: SolicitacaoEntrada_Having
+  ): [SolicitacaoEntrada!]! @fdc_generated(from: "SolicitacaoEntrada.usuario", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `TimeJogador` objects in a one-to-many relationship (where `TimeJogador`.`usuario` is this object).
+  """
+  timeJogadores_on_usuario(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: TimeJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [TimeJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: TimeJogador_Having
+  ): [TimeJogador!]! @fdc_generated(from: "TimeJogador.usuario", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `CartinhaJogador` objects in a one-to-one relationship (where `CartinhaJogador`.`usuario` is this object).
+  """
+  cartinhaJogador_on_usuario: CartinhaJogador @fdc_generated(from: "CartinhaJogador.usuario", purpose: QUERY_SINGLE_ONE_TO_ONE)
+  """
+  ✨ List `JogadorSkills` objects in a one-to-one relationship (where `JogadorSkills`.`usuario` is this object).
+  """
+  jogadorSkill_on_usuario: JogadorSkills @fdc_generated(from: "JogadorSkills.usuario", purpose: QUERY_SINGLE_ONE_TO_ONE)
+  """
+  ✨ List `Grupo` objects using `GrupoMembro` as the join table (a `GrupoMembro` object exists where its `usuario` is this and its `grupo` is that).
+  """
+  grupos_via_GrupoMembro(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: GrupoMembro_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [GrupoMembro_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: GrupoMembro_Having
+  ): [Grupo!]! @fdc_generated(from: "GrupoMembro", purpose: QUERY_MULTIPLE_MANY_TO_MANY)
+  """
+  ✨ List `Partida` objects using `PartidaJogador` as the join table (a `PartidaJogador` object exists where its `usuario` is this and its `partida` is that).
+  """
+  partidas_via_PartidaJogador(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PartidaJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PartidaJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PartidaJogador_Having
+  ): [Partida!]! @fdc_generated(from: "PartidaJogador", purpose: QUERY_MULTIPLE_MANY_TO_MANY)
+  """
+  ✨ List `TimePartida` objects using `TimeJogador` as the join table (a `TimeJogador` object exists where its `usuario` is this and its `timePartida` is that).
+  """
+  timesPartida_via_TimeJogador(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: TimeJogador_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [TimeJogador_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: TimeJogador_Having
+  ): [TimePartida!]! @fdc_generated(from: "TimeJogador", purpose: QUERY_MULTIPLE_MANY_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Usuario", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Usuario` table.
+  """
+  _count: Int! @fdc_generated(from: "Usuario.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `apelido` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  apelido_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.apelido", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `ativo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  ativo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.ativo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `authId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  authId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.authId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `cidade` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  cidade_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.cidade", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `email` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  email_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.email", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `fotoUrl` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  fotoUrl_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.fotoUrl", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `nivelCarta` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nivelCarta_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.nivelCarta", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `nivelTecnicoInicial` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nivelTecnicoInicial_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.nivelTecnicoInicial", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `nome` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nome_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.nome", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `numeroCamisa` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  numeroCamisa_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.numeroCamisa", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `overall` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  overall_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.overall", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `peDominante` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  peDominante_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.peDominante", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `posicaoPrincipal` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  posicaoPrincipal_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.posicaoPrincipal", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `telefone` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  telefone_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.telefone", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `tipoJogador` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  tipoJogador_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.tipoJogador", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Usuario` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Usuario.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `nivelTecnicoInicial` field in the `Usuario` table.
+  """
+  nivelTecnicoInicial_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Usuario.nivelTecnicoInicial", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `numeroCamisa` field in the `Usuario` table.
+  """
+  numeroCamisa_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Usuario.numeroCamisa", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `overall` field in the `Usuario` table.
+  """
+  overall_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Usuario.overall", purpose: QUERY_SUM)
+  """
+  ✨ Average the `nivelTecnicoInicial` field in the `Usuario` table.
+  """
+  nivelTecnicoInicial_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Usuario.nivelTecnicoInicial", purpose: QUERY_AVG)
+  """
+  ✨ Average the `numeroCamisa` field in the `Usuario` table.
+  """
+  numeroCamisa_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Usuario.numeroCamisa", purpose: QUERY_AVG)
+  """
+  ✨ Average the `overall` field in the `Usuario` table.
+  """
+  overall_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Usuario.overall", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `Usuario` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "Usuario.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `nivelTecnicoInicial` field in the `Usuario` table.
+  """
+  nivelTecnicoInicial_min: Int @fdc_generated(from: "Usuario.nivelTecnicoInicial", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `numeroCamisa` field in the `Usuario` table.
+  """
+  numeroCamisa_min: Int @fdc_generated(from: "Usuario.numeroCamisa", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `overall` field in the `Usuario` table.
+  """
+  overall_min: Int @fdc_generated(from: "Usuario.overall", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `Usuario` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "Usuario.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `Usuario` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "Usuario.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `nivelTecnicoInicial` field in the `Usuario` table.
+  """
+  nivelTecnicoInicial_max: Int @fdc_generated(from: "Usuario.nivelTecnicoInicial", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `numeroCamisa` field in the `Usuario` table.
+  """
+  numeroCamisa_max: Int @fdc_generated(from: "Usuario.numeroCamisa", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `overall` field in the `Usuario` table.
+  """
+  overall_max: Int @fdc_generated(from: "Usuario.overall", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `Usuario` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "Usuario.updatedAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Usuario.id", purpose: ENTITY_ID)
+}

@@ -1,0 +1,212 @@
+query ListarMeusGrupos @auth(level: USER) {
+  usuario(key: { id_expr: "auth.uid" }) {
+    id
+    nome
+    fotoUrl
+    posicaoPrincipal
+    overall
+    grupos: grupos_via_GrupoMembro(where: { status: { eq: "ativo" } }) {
+      id
+      nome
+      descricao
+      cidade
+      localPadrao
+      diaSemana
+      horarioPadrao
+      valorMensalCentavos
+      valorAvulsoCentavos
+      limiteJogadores
+      permiteConvidados
+      permiteRanking
+      ativo
+    }
+  }
+}
+
+query ListarMinhasEstatisticas @auth(level: USER) {
+  usuario(key: { id_expr: "auth.uid" }) {
+    id
+    estatisticas: estatisticasPartida_on_usuario {
+      id
+      gols
+      assistencias
+      partidaId
+    }
+  }
+}
+
+query BuscarGrupo($grupoId: String!) @auth(expr: "has(auth.uid) && auth.token.firebase.sign_in_provider != 'anonymous'") {
+  grupo(id: $grupoId) {
+    id
+    nome
+    descricao
+    fotoUrl
+    cidade
+    localPadrao
+    diaSemana
+    horarioPadrao
+    duracaoMinutos
+    valorMensalCentavos
+    valorAvulsoCentavos
+    limiteJogadores
+    permiteConvidados
+    exigeAprovacaoExternos
+    permiteRanking
+    permiteEvolucaoCartinha
+    ativo
+    criadoPor {
+      id
+      nome
+      apelido
+    }
+    membros: usuarios_via_GrupoMembro(where: { status: { eq: "ativo" } }) {
+      id
+      nome
+      apelido
+      fotoUrl
+      posicaoPrincipal
+      overall
+      nivelCarta
+    }
+  }
+}
+
+query ListarPartidasDoGrupo($grupoId: String!) @auth(expr: "has(auth.uid) && auth.token.firebase.sign_in_provider != 'anonymous'") {
+  partidas(where: { grupoId: { eq: $grupoId } }, orderBy: [{ dataHoraInicio: DESC }]) {
+    id
+    titulo
+    descricao
+    dataHoraInicio
+    dataHoraFim
+    local
+    tipo
+    status
+    limiteJogadores
+    valorAvulsoCentavos
+    contabilizaRanking
+    permiteEvolucaoOverall
+    criadaPor {
+      id
+      nome
+      apelido
+    }
+  }
+}
+
+query ListarJogadoresDaPartida($partidaId: String!) @auth(expr: "has(auth.uid) && auth.token.firebase.sign_in_provider != 'anonymous'") {
+  partida(id: $partidaId) {
+    id
+    titulo
+    status
+  }
+  jogadores: partidaJogadores(where: { partidaId: { eq: $partidaId } }, orderBy: [{ confirmadoEm: ASC }, { createdAt: ASC }]) {
+    id
+    usuarioId
+    statusPresenca
+    origem
+    ordemListaEspera
+    confirmadoEm
+    usuario {
+      id
+      nome
+      apelido
+      fotoUrl
+      posicaoPrincipal
+      numeroCamisa
+      overall
+      nivelCarta
+    }
+  }
+}
+
+query ListarRankingBasico($grupoId: String!, $limite: Int = 20) @auth(expr: "has(auth.uid) && auth.token.firebase.sign_in_provider != 'anonymous'") {
+  grupo: grupo(id: $grupoId) {
+    id
+    nome
+  }
+  ranking: usuarios(
+    where: { grupoMembros_on_usuario: { exist: { grupoId: { eq: $grupoId }, status: { eq: "ativo" } } } }
+    orderBy: [{ overall: DESC }, { nome: ASC }]
+    limit: $limite
+  ) {
+    id
+    nome
+    apelido
+    fotoUrl
+    posicaoPrincipal
+    overall
+    nivelCarta
+  }
+}
+
+query ObterPrimeiroAcesso @auth(level: USER) {
+  progress: firstAccessProgress(key: { id_expr: "auth.uid" }) {
+    id
+    usuarioId
+    status
+    onboardingVisto
+    startedAt
+    completedAt
+  }
+  usuario(key: { id_expr: "auth.uid" }) {
+    id
+    nome
+    apelido
+    email
+    telefone
+    fotoUrl
+    cidade
+    posicaoPrincipal
+    peDominante
+    nivelTecnicoInicial
+    tipoJogador
+    estilosDeJogo
+    numeroCamisa
+    overall
+    nivelCarta
+  }
+  skills: jogadorSkills(where: { usuarioId: { eq_expr: "auth.uid" } }, limit: 1) {
+    id
+    usuarioId
+    ritmo
+    finalizacao
+    passe
+    drible
+    defesa
+    fisico
+    reflexo
+    posicionamento
+    saidaBola
+    agilidade
+    overall
+    nivelCarta
+  }
+  cartinhas: cartinhasJogador(where: { usuarioId: { eq_expr: "auth.uid" } }, limit: 1) {
+    id
+    usuarioId
+    nome
+    apelido
+    fotoUrl
+    posicao
+    peDominante
+    numeroCamisa
+    overall
+    nivelCarta
+    ritmo
+    finalizacao
+    passe
+    drible
+    defesa
+    fisico
+    reflexo
+    posicionamento
+    saidaBola
+    agilidade
+    jogos
+    gols
+    assistencias
+    vitorias
+    notaMedia
+    createdAt
+  }
+}

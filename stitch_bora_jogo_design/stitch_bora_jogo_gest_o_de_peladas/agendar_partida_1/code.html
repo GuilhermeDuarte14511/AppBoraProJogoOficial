@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Criar Partida - Detalhes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#222a3d",
+                        "surface-container-highest": "#2d3449",
+                        "tertiary-fixed-dim": "#eec200",
+                        "primary-container": "#c3f400",
+                        "on-secondary-fixed": "#23005c",
+                        "on-secondary-container": "#c4abff",
+                        "surface-container": "#171f33",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "on-primary-fixed": "#161e00",
+                        "surface-bright": "#31394d",
+                        "surface-container-low": "#131b2e",
+                        "background": "#0b1326",
+                        "tertiary-fixed": "#ffe083",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "inverse-surface": "#dae2fd",
+                        "surface-tint": "#abd600",
+                        "tertiary-container": "#ffe083",
+                        "on-secondary": "#3c0091",
+                        "primary-fixed-dim": "#abd600",
+                        "on-background": "#dae2fd",
+                        "on-error": "#690005",
+                        "secondary-fixed": "#e9ddff",
+                        "on-primary-container": "#556d00",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "outline-variant": "#444933",
+                        "surface": "#0b1326",
+                        "error": "#ffb4ab",
+                        "on-tertiary": "#3c2f00",
+                        "on-primary": "#283500",
+                        "surface-container-lowest": "#060e20",
+                        "primary": "#ffffff",
+                        "outline": "#8e9379",
+                        "tertiary": "#ffffff",
+                        "on-error-container": "#ffdad6",
+                        "error-container": "#93000a",
+                        "secondary": "#d0bcff",
+                        "on-surface": "#dae2fd",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "inverse-on-surface": "#283044",
+                        "surface-variant": "#2d3449",
+                        "on-tertiary-container": "#7a6200",
+                        "on-tertiary-fixed": "#231b00",
+                        "primary-fixed": "#c3f400",
+                        "on-surface-variant": "#c4c9ac",
+                        "surface-dim": "#0b1326",
+                        "secondary-container": "#571bc1",
+                        "inverse-primary": "#506600"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Lexend"],
+                        "body-medium": ["Inter"],
+                        "display-lg": ["Lexend"],
+                        "title-lg": ["Lexend"],
+                        "label-bold": ["Lexend"],
+                        "body-large": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-medium": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-bold": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "body-large": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-slate-900/90 backdrop-blur-md font-['Lexend'] font-bold text-lg tracking-tight docked full-width top-0 sticky z-50 border-b border-slate-800 shadow-lg shadow-black/20 flex justify-between items-center px-4 h-16 w-full">
+<div class="flex items-center gap-3">
+<button class="text-on-background hover:opacity-80 transition-opacity active:scale-95 duration-150 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<img alt="User profile picture" class="w-8 h-8 rounded-full border border-slate-700" data-alt="A small, circular avatar portrait of a user. The image shows a close-up face against a dark background, fitting the high-contrast, premium dark mode UI aesthetic of a modern sports app. The portrait is clear and subtly lit." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvpPCF4qKOW73TsHXtGr-dEv0J4XygUI7OxAN0Qo9XyX9u4BOWXlaULmb5aiwhlhAw_tRM9ODd_esrI0d-Sw1f3MM_Mqed-Rf6mxffmzZtVe-ots1-OEK0ugjarOW3HesoiAdLmCJsWUXGPJFp8S_4W6ThQRCyjZl2t3lKFSMKWW4DJx2Ds8c9BUjlm-BA_Gf5_5oCPzXtvT2G7WpQoc8e2OQf72wF0G6lgRvsINqFQVSqDyl3Julwkn1KEd-VMKWiUgNegVoFsUB-"/>
+<h1 class="text-xl font-black italic text-[#CCFF00] tracking-tighter">Bora Jogo</h1>
+</div>
+</div>
+<button class="text-on-background hover:opacity-80 transition-opacity active:scale-95 duration-150 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="max-w-3xl mx-auto px-margin-mobile pt-lg flex flex-col gap-lg">
+<!-- Header Section -->
+<section class="flex flex-col gap-sm">
+<div class="flex items-center gap-2 text-primary-fixed">
+<span class="material-symbols-outlined fill" data-icon="stadium">stadium</span>
+<span class="font-label-bold text-label-bold uppercase tracking-wider">Passo 2 de 2</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary">Detalhes da Partida</h2>
+<p class="font-body-medium text-body-medium text-on-surface-variant">Defina as regras, local e valores para finalizar a criação.</p>
+</section>
+<!-- Tipo de Partida -->
+<section class="bg-surface-container rounded-xl border border-outline-variant p-md flex flex-col gap-md">
+<h3 class="font-title-lg text-title-lg text-primary flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="category">category</span>
+                Tipo de Partida
+            </h3>
+<div class="grid grid-cols-3 gap-sm">
+<button class="bg-primary-container text-on-primary-container rounded-lg p-sm flex flex-col items-center justify-center gap-1 border-2 border-transparent transition-all active:scale-95">
+<span class="material-symbols-outlined fill" data-icon="bolt">bolt</span>
+<span class="font-label-bold text-label-bold">Avulsa</span>
+</button>
+<button class="bg-surface-container-high text-on-surface rounded-lg p-sm flex flex-col items-center justify-center gap-1 border border-outline-variant hover:border-primary-fixed transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-bold text-label-bold">Mensal</span>
+</button>
+<button class="bg-surface-container-high text-on-surface rounded-lg p-sm flex flex-col items-center justify-center gap-1 border border-outline-variant hover:border-primary-fixed transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="handshake">handshake</span>
+<span class="font-label-bold text-label-bold">Amistoso</span>
+</button>
+</div>
+</section>
+<!-- Data e Hora -->
+<section class="bg-surface-container rounded-xl border border-outline-variant p-md flex flex-col gap-md">
+<h3 class="font-title-lg text-title-lg text-primary flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+                Data e Hora
+            </h3>
+<div class="grid grid-cols-2 gap-md">
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface-variant">Data</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">calendar_today</span>
+<input class="w-full bg-surface-container-high border border-outline-variant rounded-lg py-3 pl-10 pr-3 text-on-surface font-body-large text-body-large focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed outline-none transition-colors" type="date" value="2023-11-25"/>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface-variant">Hora</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">schedule</span>
+<input class="w-full bg-surface-container-high border border-outline-variant rounded-lg py-3 pl-10 pr-3 text-on-surface font-body-large text-body-large focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed outline-none transition-colors" type="time" value="19:00"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Local -->
+<section class="bg-surface-container rounded-xl border border-outline-variant overflow-hidden flex flex-col">
+<div class="p-md border-b border-outline-variant flex flex-col gap-sm">
+<h3 class="font-title-lg text-title-lg text-primary flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+                    Local
+                </h3>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-high border border-outline-variant rounded-lg py-3 pl-10 pr-3 text-on-surface font-body-large text-body-large focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed outline-none transition-colors" placeholder="Buscar arena ou endereço..." type="text" value="Arena Prime Fut"/>
+</div>
+</div>
+<div class="h-48 bg-surface-container-highest relative">
+<img alt="Mapa do local" class="w-full h-full object-cover opacity-60" data-alt="A stylized digital map view showing a sports arena location. The map is rendered in a dark, high-contrast theme with deep navy and slate tones. Streets are outlined in subtle glowing neon green. A prominent neon green map pin icon marks the central location, fitting the modern, kinetic aesthetic of a premium sports app." data-location="São Paulo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuyTCDtYlrGLXvqgw-SxAHSyPkw2tsm6sF1Uz2ktulRp155ZLbSpSTlA6NXc9QyGgOwRxzAk1e1O1v3VMbZ6q9YsTp665PwFVuczhCy6JuhxCRbBvSqzaVClbdSVgBg_EtCYOUsP9oQbJQios8lfkBNqQAAkHJ3yOVou1f8IxIYW763SdR1kQKxcKAOJKX8bPIDfUNZm8SRAiDZAV9gwSqr-TaDwCOiTveTFMqq4M-0FI9Kt3jUhbA1ZjLWpSipo9RGurR034w1KPD"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container to-transparent pointer-events-none"></div>
+<div class="absolute bottom-md left-md right-md flex items-center gap-3 bg-surface-container-high/90 backdrop-blur-md border border-outline-variant rounded-lg p-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed/20 flex items-center justify-center text-primary-fixed shrink-0">
+<span class="material-symbols-outlined" data-icon="sports_soccer">sports_soccer</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-bold text-label-bold text-primary">Arena Prime Fut</span>
+<span class="font-body-medium text-body-medium text-on-surface-variant text-[12px]">Rua das Flores, 123 - Centro</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Valores e Limites -->
+<section class="bg-surface-container rounded-xl border border-outline-variant p-md flex flex-col gap-md">
+<h3 class="font-title-lg text-title-lg text-primary flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+                Detalhes Técnicos
+            </h3>
+<div class="grid grid-cols-2 gap-md">
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface-variant">Limite de Jogadores</label>
+<div class="flex items-center bg-surface-container-high border border-outline-variant rounded-lg p-1">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface hover:text-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="remove">remove</span>
+</button>
+<input class="w-full bg-transparent border-none text-center text-on-surface font-title-lg text-title-lg p-0 focus:ring-0" type="number" value="14"/>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface hover:text-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface-variant">Valor por Pessoa</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant font-label-bold text-label-bold">R$</span>
+<input class="w-full bg-surface-container-high border border-outline-variant rounded-lg py-3 pl-10 pr-3 text-on-surface font-title-lg text-title-lg focus:border-primary-fixed focus:ring-1 focus:ring-primary-fixed outline-none transition-colors" type="text" value="25,00"/>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between p-sm bg-surface-container-high rounded-lg border border-outline-variant mt-sm">
+<div class="flex flex-col">
+<span class="font-label-bold text-label-bold text-primary">Confirmação Automática</span>
+<span class="font-body-medium text-body-medium text-[12px] text-on-surface-variant">Exigir pagamento no app</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-fixed"></div>
+</label>
+</div>
+</section>
+<!-- Finalizar Button -->
+<div class="pt-sm pb-xl">
+<button class="w-full h-[56px] bg-[#CCFF00] text-black font-headline-md text-[18px] rounded-xl flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-[0_0_20px_rgba(204,255,0,0.3)] hover:shadow-[0_0_25px_rgba(204,255,0,0.5)]">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+                Criar Partida Oficial
+            </button>
+</div>
+</main>
+</body></html>

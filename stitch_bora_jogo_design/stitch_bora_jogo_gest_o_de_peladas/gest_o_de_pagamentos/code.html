@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestão de Pagamentos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.unfilled {
+            font-variation-settings: 'FILL' 0;
+        }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#161e00",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#060e20",
+                        "surface-tint": "#abd600",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed-dim": "#abd600",
+                        "surface-bright": "#31394d",
+                        "on-secondary-fixed": "#23005c",
+                        "inverse-on-surface": "#283044",
+                        "tertiary-fixed-dim": "#eec200",
+                        "surface-container-high": "#222a3d",
+                        "outline-variant": "#444933",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "inverse-primary": "#506600",
+                        "surface-dim": "#0b1326",
+                        "on-surface": "#dae2fd",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "secondary-container": "#571bc1",
+                        "on-error": "#690005",
+                        "inverse-surface": "#dae2fd",
+                        "background": "#0b1326",
+                        "tertiary-fixed": "#ffe083",
+                        "tertiary": "#ffffff",
+                        "surface-variant": "#2d3449",
+                        "primary": "#ffffff",
+                        "on-tertiary-fixed": "#231b00",
+                        "surface-container-highest": "#2d3449",
+                        "secondary": "#d0bcff",
+                        "surface": "#0b1326",
+                        "primary-container": "#c3f400",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "tertiary-container": "#ffe083",
+                        "error": "#ffb4ab",
+                        "on-secondary-container": "#c4abff",
+                        "on-primary": "#283500",
+                        "on-background": "#dae2fd",
+                        "surface-container": "#171f33",
+                        "secondary-fixed": "#e9ddff",
+                        "on-tertiary-container": "#7a6200",
+                        "on-tertiary": "#3c2f00",
+                        "on-secondary": "#3c0091",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "on-surface-variant": "#c4c9ac",
+                        "on-primary-container": "#556d00",
+                        "surface-container-low": "#131b2e",
+                        "primary-fixed": "#c3f400",
+                        "outline": "#8e9379"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "base": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Lexend"],
+                        "display-lg": ["Lexend"],
+                        "body-medium": ["Inter"],
+                        "body-large": ["Inter"],
+                        "headline-md": ["Lexend"],
+                        "title-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-medium": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-large": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-large antialiased min-h-screen flex flex-col pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-[#0F172A] dark:bg-[#0F172A] border-b border-[#334155] docked full-width top-0 z-50 sticky">
+<div class="flex justify-between items-center w-full px-4 h-16 max-w-[1200px] mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-high border border-outline-variant hover:opacity-80 transition-opacity active:scale-95 duration-200 cursor-pointer">
+<img alt="Avatar do Organizador" class="w-full h-full object-cover" data-alt="A close-up portrait of a professional soccer manager with a serious, focused expression. The lighting is dramatic and cinematic, reminiscent of high-end sports photography with deep shadows and sharp highlights. The background is a dark, sleek gradient that matches the modern kinetic aesthetic of the UI. Subtle neon green rim lighting adds a dynamic, premium feel to the character." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzfQPRH9gGEUY45lOgBKTP7xFeJThpDyJVmUHgnXXap5lIph0OMyz60Y-08CTooXqlsvE3BMJVaBblRCrKLADlswwMX9De6yQEicaWvRsORbXSs69YZTh8ZrtMmmYtPd2Kyp8Eo--4KKLabbn1YiNNoh0I_csVR4E0X6lvOsjdg46kL6hnmxCQ3M8UOfhg2jsg8EqVcUXY7vzaxZ09CqWyTyxNlzTOiG6GrPlZjsqPvrHtiKaxyzJZ0g7qX2LPi9ztMapbiN3xBmSw"/>
+</div>
+<span class="font-['Lexend'] font-black text-[#CCFF00] uppercase italic tracking-tight text-lg">Bora Jogo</span>
+</div>
+<button class="text-[#CCFF00] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-[1200px] mx-auto px-margin-mobile py-lg">
+<!-- Header & Filters -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-md mb-lg">
+<div>
+<h1 class="font-display-lg text-display-lg text-primary">Financeiro</h1>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-xs">Gestão de mensalidades do elenco</p>
+</div>
+<div class="flex items-center gap-sm bg-surface-container-high rounded-lg p-1 border border-outline-variant w-full md:w-auto">
+<button class="flex-1 md:flex-none flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container-highest text-primary font-label-bold text-label-bold transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<div class="flex-1 md:w-32 text-center font-label-bold text-label-bold text-primary">
+                    OUTUBRO 2023
+                </div>
+<button class="flex-1 md:flex-none flex items-center justify-center gap-2 px-4 py-2 rounded hover:bg-surface-container-highest text-on-surface-variant hover:text-primary font-label-bold text-label-bold transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- KPI Cards Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md mb-xl">
+<!-- Recebido -->
+<div class="bg-surface-container rounded-xl p-md border border-outline-variant flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-primary-container opacity-5 blur-xl rounded-full pointer-events-none"></div>
+<div class="flex justify-between items-start mb-sm relative z-10">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Recebido</span>
+<span class="material-symbols-outlined text-primary-container bg-primary-container/10 p-1 rounded-lg">payments</span>
+</div>
+<div class="relative z-10">
+<div class="font-display-lg text-[32px] leading-tight font-bold text-primary">R$ 1.250</div>
+<div class="font-body-medium text-body-medium text-primary-container mt-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">trending_up</span> 10 pagantes
+                    </div>
+</div>
+</div>
+<!-- Esperado -->
+<div class="bg-surface-container rounded-xl p-md border border-outline-variant flex flex-col justify-between">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase">Esperado</span>
+<span class="material-symbols-outlined text-on-surface-variant">account_balance_wallet</span>
+</div>
+<div>
+<div class="font-display-lg text-[32px] leading-tight font-bold text-on-surface-variant">R$ 2.000</div>
+<div class="font-body-medium text-body-medium text-on-surface-variant mt-xs">De 16 mensalistas</div>
+</div>
+</div>
+<!-- Pendente -->
+<div class="bg-surface-container rounded-xl p-md border border-error-container/30 flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-error opacity-5 blur-xl rounded-full pointer-events-none"></div>
+<div class="flex justify-between items-start mb-sm relative z-10">
+<span class="font-label-bold text-label-bold text-error uppercase">Pendente</span>
+<span class="material-symbols-outlined text-error bg-error-container/30 p-1 rounded-lg">warning</span>
+</div>
+<div class="relative z-10">
+<div class="font-display-lg text-[32px] leading-tight font-bold text-error">R$ 750</div>
+<div class="font-body-medium text-body-medium text-error mt-xs">6 atletas pendentes</div>
+</div>
+</div>
+</div>
+<!-- List Section -->
+<div class="bg-surface-container-low border border-outline-variant rounded-xl overflow-hidden">
+<!-- List Header / Actions -->
+<div class="p-md border-b border-outline-variant flex flex-col sm:flex-row justify-between items-start sm:items-center gap-md">
+<h2 class="font-headline-md text-headline-md text-primary">Mensalistas</h2>
+<div class="flex items-center gap-sm w-full sm:w-auto">
+<div class="relative flex-grow sm:flex-grow-0">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full sm:w-64 bg-surface-container-high border-b-2 border-transparent focus:border-primary-container focus:ring-0 text-primary font-body-medium pl-10 pr-4 py-2 rounded-t-md transition-colors placeholder:text-on-surface-variant" placeholder="Buscar atleta..." type="text"/>
+</div>
+<button class="bg-surface-container-high p-2 rounded-md border border-outline-variant text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+</button>
+</div>
+</div>
+<!-- List Items -->
+<div class="flex flex-col">
+<!-- Item: Pago (Aesthetic Glass/Card) -->
+<div class="p-md border-b border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-md hover:bg-surface-container-highest/50 transition-colors">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg overflow-hidden border border-outline-variant bg-surface-container relative">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+<img alt="Jogador" class="w-full h-full object-cover relative z-0" data-alt="A mid-shot portrait of a confident amateur soccer player wearing a dark sports jersey. The lighting is dramatic, high-contrast, casting deep shadows against a dark slate background to emphasize athletic intensity. A subtle hint of neon green light spills from the left side, adding a modern, competitive edge. The overall aesthetic feels like a premium player card from a high-end sports video game." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANiju43iO_yL-SyzVbs-eXdwY_6fGL_HPVOuG0H7v8nM6tSWmw372e-l6iyrU-hhpqrIJlpddFoHcB4Vyj494e-2t2v0fP2CHrgZ2bx8okomSLd1ZtdrgzQ-wOxntW16Hax77ICXConl_AJoKa6X-DvM04jevsF8aQFFTBVL3gAxRsTwnKE8_e0L8dP9EW_AoKN9n_9p_xTr0KkjWSt9QCnQk6zpM3WgwrJZfyzuJavIDLp3y9Xg-Tl10n_-ksW9mmLueED4TKmU9m"/>
+<span class="absolute bottom-1 right-1 font-label-bold text-[10px] text-primary z-20">88</span>
+</div>
+<div>
+<h3 class="font-title-lg text-[18px] font-semibold text-primary">Lucas "Maestro" Silva</h3>
+<div class="flex items-center gap-2 mt-xs">
+<span class="bg-primary-container/10 text-primary-container border border-primary-container/20 font-label-bold text-[10px] uppercase px-2 py-[2px] rounded-full">Pago</span>
+<span class="font-body-medium text-[12px] text-on-surface-variant">em 05/10</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 w-full sm:w-auto mt-2 sm:mt-0 justify-end">
+<div class="font-body-large font-semibold text-primary mr-2">R$ 125,00</div>
+<button class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container-highest hover:text-primary transition-colors" title="Ver Recibo">
+<span class="material-symbols-outlined text-[20px]">receipt_long</span>
+</button>
+</div>
+</div>
+<!-- Item: Pendente (Actionable) -->
+<div class="p-md border-b border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-md border-l-4 border-l-tertiary-fixed-dim bg-surface-container-lowest hover:bg-surface-container-highest/30 transition-colors">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg overflow-hidden border border-outline-variant bg-surface-container relative">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+<img alt="Jogador" class="w-full h-full object-cover relative z-0" data-alt="A portrait of an amateur soccer player looking directly at the camera with a determined expression. The background is a sleek, dark slate texture. Sharp, high-key lighting accents his facial features, while a faint amber glow suggests a competitive atmosphere. Designed to look like a high-end digital sports trading card." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs4Zpu6XgFT8U1yuWPrgy7wCbZ1vXIW29XUP4eC98G-ub_3qvdiIxjlNDsuhKoHJnTSEe5iA5jQs6xEoXvQ-5J8jOG_Lw2Limfu_HshM4HRSArhM2B_VMhAjMTzAGHr_LoX6A_XqlMBbW9pZy54nraklgVahF3PRAqhPRmzVv192ggux-sXwyYGihPxbeQRPzxgfumkwPNekohFMty4N6Gw0YmZP_zvSXwJxZp4PlMaYlQQ5mfAf7RbISiTSqrApiiUJwWTryiTOp5"/>
+<span class="absolute bottom-1 right-1 font-label-bold text-[10px] text-primary z-20">82</span>
+</div>
+<div>
+<h3 class="font-title-lg text-[18px] font-semibold text-primary">Rafael "Trovão" Costa</h3>
+<div class="flex items-center gap-2 mt-xs">
+<span class="bg-tertiary-fixed-dim/10 text-tertiary-fixed-dim border border-tertiary-fixed-dim/20 font-label-bold text-[10px] uppercase px-2 py-[2px] rounded-full">Pendente</span>
+<span class="font-body-medium text-[12px] text-on-surface-variant">Vence 10/10</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 w-full sm:w-auto mt-2 sm:mt-0 justify-end">
+<button class="flex items-center justify-center w-10 h-10 rounded-full bg-[#25D366]/10 text-[#25D366] hover:bg-[#25D366]/20 transition-colors" title="Cobrar via WhatsApp">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</button>
+<button class="bg-surface-container-highest text-primary font-label-bold text-[12px] uppercase px-4 py-2 rounded-md border border-outline-variant hover:bg-primary-container hover:text-on-primary-fixed hover:border-primary-container transition-colors ml-2">
+                            Marcar Pago
+                        </button>
+<button class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container-highest hover:text-primary transition-colors" title="Mais opções">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Item: Atrasado (Urgent) -->
+<div class="p-md border-b border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-md border-l-4 border-l-error bg-error-container/5 hover:bg-error-container/10 transition-colors">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg overflow-hidden border border-error-container bg-surface-container relative">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10"></div>
+<img alt="Jogador" class="w-full h-full object-cover relative z-0" data-alt="A close-up action-oriented portrait of a male soccer player. He has a gritty, intense look. The lighting is harsh and moody, with stark shadows masking parts of his face. The background is completely dark, illuminated only by a subtle, pulsing red rim light that conveys urgency and high stakes. The image feels raw and highly polished, suitable for a dark-mode sports app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxP8lQ-Z2x_hL76o2H_S2npDsag9H7ZpzfX8yqkB7pLXwoSpjxvw7yTP1jCRhBMvn12-vzqlZ-TjgagogtZWGF_ubeEgcj6XbrU0Kjs418yEcSfM1jX_G9LHLMsUxFJV7Q9RYLmqAFXm56Qljn2P1Ve1jQoN1kCBwtsaDu7rJwqywubuK5mimuNmMWfmIyHjT-FHlF20bvZFD2Wib1pHWaE8k51T-3q9dgmGJIiX1y1nNrCocsN1CVFF8fAtiGmH4x9UaI-BCf8dIU"/>
+<span class="absolute top-1 left-1 text-error z-20">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+</span>
+</div>
+<div>
+<h3 class="font-title-lg text-[18px] font-semibold text-primary">Bruno "Muralha" Souza</h3>
+<div class="flex items-center gap-2 mt-xs">
+<span class="bg-error/10 text-error border border-error/20 font-label-bold text-[10px] uppercase px-2 py-[2px] rounded-full">Atrasado</span>
+<span class="font-body-medium text-[12px] text-error">5 dias</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 w-full sm:w-auto mt-2 sm:mt-0 justify-end">
+<button class="flex items-center justify-center w-10 h-10 rounded-full bg-[#25D366]/20 text-[#25D366] hover:bg-[#25D366]/30 border border-[#25D366]/50 transition-colors shadow-[0_0_10px_rgba(37,211,102,0.2)]" title="Cobrar Urgente via WhatsApp">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</button>
+<button class="bg-primary-container text-on-primary-fixed font-label-bold text-[12px] uppercase px-4 py-2 rounded-md hover:opacity-90 active:scale-95 transition-all ml-2 shadow-[0_0_15px_rgba(204,255,0,0.15)]">
+                            Marcar Pago
+                        </button>
+</div>
+</div>
+<!-- Item: Isento -->
+<div class="p-md border-b-0 border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-md hover:bg-surface-container-highest/50 transition-colors opacity-70">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg overflow-hidden border border-outline-variant bg-surface-container relative grayscale">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+<img alt="Jogador" class="w-full h-full object-cover relative z-0" data-alt="A portrait of an older, experienced amateur soccer player, perhaps a coach or long-standing organizer. The image has a desaturated, slightly muted color palette, fitting for a 'veteran' or 'exempt' status card. The lighting is soft but directional, highlighting facial textures against a completely black background. The mood is calm and authoritative within a premium sports context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACWssQTFHsjYwQkAb4pvj-Ik8qspCXkU0wTCIxMkIIe-MC45prnRcOOFHfAFOamD4gII041aKHllJrHJLCSZXliFNul2_CbvOcDcjnSDhWkuCLW_tyZnTsuNW--VMwSxr4UownXa3pLfZBbRN15iCXgZz3un3HkNTr83y5J2lvIhpdrZbLk4otQmM2k3Iz-lU3TKV2rZIdo9zpAhRnax-xQL3NEDhygSJ0Qjulq7snuT54dhVfAV17_u1apL9-UqH5mDKhP6FoF0E-"/>
+</div>
+<div>
+<h3 class="font-title-lg text-[18px] font-semibold text-on-surface-variant">Carlos "Presida" Mendes</h3>
+<div class="flex items-center gap-2 mt-xs">
+<span class="bg-surface-container-highest text-on-surface-variant border border-outline-variant font-label-bold text-[10px] uppercase px-2 py-[2px] rounded-full">Isento</span>
+<span class="font-body-medium text-[12px] text-on-surface-variant">Organizador</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 w-full sm:w-auto mt-2 sm:mt-0 justify-end">
+<div class="font-body-large font-semibold text-on-surface-variant mr-2">R$ 0,00</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-[#1E293B] dark:bg-[#1E293B] border-t border-[#334155] shadow-[0_-4px_16px_rgba(0,0,0,0.4)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-2 pb-safe md:hidden rounded-t-lg">
+<!-- Início -->
+<a class="flex flex-col items-center justify-center text-slate-400 opacity-60 hover:text-[#CCFF00] transition-colors active:scale-90 duration-150 w-16" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">home</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider">Início</span>
+</a>
+<!-- Partidas -->
+<a class="flex flex-col items-center justify-center text-slate-400 opacity-60 hover:text-[#CCFF00] transition-colors active:scale-90 duration-150 w-16" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">sports_soccer</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider">Partidas</span>
+</a>
+<!-- Grupos (Financeiro is contextual to a Group/Management, highlighting Grupos as closest semantic match) -->
+<a class="flex flex-col items-center justify-center text-[#CCFF00] bg-[#CCFF00]/10 rounded-xl px-3 py-1 hover:text-[#CCFF00] transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">groups</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider">Grupos</span>
+</a>
+<!-- Ranking -->
+<a class="flex flex-col items-center justify-center text-slate-400 opacity-60 hover:text-[#CCFF00] transition-colors active:scale-90 duration-150 w-16" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">leaderboard</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider">Ranking</span>
+</a>
+</nav>
+</body></html>

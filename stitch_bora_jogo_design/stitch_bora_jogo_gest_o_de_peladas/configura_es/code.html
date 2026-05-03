@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Configurações - Bora Jogo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#161e00",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#060e20",
+                        "surface-tint": "#abd600",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed-dim": "#abd600",
+                        "surface-bright": "#31394d",
+                        "on-secondary-fixed": "#23005c",
+                        "inverse-on-surface": "#283044",
+                        "tertiary-fixed-dim": "#eec200",
+                        "surface-container-high": "#222a3d",
+                        "outline-variant": "#444933",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "inverse-primary": "#506600",
+                        "surface-dim": "#0b1326",
+                        "on-surface": "#dae2fd",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "secondary-container": "#571bc1",
+                        "on-error": "#690005",
+                        "inverse-surface": "#dae2fd",
+                        "background": "#0b1326",
+                        "tertiary-fixed": "#ffe083",
+                        "tertiary": "#ffffff",
+                        "surface-variant": "#2d3449",
+                        "primary": "#ffffff",
+                        "on-tertiary-fixed": "#231b00",
+                        "surface-container-highest": "#2d3449",
+                        "secondary": "#d0bcff",
+                        "surface": "#0b1326",
+                        "primary-container": "#c3f400",
+                        "on-primary-fixed-variant": "#3c4d00",
+                        "tertiary-container": "#ffe083",
+                        "error": "#ffb4ab",
+                        "on-secondary-container": "#c4abff",
+                        "on-primary": "#283500",
+                        "on-background": "#dae2fd",
+                        "surface-container": "#171f33",
+                        "secondary-fixed": "#e9ddff",
+                        "on-tertiary-container": "#7a6200",
+                        "on-tertiary": "#3c2f00",
+                        "on-secondary": "#3c0091",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "on-surface-variant": "#c4c9ac",
+                        "on-primary-container": "#556d00",
+                        "surface-container-low": "#131b2e",
+                        "primary-fixed": "#c3f400",
+                        "outline": "#8e9379"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "base": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Lexend"],
+                        "display-lg": ["Lexend"],
+                        "body-medium": ["Inter"],
+                        "body-large": ["Inter"],
+                        "headline-md": ["Lexend"],
+                        "title-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-medium": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-large": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased">
+<!-- TopAppBar from JSON -->
+<header class="flex justify-between items-center w-full px-4 h-16 w-full top-0 bg-[#0F172A] dark:bg-[#0F172A] border-b border-[#334155] z-50 sticky">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-high flex items-center justify-center">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="A close-up portrait of an amateur soccer player looking determined. The lighting is cinematic, highlighting the player's face against a dark, moody background. The overall aesthetic is gritty, professional, and athletic, fitting a premium sports app in dark mode." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb6xxrjEyEdGsIKc42_mftDfmktT5aQL-UR369blCQxhVShMID2e33y5Os_v3BIYWmvE7DxLy-8M8zdyW3JIBjqT4338tanN1AN10r_IZGp0UqtMrWIjPs6_AawzVmG_l-KVPbyhc9b6RFUtMfY8dvbuBkNOT7Wdg1MP6sWNq6HCZM1mesRcTz4Konjxk0ijnlz1dBKeChq3pO9WhDqJ5rQfEmycG24NzH_BFA0piok31giup8AyUZz8IrcNLodGjK65Ermw2-k1Rc"/>
+</div>
+</div>
+<div class="font-['Lexend'] font-black text-[#CCFF00] uppercase italic text-lg tracking-tight">
+            Bora Jogo
+        </div>
+<button class="text-slate-400 hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-margin-mobile py-lg pb-xl">
+<!-- Page Title -->
+<div class="mb-lg">
+<h1 class="font-headline-md text-headline-md text-on-surface">Configurações</h1>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-xs">Gerencie sua conta e preferências do aplicativo.</p>
+</div>
+<!-- Section: Geral -->
+<section class="mb-lg">
+<h2 class="font-label-bold text-label-bold text-primary-container uppercase tracking-wider mb-sm px-sm">Geral</h2>
+<div class="bg-surface-container rounded-xl overflow-hidden flex flex-col">
+<!-- Item: Dados da Conta -->
+<button class="w-full flex items-center px-md py-md bg-transparent hover:bg-surface-container-high transition-colors border-b border-outline-variant/30 text-left">
+<span class="material-symbols-outlined text-on-surface-variant mr-md" data-icon="person">person</span>
+<span class="flex-1 font-body-large text-body-large text-on-surface">Dados da Conta</span>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</button>
+<!-- Item: Notificações -->
+<button class="w-full flex items-center px-md py-md bg-transparent hover:bg-surface-container-high transition-colors border-b border-outline-variant/30 text-left">
+<span class="material-symbols-outlined text-on-surface-variant mr-md" data-icon="notifications_active">notifications_active</span>
+<span class="flex-1 font-body-large text-body-large text-on-surface">Notificações</span>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</button>
+<!-- Item: Tema -->
+<button class="w-full flex items-center px-md py-md bg-transparent hover:bg-surface-container-high transition-colors border-b border-outline-variant/30 text-left">
+<span class="material-symbols-outlined text-on-surface-variant mr-md" data-icon="dark_mode">dark_mode</span>
+<span class="flex-1 font-body-large text-body-large text-on-surface">Tema (Claro/Escuro)</span>
+<div class="flex items-center text-on-surface-variant font-body-medium text-body-medium">
+                        Escuro
+                        <span class="material-symbols-outlined ml-sm" data-icon="chevron_right">chevron_right</span>
+</div>
+</button>
+<!-- Item: Privacidade -->
+<button class="w-full flex items-center px-md py-md bg-transparent hover:bg-surface-container-high transition-colors text-left">
+<span class="material-symbols-outlined text-on-surface-variant mr-md" data-icon="lock">lock</span>
+<span class="flex-1 font-body-large text-body-large text-on-surface">Privacidade</span>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Section: Organizador (Exclusive) -->
+<section class="mb-xl">
+<div class="flex items-center mb-sm px-sm gap-xs">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-sm" data-icon="shield_person" data-weight="fill">shield_person</span>
+<h2 class="font-label-bold text-label-bold text-tertiary-fixed-dim uppercase tracking-wider">Acesso Organizador</h2>
+</div>
+<div class="bg-surface-container rounded-xl overflow-hidden flex flex-col border border-tertiary-fixed-dim/20 shadow-[0_0_15px_rgba(238,194,0,0.05)] relative">
+<!-- Highlight line -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-tertiary-fixed-dim to-transparent"></div>
+<!-- Item: Regras de Ranking -->
+<button class="w-full flex items-center px-md py-md pl-lg bg-transparent hover:bg-surface-container-high transition-colors border-b border-outline-variant/30 text-left">
+<span class="material-symbols-outlined text-tertiary-fixed-dim mr-md" data-icon="leaderboard">leaderboard</span>
+<span class="flex-1 font-body-large text-body-large text-on-surface">Configurar Regras de Ranking</span>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</button>
+<!-- Item: Regras de Evolução -->
+<button class="w-full flex items-center px-md py-md pl-lg bg-transparent hover:bg-surface-container-high transition-colors border-b border-outline-variant/30 text-left">
+<span class="material-symbols-outlined text-tertiary-fixed-dim mr-md" data-icon="trending_up">trending_up</span>
+<span class="flex-1 font-body-large text-body-large text-on-surface">Regras de Evolução</span>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</button>
+<!-- Item: Pix Manual -->
+<button class="w-full flex items-center px-md py-md pl-lg bg-transparent hover:bg-surface-container-high transition-colors text-left">
+<span class="material-symbols-outlined text-tertiary-fixed-dim mr-md" data-icon="payments">payments</span>
+<span class="flex-1 font-body-large text-body-large text-on-surface">Configurar Pix Manual</span>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Danger Zone / Logout -->
+<section class="mt-xl pt-lg border-t border-outline-variant/20">
+<button class="w-full flex items-center justify-center gap-sm py-4 rounded-xl bg-error-container/10 border border-error/30 text-error font-label-bold text-label-bold uppercase tracking-wide hover:bg-error-container/20 active:scale-95 transition-all duration-200 min-h-[56px]">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                Sair da Conta
+            </button>
+</section>
+</main>
+<!-- BottomNavBar Suppressed deliberately based on Contextual State Logic (Task-Focused Sub-page) -->
+</body></html>

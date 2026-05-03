@@ -1,0 +1,10 @@
+class CreateGameUseCase {}
+class UpdateGameUseCase {}
+class GetGameByIdUseCase {}
+class ListGroupGamesUseCase {}
+class CancelPresenceUseCase {}
+class MoveToWaitingListUseCase {}
+class LaunchPlayerStatsUseCase {}
+class ReviewGameStatsUseCase {}
+class SaveDrawnTeamsUseCase {}
+class GetGameTeamsUseCase {}
