@@ -2940,6 +2940,152 @@ extend type JogadorSkills {
   """
   _id: ID! @fdc_generated(from: "JogadorSkills.id", purpose: ENTITY_ID)
 }
+extend type LocalPartida {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "LocalPartida", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `LocalPartida` table.
+  """
+  _count: Int! @fdc_generated(from: "LocalPartida.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `LocalPartida` table where the `bairro` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  bairro_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "LocalPartida.bairro", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `LocalPartida` table where the `cidade` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  cidade_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "LocalPartida.cidade", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `LocalPartida` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "LocalPartida.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `LocalPartida` table where the `endereco` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  endereco_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "LocalPartida.endereco", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `LocalPartida` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "LocalPartida.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `LocalPartida` table where the `latitude` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  latitude_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "LocalPartida.latitude", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `LocalPartida` table where the `longitude` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  longitude_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "LocalPartida.longitude", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `LocalPartida` table where the `nome` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nome_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "LocalPartida.nome", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `latitude` field in the `LocalPartida` table.
+  """
+  latitude_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "LocalPartida.latitude", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `longitude` field in the `LocalPartida` table.
+  """
+  longitude_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "LocalPartida.longitude", purpose: QUERY_SUM)
+  """
+  ✨ Average the `latitude` field in the `LocalPartida` table.
+  """
+  latitude_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "LocalPartida.latitude", purpose: QUERY_AVG)
+  """
+  ✨ Average the `longitude` field in the `LocalPartida` table.
+  """
+  longitude_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "LocalPartida.longitude", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `LocalPartida` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "LocalPartida.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `latitude` field in the `LocalPartida` table.
+  """
+  latitude_min: Float @fdc_generated(from: "LocalPartida.latitude", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `longitude` field in the `LocalPartida` table.
+  """
+  longitude_min: Float @fdc_generated(from: "LocalPartida.longitude", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `LocalPartida` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "LocalPartida.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `latitude` field in the `LocalPartida` table.
+  """
+  latitude_max: Float @fdc_generated(from: "LocalPartida.latitude", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `longitude` field in the `LocalPartida` table.
+  """
+  longitude_max: Float @fdc_generated(from: "LocalPartida.longitude", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "LocalPartida.id", purpose: ENTITY_ID)
+}
 extend type Notificacao {
   """
   Implicit metadata field that cannot be written. It provides extra information about query results.
@@ -3806,6 +3952,82 @@ extend type Partida {
   """
   _id: ID! @fdc_generated(from: "Partida.id", purpose: ENTITY_ID)
 }
+extend type PartidaBadge {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "PartidaBadge", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `PartidaBadge` table.
+  """
+  _count: Int! @fdc_generated(from: "PartidaBadge.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaBadge` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaBadge.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaBadge` table where the `destaque` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  destaque_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaBadge.destaque", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaBadge` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaBadge.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaBadge` table where the `partidaId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  partidaId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaBadge.partidaId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaBadge` table where the `texto` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  texto_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaBadge.texto", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaBadge` table where the `tipo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  tipo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaBadge.tipo", purpose: QUERY_COUNT)
+  """
+  ✨ Minimum of the `createdAt` field in the `PartidaBadge` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "PartidaBadge.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `PartidaBadge` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "PartidaBadge.createdAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "PartidaBadge.id", purpose: ENTITY_ID)
+}
 extend type PartidaJogador {
   """
   Implicit metadata field that cannot be written. It provides extra information about query results.
@@ -3950,6 +4172,380 @@ extend type PartidaJogador {
   A generated field that is used for caching results in SDKs.
   """
   _id: ID! @fdc_generated(from: "PartidaJogador.partidaId,usuarioId", purpose: ENTITY_ID)
+}
+extend type PartidaPublica {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "PartidaPublica", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table.
+  """
+  _count: Int! @fdc_generated(from: "PartidaPublica.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `avaliacao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  avaliacao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.avaliacao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `dataHoraFim` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  dataHoraFim_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.dataHoraFim", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `dataHoraInicio` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  dataHoraInicio_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.dataHoraInicio", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `descricao` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  descricao_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.descricao", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `destaque` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  destaque_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.destaque", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `distanciaKmMock` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  distanciaKmMock_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.distanciaKmMock", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `grupoId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  grupoId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.grupoId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `localId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  localId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.localId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `nivelTecnico` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  nivelTecnico_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.nivelTecnico", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `patrocinada` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  patrocinada_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.patrocinada", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `periodo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  periodo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.periodo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `permiteEntradaDireta` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  permiteEntradaDireta_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.permiteEntradaDireta", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `status` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  status_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.status", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `tipoPartida` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  tipoPartida_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.tipoPartida", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `tipoPiso` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  tipoPiso_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.tipoPiso", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `titulo` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  titulo_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.titulo", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `vagasOcupadas` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  vagasOcupadas_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.vagasOcupadas", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `vagasTotais` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  vagasTotais_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.vagasTotais", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PartidaPublica` table where the `valorPorJogador` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  valorPorJogador_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica.valorPorJogador", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `avaliacao` field in the `PartidaPublica` table.
+  """
+  avaliacao_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "PartidaPublica.avaliacao", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `distanciaKmMock` field in the `PartidaPublica` table.
+  """
+  distanciaKmMock_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "PartidaPublica.distanciaKmMock", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `vagasOcupadas` field in the `PartidaPublica` table.
+  """
+  vagasOcupadas_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "PartidaPublica.vagasOcupadas", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `vagasTotais` field in the `PartidaPublica` table.
+  """
+  vagasTotais_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "PartidaPublica.vagasTotais", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `valorPorJogador` field in the `PartidaPublica` table.
+  """
+  valorPorJogador_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "PartidaPublica.valorPorJogador", purpose: QUERY_SUM)
+  """
+  ✨ Average the `avaliacao` field in the `PartidaPublica` table.
+  """
+  avaliacao_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "PartidaPublica.avaliacao", purpose: QUERY_AVG)
+  """
+  ✨ Average the `distanciaKmMock` field in the `PartidaPublica` table.
+  """
+  distanciaKmMock_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "PartidaPublica.distanciaKmMock", purpose: QUERY_AVG)
+  """
+  ✨ Average the `vagasOcupadas` field in the `PartidaPublica` table.
+  """
+  vagasOcupadas_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "PartidaPublica.vagasOcupadas", purpose: QUERY_AVG)
+  """
+  ✨ Average the `vagasTotais` field in the `PartidaPublica` table.
+  """
+  vagasTotais_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "PartidaPublica.vagasTotais", purpose: QUERY_AVG)
+  """
+  ✨ Average the `valorPorJogador` field in the `PartidaPublica` table.
+  """
+  valorPorJogador_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "PartidaPublica.valorPorJogador", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `avaliacao` field in the `PartidaPublica` table.
+  """
+  avaliacao_min: Float @fdc_generated(from: "PartidaPublica.avaliacao", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `createdAt` field in the `PartidaPublica` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "PartidaPublica.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `dataHoraFim` field in the `PartidaPublica` table.
+  """
+  dataHoraFim_min: Timestamp @fdc_generated(from: "PartidaPublica.dataHoraFim", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `dataHoraInicio` field in the `PartidaPublica` table.
+  """
+  dataHoraInicio_min: Timestamp @fdc_generated(from: "PartidaPublica.dataHoraInicio", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `distanciaKmMock` field in the `PartidaPublica` table.
+  """
+  distanciaKmMock_min: Float @fdc_generated(from: "PartidaPublica.distanciaKmMock", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `PartidaPublica` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "PartidaPublica.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `vagasOcupadas` field in the `PartidaPublica` table.
+  """
+  vagasOcupadas_min: Int @fdc_generated(from: "PartidaPublica.vagasOcupadas", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `vagasTotais` field in the `PartidaPublica` table.
+  """
+  vagasTotais_min: Int @fdc_generated(from: "PartidaPublica.vagasTotais", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `valorPorJogador` field in the `PartidaPublica` table.
+  """
+  valorPorJogador_min: Float @fdc_generated(from: "PartidaPublica.valorPorJogador", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `avaliacao` field in the `PartidaPublica` table.
+  """
+  avaliacao_max: Float @fdc_generated(from: "PartidaPublica.avaliacao", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `createdAt` field in the `PartidaPublica` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "PartidaPublica.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `dataHoraFim` field in the `PartidaPublica` table.
+  """
+  dataHoraFim_max: Timestamp @fdc_generated(from: "PartidaPublica.dataHoraFim", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `dataHoraInicio` field in the `PartidaPublica` table.
+  """
+  dataHoraInicio_max: Timestamp @fdc_generated(from: "PartidaPublica.dataHoraInicio", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `distanciaKmMock` field in the `PartidaPublica` table.
+  """
+  distanciaKmMock_max: Float @fdc_generated(from: "PartidaPublica.distanciaKmMock", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `PartidaPublica` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "PartidaPublica.updatedAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `vagasOcupadas` field in the `PartidaPublica` table.
+  """
+  vagasOcupadas_max: Int @fdc_generated(from: "PartidaPublica.vagasOcupadas", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `vagasTotais` field in the `PartidaPublica` table.
+  """
+  vagasTotais_max: Int @fdc_generated(from: "PartidaPublica.vagasTotais", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `valorPorJogador` field in the `PartidaPublica` table.
+  """
+  valorPorJogador_max: Float @fdc_generated(from: "PartidaPublica.valorPorJogador", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "PartidaPublica.id", purpose: ENTITY_ID)
 }
 extend type SolicitacaoEntrada {
   """

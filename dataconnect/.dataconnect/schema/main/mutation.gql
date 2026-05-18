@@ -90,6 +90,15 @@ extend type Mutation {
     data: JogadorSkills_Data!
   ): JogadorSkills_KeyOutput! @fdc_generated(from: "JogadorSkills", purpose: INSERT_SINGLE)
   """
+  ✨ Insert a single `LocalPartida` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  localPartida_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: LocalPartida_Data!
+  ): LocalPartida_KeyOutput! @fdc_generated(from: "LocalPartida", purpose: INSERT_SINGLE)
+  """
   ✨ Insert a single `Notificacao` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
   """
   notificacao_insert(
@@ -117,6 +126,15 @@ extend type Mutation {
     data: Partida_Data!
   ): Partida_KeyOutput! @fdc_generated(from: "Partida", purpose: INSERT_SINGLE)
   """
+  ✨ Insert a single `PartidaBadge` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  partidaBadge_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: PartidaBadge_Data!
+  ): PartidaBadge_KeyOutput! @fdc_generated(from: "PartidaBadge", purpose: INSERT_SINGLE)
+  """
   ✨ Insert a single `PartidaJogador` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
   """
   partidaJogador_insert(
@@ -125,6 +143,15 @@ extend type Mutation {
     """
     data: PartidaJogador_Data!
   ): PartidaJogador_KeyOutput! @fdc_generated(from: "PartidaJogador", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `PartidaPublica` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  partidaPublica_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: PartidaPublica_Data!
+  ): PartidaPublica_KeyOutput! @fdc_generated(from: "PartidaPublica", purpose: INSERT_SINGLE)
   """
   ✨ Insert a single `SolicitacaoEntrada` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
   """
@@ -252,6 +279,15 @@ extend type Mutation {
     data: [JogadorSkills_Data!]!
   ): [JogadorSkills_KeyOutput!]! @fdc_generated(from: "JogadorSkills", purpose: INSERT_MULTIPLE)
   """
+  ✨ Insert `LocalPartida` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  localPartida_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [LocalPartida_Data!]!
+  ): [LocalPartida_KeyOutput!]! @fdc_generated(from: "LocalPartida", purpose: INSERT_MULTIPLE)
+  """
   ✨ Insert `Notificacao` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
   """
   notificacao_insertMany(
@@ -279,6 +315,15 @@ extend type Mutation {
     data: [Partida_Data!]!
   ): [Partida_KeyOutput!]! @fdc_generated(from: "Partida", purpose: INSERT_MULTIPLE)
   """
+  ✨ Insert `PartidaBadge` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  partidaBadge_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [PartidaBadge_Data!]!
+  ): [PartidaBadge_KeyOutput!]! @fdc_generated(from: "PartidaBadge", purpose: INSERT_MULTIPLE)
+  """
   ✨ Insert `PartidaJogador` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
   """
   partidaJogador_insertMany(
@@ -287,6 +332,15 @@ extend type Mutation {
     """
     data: [PartidaJogador_Data!]!
   ): [PartidaJogador_KeyOutput!]! @fdc_generated(from: "PartidaJogador", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `PartidaPublica` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  partidaPublica_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [PartidaPublica_Data!]!
+  ): [PartidaPublica_KeyOutput!]! @fdc_generated(from: "PartidaPublica", purpose: INSERT_MULTIPLE)
   """
   ✨ Insert `SolicitacaoEntrada` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
   """
@@ -414,6 +468,15 @@ extend type Mutation {
     data: JogadorSkills_Data!
   ): JogadorSkills_KeyOutput! @fdc_generated(from: "JogadorSkills", purpose: UPSERT_SINGLE)
   """
+  ✨ Insert or update a single `LocalPartida` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `LocalPartida`.
+  """
+  localPartida_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: LocalPartida_Data!
+  ): LocalPartida_KeyOutput! @fdc_generated(from: "LocalPartida", purpose: UPSERT_SINGLE)
+  """
   ✨ Insert or update a single `Notificacao` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Notificacao`.
   """
   notificacao_upsert(
@@ -441,6 +504,15 @@ extend type Mutation {
     data: Partida_Data!
   ): Partida_KeyOutput! @fdc_generated(from: "Partida", purpose: UPSERT_SINGLE)
   """
+  ✨ Insert or update a single `PartidaBadge` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `PartidaBadge`.
+  """
+  partidaBadge_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: PartidaBadge_Data!
+  ): PartidaBadge_KeyOutput! @fdc_generated(from: "PartidaBadge", purpose: UPSERT_SINGLE)
+  """
   ✨ Insert or update a single `PartidaJogador` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `PartidaJogador`.
   """
   partidaJogador_upsert(
@@ -449,6 +521,15 @@ extend type Mutation {
     """
     data: PartidaJogador_Data!
   ): PartidaJogador_KeyOutput! @fdc_generated(from: "PartidaJogador", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `PartidaPublica` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `PartidaPublica`.
+  """
+  partidaPublica_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: PartidaPublica_Data!
+  ): PartidaPublica_KeyOutput! @fdc_generated(from: "PartidaPublica", purpose: UPSERT_SINGLE)
   """
   ✨ Insert or update a single `SolicitacaoEntrada` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `SolicitacaoEntrada`.
   """
@@ -576,6 +657,15 @@ extend type Mutation {
     data: [JogadorSkills_Data!]!
   ): [JogadorSkills_KeyOutput!]! @fdc_generated(from: "JogadorSkills", purpose: UPSERT_MULTIPLE)
   """
+  ✨ Insert or update `LocalPartida` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `LocalPartida`.
+  """
+  localPartida_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [LocalPartida_Data!]!
+  ): [LocalPartida_KeyOutput!]! @fdc_generated(from: "LocalPartida", purpose: UPSERT_MULTIPLE)
+  """
   ✨ Insert or update `Notificacao` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Notificacao`.
   """
   notificacao_upsertMany(
@@ -603,6 +693,15 @@ extend type Mutation {
     data: [Partida_Data!]!
   ): [Partida_KeyOutput!]! @fdc_generated(from: "Partida", purpose: UPSERT_MULTIPLE)
   """
+  ✨ Insert or update `PartidaBadge` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `PartidaBadge`.
+  """
+  partidaBadge_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [PartidaBadge_Data!]!
+  ): [PartidaBadge_KeyOutput!]! @fdc_generated(from: "PartidaBadge", purpose: UPSERT_MULTIPLE)
+  """
   ✨ Insert or update `PartidaJogador` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `PartidaJogador`.
   """
   partidaJogador_upsertMany(
@@ -611,6 +710,15 @@ extend type Mutation {
     """
     data: [PartidaJogador_Data!]!
   ): [PartidaJogador_KeyOutput!]! @fdc_generated(from: "PartidaJogador", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `PartidaPublica` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `PartidaPublica`.
+  """
+  partidaPublica_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [PartidaPublica_Data!]!
+  ): [PartidaPublica_KeyOutput!]! @fdc_generated(from: "PartidaPublica", purpose: UPSERT_MULTIPLE)
   """
   ✨ Insert or update `SolicitacaoEntrada` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `SolicitacaoEntrada`.
   """
@@ -928,6 +1036,35 @@ extend type Mutation {
     data: JogadorSkills_Data!
   ): JogadorSkills_KeyOutput @fdc_generated(from: "JogadorSkills", purpose: UPDATE_SINGLE)
   """
+  ✨ Update a single `LocalPartida` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `LocalPartida` or `null` if not found.
+  """
+  localPartida_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: LocalPartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: LocalPartida_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: LocalPartida_Data!
+  ): LocalPartida_KeyOutput @fdc_generated(from: "LocalPartida", purpose: UPDATE_SINGLE)
+  """
   ✨ Update a single `Notificacao` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Notificacao` or `null` if not found.
   """
   notificacao_update(
@@ -1015,6 +1152,35 @@ extend type Mutation {
     data: Partida_Data!
   ): Partida_KeyOutput @fdc_generated(from: "Partida", purpose: UPDATE_SINGLE)
   """
+  ✨ Update a single `PartidaBadge` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `PartidaBadge` or `null` if not found.
+  """
+  partidaBadge_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: PartidaBadge_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PartidaBadge_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: PartidaBadge_Data!
+  ): PartidaBadge_KeyOutput @fdc_generated(from: "PartidaBadge", purpose: UPDATE_SINGLE)
+  """
   ✨ Update a single `PartidaJogador` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `PartidaJogador` or `null` if not found.
   """
   partidaJogador_update(
@@ -1033,6 +1199,35 @@ extend type Mutation {
     """
     data: PartidaJogador_Data!
   ): PartidaJogador_KeyOutput @fdc_generated(from: "PartidaJogador", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `PartidaPublica` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `PartidaPublica` or `null` if not found.
+  """
+  partidaPublica_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: PartidaPublica_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PartidaPublica_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: PartidaPublica_Data!
+  ): PartidaPublica_KeyOutput @fdc_generated(from: "PartidaPublica", purpose: UPDATE_SINGLE)
   """
   ✨ Update a single `SolicitacaoEntrada` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `SolicitacaoEntrada` or `null` if not found.
   """
@@ -1330,6 +1525,25 @@ extend type Mutation {
     data: JogadorSkills_Data!
   ): Int! @fdc_generated(from: "JogadorSkills", purpose: UPDATE_MULTIPLE)
   """
+  ✨ Update `LocalPartida` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  localPartida_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: LocalPartida_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: LocalPartida_Data!
+  ): Int! @fdc_generated(from: "LocalPartida", purpose: UPDATE_MULTIPLE)
+  """
   ✨ Update `Notificacao` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
   """
   notificacao_updateMany(
@@ -1387,6 +1601,25 @@ extend type Mutation {
     data: Partida_Data!
   ): Int! @fdc_generated(from: "Partida", purpose: UPDATE_MULTIPLE)
   """
+  ✨ Update `PartidaBadge` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  partidaBadge_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: PartidaBadge_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: PartidaBadge_Data!
+  ): Int! @fdc_generated(from: "PartidaBadge", purpose: UPDATE_MULTIPLE)
+  """
   ✨ Update `PartidaJogador` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
   """
   partidaJogador_updateMany(
@@ -1405,6 +1638,25 @@ extend type Mutation {
     """
     data: PartidaJogador_Data!
   ): Int! @fdc_generated(from: "PartidaJogador", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `PartidaPublica` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  partidaPublica_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: PartidaPublica_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: PartidaPublica_Data!
+  ): Int! @fdc_generated(from: "PartidaPublica", purpose: UPDATE_MULTIPLE)
   """
   ✨ Update `SolicitacaoEntrada` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
   """
@@ -1712,6 +1964,30 @@ extend type Mutation {
     first: JogadorSkills_FirstRow
   ): JogadorSkills_KeyOutput @fdc_generated(from: "JogadorSkills", purpose: DELETE_SINGLE)
   """
+  ✨ Delete a single `LocalPartida` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  localPartida_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: LocalPartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: LocalPartida_FirstRow
+  ): LocalPartida_KeyOutput @fdc_generated(from: "LocalPartida", purpose: DELETE_SINGLE)
+  """
   ✨ Delete a single `Notificacao` based on `id`, `key` or `first` and return its key (or `null` if not found).
   """
   notificacao_delete(
@@ -1784,6 +2060,30 @@ extend type Mutation {
     first: Partida_FirstRow
   ): Partida_KeyOutput @fdc_generated(from: "Partida", purpose: DELETE_SINGLE)
   """
+  ✨ Delete a single `PartidaBadge` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  partidaBadge_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: PartidaBadge_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PartidaBadge_FirstRow
+  ): PartidaBadge_KeyOutput @fdc_generated(from: "PartidaBadge", purpose: DELETE_SINGLE)
+  """
   ✨ Delete a single `PartidaJogador` based on `id`, `key` or `first` and return its key (or `null` if not found).
   """
   partidaJogador_delete(
@@ -1797,6 +2097,30 @@ extend type Mutation {
     """
     first: PartidaJogador_FirstRow
   ): PartidaJogador_KeyOutput @fdc_generated(from: "PartidaJogador", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `PartidaPublica` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  partidaPublica_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: PartidaPublica_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PartidaPublica_FirstRow
+  ): PartidaPublica_KeyOutput @fdc_generated(from: "PartidaPublica", purpose: DELETE_SINGLE)
   """
   ✨ Delete a single `SolicitacaoEntrada` based on `id`, `key` or `first` and return its key (or `null` if not found).
   """
@@ -2024,6 +2348,20 @@ extend type Mutation {
     all: Boolean = false
   ): Int! @fdc_generated(from: "JogadorSkills", purpose: DELETE_MULTIPLE)
   """
+  ✨ Delete `LocalPartida` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  localPartida_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: LocalPartida_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "LocalPartida", purpose: DELETE_MULTIPLE)
+  """
   ✨ Delete `Notificacao` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
   """
   notificacao_deleteMany(
@@ -2066,6 +2404,20 @@ extend type Mutation {
     all: Boolean = false
   ): Int! @fdc_generated(from: "Partida", purpose: DELETE_MULTIPLE)
   """
+  ✨ Delete `PartidaBadge` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  partidaBadge_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: PartidaBadge_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaBadge", purpose: DELETE_MULTIPLE)
+  """
   ✨ Delete `PartidaJogador` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
   """
   partidaJogador_deleteMany(
@@ -2079,6 +2431,20 @@ extend type Mutation {
     """
     all: Boolean = false
   ): Int! @fdc_generated(from: "PartidaJogador", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `PartidaPublica` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  partidaPublica_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: PartidaPublica_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "PartidaPublica", purpose: DELETE_MULTIPLE)
   """
   ✨ Delete `SolicitacaoEntrada` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
   """

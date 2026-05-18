@@ -108,19 +108,19 @@
       min-height: max(884px, 100dvh);
     }
   </style>
-  </head>
-<body class="antialiased min-h-screen flex flex-col">
+</head>
+<body class="antialiased min-h-screen flex flex-col bg-background text-on-surface font-body-medium">
 <!-- TopAppBar Component (from JSON) -->
-<header class="bg-slate-950 flex justify-between items-center w-full px-4 h-16 border-b border-slate-800 shadow-none sticky top-0 z-50">
+<header class="bg-surface-container-lowest flex justify-between items-center w-full px-margin-mobile h-16 border-b border-outline-variant shadow-none sticky top-0 z-50">
 <div class="flex items-center gap-3">
 <button class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant hover:opacity-80 transition-opacity">
-<img alt="User Profile" class="w-full h-full object-cover" data-alt="A close-up portrait of a young athletic person looking determined. The lighting is cinematic, casting a soft glow on their face against a dark, moody background. This image fits a premium sports aesthetic, utilizing high contrast and deep shadows to convey intensity. The color palette is subtle, allowing the subject's features to stand out in a dark-mode UI context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpKi-hdw32icgetepf_JVCxlepfutAM3ildPInxszwB0rtGGI2XcQH2orIrEEZYNoaAyvsJyNs0qo4kNksmnM8FYZEmiRA4Ty6E9u_AwgUl45CqLcheYOlyyKf_OVDyxY9BpBMoAsGIY9FXMqT2032gmc0h-6zmcnO7wMjK3zRLV1gWva1f_Tx_1eCf4i3WtFwFsyFGUv7rII8fo9s7M713emeX7Pp1nLjzS0zuW9LiYX6FV4sLpROBCYUGdaRdVhGfbUZmMvjDCNh"/>
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpKi-hdw32icgetepf_JVCxlepfutAM3ildPInxszwB0rtGGI2XcQH2orIrEEZYNoaAyvsJyNs0qo4kNksmnM8FYZEmiRA4Ty6E9u_AwgUl45CqLcheYOlyyKf_OVDyxY9BpBMoAsGIY9FXMqT2032gmc0h-6zmcnO7wMjK3zRLV1gWva1f_Tx_1eCf4i3WtFwFsyFGUv7rII8fo9s7M713emeX7Pp1nLjzS0zuW9LiYX6FV4sLpROBCYUGdaRdVhGfbUZmMvjDCNh"/>
 </button>
 </div>
-<h1 class="font-['Lexend'] font-bold tracking-tight text-xl font-black italic text-[#CCFF00]">
-            Bora Jogo
-        </h1>
-<button class="w-10 h-10 flex items-center justify-center rounded-full hover:opacity-80 transition-opacity text-[#CCFF00]">
+<h1 class="font-display-lg font-black italic text-primary-fixed uppercase text-lg tracking-tighter">
+        Bora Jogo
+    </h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors text-primary-fixed">
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">notifications</span>
 </button>
 </header>
@@ -130,78 +130,76 @@
 <h2 class="font-headline-md text-headline-md text-on-surface">Notificações</h2>
 </div>
 <!-- Notifications List -->
-<div class="flex flex-col gap-sm">
-<!-- Notification Item: Cartinha Evoluiu (Neon Green) -->
-<div class="flex gap-4 p-4 bg-surface-container rounded-xl border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
-<div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-[#CCFF00]/10 border border-[#CCFF00]/20">
-<span class="material-symbols-outlined text-[#CCFF00]">bolt</span>
+<div class="flex flex-col gap-sm"><!-- Notification Item: Cartinha Evoluiu -->
+<div class="flex gap-md p-md bg-surface-container rounded-lg border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-primary-fixed/10 border border-primary-fixed/20">
+<span class="material-symbols-outlined text-primary-fixed">bolt</span>
 </div>
 <div class="flex-grow">
-<div class="flex justify-between items-start gap-2">
+<div class="flex justify-between items-start gap-sm">
 <h3 class="font-title-lg text-title-lg text-on-surface">Sua cartinha evoluiu!</h3>
-<span class="font-label-bold text-label-bold text-on-surface-variant flex-shrink-0 mt-1">5 min</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant mt-1">5 min</span>
 </div>
-<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">Seus atributos de passe e finalização aumentaram após o último jogo.</p>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-xs">Seus atributos de passe e finalização aumentaram após o último jogo.</p>
 </div>
 </div>
-<!-- Notification Item: Pagamento Pendente (Yellow) -->
-<div class="flex gap-4 p-4 bg-surface-container rounded-xl border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
+<!-- Notification Item: Pagamento Pendente -->
+<div class="flex gap-md p-md bg-surface-container rounded-lg border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
 <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-tertiary-fixed-dim/10 border border-tertiary-fixed-dim/20">
 <span class="material-symbols-outlined text-tertiary-fixed-dim">payments</span>
 </div>
 <div class="flex-grow">
-<div class="flex justify-between items-start gap-2">
+<div class="flex justify-between items-start gap-sm">
 <h3 class="font-title-lg text-title-lg text-on-surface">Pagamento pendente</h3>
-<span class="font-label-bold text-label-bold text-on-surface-variant flex-shrink-0 mt-1">2 h</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant mt-1">2 h</span>
 </div>
-<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">A mensalidade do grupo 'Amigos da Vila' vence amanhã.</p>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-xs">A mensalidade do grupo 'Amigos da Vila' vence amanhã.</p>
 </div>
 </div>
-<!-- Notification Item: Novo sorteio de times (Secondary/Purple mapping to requested 'Blue' in theme) -->
-<div class="flex gap-4 p-4 bg-surface-container rounded-xl border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
-<div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-secondary/10 border border-secondary/20">
-<span class="material-symbols-outlined text-secondary">group_add</span>
+<!-- Notification Item: Novo sorteio -->
+<div class="flex gap-md p-md bg-surface-container rounded-lg border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-secondary-fixed-dim/10 border border-secondary-fixed-dim/20">
+<span class="material-symbols-outlined text-secondary-fixed-dim">group_add</span>
 </div>
 <div class="flex-grow">
-<div class="flex justify-between items-start gap-2">
+<div class="flex justify-between items-start gap-sm">
 <h3 class="font-title-lg text-title-lg text-on-surface">Novo sorteio de times</h3>
-<span class="font-label-bold text-label-bold text-on-surface-variant flex-shrink-0 mt-1">1 d</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant mt-1">1 d</span>
 </div>
-<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">Os times para a pelada de quinta-feira já foram sorteados. Confira seu time!</p>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-xs">Os times para a pelada de quinta-feira já foram sorteados. Confira seu time!</p>
 </div>
 </div>
-<!-- Notification Item: Solicitação aprovada (Green) -->
-<div class="flex gap-4 p-4 bg-surface-container rounded-xl border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
+<!-- Notification Item: Solicitação aprovada -->
+<div class="flex gap-md p-md bg-surface-container rounded-lg border border-outline-variant/30 card-glow hover:bg-surface-container-high transition-colors cursor-pointer">
 <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-primary-fixed/10 border border-primary-fixed/20">
 <span class="material-symbols-outlined text-primary-fixed">check_circle</span>
 </div>
 <div class="flex-grow">
-<div class="flex justify-between items-start gap-2">
+<div class="flex justify-between items-start gap-sm">
 <h3 class="font-title-lg text-title-lg text-on-surface">Solicitação de entrada aprovada</h3>
-<span class="font-label-bold text-label-bold text-on-surface-variant flex-shrink-0 mt-1">2 d</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant mt-1">2 d</span>
 </div>
-<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">Você foi aceito no grupo 'Panteras FC'. Bem-vindo ao elenco!</p>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-xs">Você foi aceito no grupo 'Panteras FC'. Bem-vindo ao elenco!</p>
 </div>
 </div>
-<!-- Older notifications divider (optional UX enhancement) -->
-<div class="flex items-center gap-4 py-sm mt-md">
+<!-- Divider -->
+<div class="flex items-center gap-md py-sm mt-md">
 <div class="h-px bg-outline-variant flex-grow"></div>
 <span class="font-label-bold text-label-bold text-outline uppercase tracking-wider">Anteriores</span>
 <div class="h-px bg-outline-variant flex-grow"></div>
 </div>
-<!-- Older Notification Example -->
-<div class="flex gap-4 p-4 bg-surface-container-low rounded-xl border border-transparent opacity-75 hover:opacity-100 transition-opacity cursor-pointer">
+<!-- Older Notification -->
+<div class="flex gap-md p-md bg-surface-container-low rounded-lg border border-transparent opacity-60 hover:opacity-100 transition-opacity cursor-pointer">
 <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-surface-container-highest">
 <span class="material-symbols-outlined text-on-surface-variant">sports_soccer</span>
 </div>
 <div class="flex-grow">
-<div class="flex justify-between items-start gap-2">
+<div class="flex justify-between items-start gap-sm">
 <h3 class="font-title-lg text-title-lg text-on-surface">Fim de jogo</h3>
-<span class="font-label-bold text-label-bold text-on-surface-variant flex-shrink-0 mt-1">1 sem</span>
+<span class="font-label-bold text-label-bold text-on-surface-variant mt-1">1 sem</span>
 </div>
-<p class="font-body-medium text-body-medium text-on-surface-variant mt-1">Avalie os jogadores da última partida para atualizar o ranking.</p>
+<p class="font-body-medium text-body-medium text-on-surface-variant mt-xs">Avalie os jogadores da última partida para atualizar o ranking.</p>
 </div>
-</div>
-</div>
+</div></div>
 </main>
 </body></html>

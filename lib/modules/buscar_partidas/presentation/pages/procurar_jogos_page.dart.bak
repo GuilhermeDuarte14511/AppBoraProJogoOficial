@@ -1,0 +1,86 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
+import '../providers/buscar_partidas_providers.dart';
+import '../widgets/search_games_header.dart';
+import '../widgets/partida_publica_card.dart';
+
+class ProcurarJogosPage extends ConsumerWidget {
+  const ProcurarJogosPage({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final state = ref.watch(buscarPartidasControllerProvider);
+    final controller = ref.read(buscarPartidasControllerProvider.notifier);
+
+    return Scaffold(
+      backgroundColor: const Color(0xFF07111F),
+      body: SafeArea(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const SearchGamesHeader(),
+            
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Text('Procurar', style: TextStyle(color: Colors.white, fontSize: 32, fontWeight: FontWeight.bold)),
+                  const Text('Jogos', style: TextStyle(color: Color(0xFFB7FF00), fontSize: 32, fontWeight: FontWeight.bold)),
+                  const SizedBox(height: 8),
+                  const Text('Encontre partidas perto de você', style: TextStyle(color: Colors.white54, fontSize: 14)),
+                  const SizedBox(height: 16),
+                  
+                  // FAKE SEARCH INPUT
+                  GestureDetector(
+                    onTap: controller.openFilters,
+                    child: Container(
+                      padding: const EdgeInsets.all(16),
+                      decoration: BoxDecoration(
+                        color: const Color(0xFF192238),
+                        borderRadius: BorderRadius.circular(16),
+                      ),
+                      child: Row(
+                        children: const [
+                          Icon(Icons.search, color: Colors.white54),
+                          SizedBox(width: 12),
+                          Text('Buscar por bairro, arena ou nome.', style: TextStyle(color: Colors.white54)),
+                        ],
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 16),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      const Text('Resultados', style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold)),
+                      TextButton(
+                        onPressed: () => context.push('/buscar/resultados'),
+                        child: const Text('Ver todos', style: TextStyle(color: Color(0xFFB7FF00))),
+                      )
+                    ],
+                  ),
+                ],
+              ),
+            ),
+            
+            Expanded(
+              child: state.isLoading
+                ? const Center(child: CircularProgressIndicator(color: Color(0xFFB7FF00)))
+                : state.vazio
+                  ? const Center(child: Text('Nenhuma partida encontrada.', style: TextStyle(color: Colors.white54)))
+                  : ListView.builder(
+                      padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
+                      itemCount: state.partidas.length,
+                      itemBuilder: (context, index) {
+                        return PartidaPublicaCard(partida: state.partidas[index]);
+                      },
+                    ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

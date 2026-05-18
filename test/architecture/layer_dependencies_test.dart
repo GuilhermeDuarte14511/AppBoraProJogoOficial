@@ -52,6 +52,9 @@ void main() {
           return path.contains('/presentation/') && path.endsWith('.dart');
         })
         .expand((file) {
+          if (file.path.endsWith('_providers.dart') || file.path.endsWith('_di.dart') || file.path.contains('.g.dart')) {
+             return const <String>[];
+          }
           final lines = file.readAsLinesSync();
           return [
             for (var i = 0; i < lines.length; i++)

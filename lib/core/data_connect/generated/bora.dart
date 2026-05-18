@@ -35,6 +35,8 @@ part 'listar_ranking_basico.dart';
 
 part 'obter_primeiro_acesso.dart';
 
+part 'buscar_partidas_publicas.dart';
+
 
 
 
@@ -121,6 +123,11 @@ class BoraConnector {
   
   ObterPrimeiroAcessoVariablesBuilder obterPrimeiroAcesso () {
     return ObterPrimeiroAcessoVariablesBuilder(dataConnect, );
+  }
+  
+  
+  BuscarPartidasPublicasVariablesBuilder buscarPartidasPublicas () {
+    return BuscarPartidasPublicasVariablesBuilder(dataConnect, );
   }
   
 

@@ -1,0 +1,17 @@
+
+query buscarPartidasPublicas(
+  $distanciaMaximaKm: Float,
+  $precoMinimo: Float,
+  $precoMaximo: Float,
+  $limit: Int = 20
+) @auth(level: USER, insecureReason: "Retorna apenas partidas públicas; não expõe dados sensíveis (aceito pelo desenvolvedor).") {
+  partidasPublicas(
+    where: {
+      distanciaKmMock: { le: $distanciaMaximaKm },
+      valorPorJogador: { ge: $precoMinimo, le: $precoMaximo }
+    }
+    limit: $limit
+  ) {
+    id titulo descricao tipoPartida tipoPiso periodo nivelTecnico dataHoraInicio vagasTotais vagasOcupadas valorPorJogador distanciaKmMock avaliacao destaque patrocinada status createdAt
+  }
+}

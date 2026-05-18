@@ -314,3 +314,49 @@ type Notificacao @table(name: "notificacoes", singular: "notificacao", plural: "
   lida: Boolean! @default(value: false)
   createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
 }
+
+
+type LocalPartida @table(name: "locais_partida", singular: "localPartida", plural: "locaisPartida", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  nome: String!
+  endereco: String
+  bairro: String
+  cidade: String
+  latitude: Float
+  longitude: Float
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}
+
+type PartidaPublica @table(name: "partidas_publicas", singular: "partidaPublica", plural: "partidasPublicas", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  grupoId: String @col(name: "grupo_id", dataType: "varchar(64)")
+  titulo: String!
+  descricao: String
+  tipoPartida: String! @col(name: "tipo_partida", dataType: "varchar(30)")
+  tipoPiso: String! @col(name: "tipo_piso", dataType: "varchar(30)")
+  periodo: String! @col(dataType: "varchar(30)")
+  nivelTecnico: String! @col(name: "nivel_tecnico", dataType: "varchar(30)")
+  localId: String! @col(name: "local_id", dataType: "varchar(64)")
+  dataHoraInicio: Timestamp! @col(name: "data_hora_inicio")
+  dataHoraFim: Timestamp @col(name: "data_hora_fim")
+  vagasTotais: Int! @col(name: "vagas_totais")
+  vagasOcupadas: Int! @col(name: "vagas_ocupadas")
+  valorPorJogador: Float! @col(name: "valor_por_jogador")
+  distanciaKmMock: Float @col(name: "distancia_km_mock")
+  avaliacao: Float
+  destaque: Boolean! @default(value: false)
+  patrocinada: Boolean! @default(value: false)
+  permiteEntradaDireta: Boolean! @col(name: "permite_entrada_direta") @default(value: true)
+  status: String! @col(dataType: "varchar(30)")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  updatedAt: Timestamp @col(name: "updated_at") @default(expr: "request.time")
+}
+
+type PartidaBadge @table(name: "partida_badges", singular: "partidaBadge", plural: "partidaBadges", key: "id") {
+  id: String! @col(dataType: "varchar(64)")
+  partidaId: String! @col(name: "partida_id", dataType: "varchar(64)")
+  tipo: String! @col(dataType: "varchar(30)")
+  texto: String!
+  destaque: Boolean! @default(value: false)
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+}

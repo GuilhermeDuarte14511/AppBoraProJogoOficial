@@ -230,6 +230,30 @@ extend type Query {
     first: JogadorSkills_FirstRow
   ): JogadorSkills @fdc_generated(from: "JogadorSkills", purpose: QUERY_SINGLE)
   """
+  ✨ Look up a single `LocalPartida` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  localPartida(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: LocalPartida_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: LocalPartida_FirstRow
+  ): LocalPartida @fdc_generated(from: "LocalPartida", purpose: QUERY_SINGLE)
+  """
   ✨ Look up a single `Notificacao` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
   """
   notificacao(
@@ -302,6 +326,30 @@ extend type Query {
     first: Partida_FirstRow
   ): Partida @fdc_generated(from: "Partida", purpose: QUERY_SINGLE)
   """
+  ✨ Look up a single `PartidaBadge` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  partidaBadge(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: PartidaBadge_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PartidaBadge_FirstRow
+  ): PartidaBadge @fdc_generated(from: "PartidaBadge", purpose: QUERY_SINGLE)
+  """
   ✨ Look up a single `PartidaJogador` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
   """
   partidaJogador(
@@ -315,6 +363,30 @@ extend type Query {
     """
     first: PartidaJogador_FirstRow
   ): PartidaJogador @fdc_generated(from: "PartidaJogador", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `PartidaPublica` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  partidaPublica(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: PartidaPublica_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PartidaPublica_FirstRow
+  ): PartidaPublica @fdc_generated(from: "PartidaPublica", purpose: QUERY_SINGLE)
   """
   ✨ Look up a single `SolicitacaoEntrada` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
   """
@@ -742,6 +814,40 @@ extend type Query {
     having: JogadorSkills_Having
   ): [JogadorSkills!]! @fdc_generated(from: "JogadorSkills", purpose: QUERY_MULTIPLE)
   """
+  ✨ List `LocalPartida` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  locaisPartida(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: LocalPartida_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [LocalPartida_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: LocalPartida_Having
+  ): [LocalPartida!]! @fdc_generated(from: "LocalPartida", purpose: QUERY_MULTIPLE)
+  """
   ✨ List `Notificacao` objects in the table and return selected fields, optionally filtered by `where` conditions
   """
   notificacoes(
@@ -844,6 +950,40 @@ extend type Query {
     having: Partida_Having
   ): [Partida!]! @fdc_generated(from: "Partida", purpose: QUERY_MULTIPLE)
   """
+  ✨ List `PartidaBadge` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  partidaBadges(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PartidaBadge_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PartidaBadge_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PartidaBadge_Having
+  ): [PartidaBadge!]! @fdc_generated(from: "PartidaBadge", purpose: QUERY_MULTIPLE)
+  """
   ✨ List `PartidaJogador` objects in the table and return selected fields, optionally filtered by `where` conditions
   """
   partidaJogadores(
@@ -877,6 +1017,40 @@ extend type Query {
     """
     having: PartidaJogador_Having
   ): [PartidaJogador!]! @fdc_generated(from: "PartidaJogador", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `PartidaPublica` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  partidasPublicas(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PartidaPublica_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PartidaPublica_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PartidaPublica_Having
+  ): [PartidaPublica!]! @fdc_generated(from: "PartidaPublica", purpose: QUERY_MULTIPLE)
   """
   ✨ List `SolicitacaoEntrada` objects in the table and return selected fields, optionally filtered by `where` conditions
   """
